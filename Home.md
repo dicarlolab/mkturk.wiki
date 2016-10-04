@@ -11,5 +11,5 @@ The implemented code is very linear and very long and by no means clean or effic
 - `Image hashing:` refer to images by hashes, create single folder with image files with hashes as filenames.
 - `Bluetooth capability:` integrate bluetooth capability using chrome API. Requires android marshmallow.
 - `Add database functionality:` write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
-- Create plugins for future RFID and weight sensors
+- `long-term:` Create plugins for future RFID and weight sensors
 
