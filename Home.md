@@ -7,7 +7,7 @@ The implemented code is very linear and very long and by no means clean or effic
 
 
 ### Desirables for mkturk_v2 in order
-- Maintain dropbox functionality: dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is that have a stable place to store data that requires little administrative overhead.
+- `Maintain dropbox functionality:` dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is that have a stable place to store data that requires little administrative overhead.
 - Image hashing: rely on a single folder with image files stored using hashes.
 - Separation of subject & task parameter files: create a parameter file for each subject as well as a day-to-day task settings file
 - Bluetooth capability: integrate bluetooth capability using chrome API. Requires android marshmallow.
