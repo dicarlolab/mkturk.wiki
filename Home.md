@@ -6,7 +6,11 @@ Welcome to the mkturk wiki!
 The implemented code is very linear and very long and by no means clean or efficient. Now that this proof-of-concept system works, it requires revampling. See MMturk by shayo for a more recent implementation.
 
 
-### Desirables for mkturk_v2
+### Desirables for mkturk_v2 in order
 - Maintain dropbox functionality: dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is that have a stable place to store data that requires little administrative overhead.
+- Image hashing: rely on a single folder with image files stored using hashes.
+- Separation of subject & task parameter files: create a parameter file for each subject as well as a day-to-day task settings file
+- Bluetooth capability: integrate bluetooth capability using chrome API. Requires android marshmallow.
 - Expand to database functionality: write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
+- Create plugins for future RFID and weight sensors
 
