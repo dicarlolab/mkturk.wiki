@@ -16,5 +16,5 @@ The implemented code is very linear and very long and by no means clean or effic
 - `Inclusive Task Structuring:` Task is a set of screens with rules between screens. Each screen is a container of precisely specified images (x,y,t). This structure ideally will accommodate DMS, Go-No Go, SR, and N-Back tasks.
 - `Bluetooth capability:` integrate bluetooth capability using chrome API. Requires android marshmallow.
 - `Add database functionality:` write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
-- `long-term:` Create plugins for future RFID and weight sensors
+- `Long-term:` Create plugins for future RFID and weight sensors
 
