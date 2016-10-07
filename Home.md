@@ -13,7 +13,7 @@ The implemented code is very linear and very long and by no means clean or effic
 
 - `Image hashing:` refer to images by hashes, create single _**images**_ folder (image repository) with image files with hashes as filenames.
 - `Image-to-Task mapping:` Task specifies image groupings which are stored in a multi-image file called a pack. An arbitrary number of image to task mappings can be made and are stored separately in _**task_images**_ folder. Image packs thus express the task structure in a way that is more transparent much like image folders in mkturk_v1 but with the flexibility of a hashed image repository.
-- `Inclusive Task Structuring:` Task is a set of screens with rules between screens. Each screen is a container of precisely specified images (x,y,t). This structure ideally will accommodate DMS, Go-No Go, SR, and N-Back tasks.
+- `Inclusive Task Structuring:` Task is a set of screens with rules between screens. Each screen is a container of precisely specified images (x,y,t). This structure ideally will accommodate DMS, Go-No Go, SR, and N-back tasks.
 - `Bluetooth capability:` integrate bluetooth capability using chrome API. Requires android marshmallow.
 - `Add database functionality:` write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
 - `Long-term:` Create plugins for future RFID and weight sensors
