@@ -15,6 +15,7 @@ The implemented code is very linear and very long and by no means clean or effic
 - `Image-to-Task mapping:` Task specifies image groupings which are stored in a multi-image file called a pack. An arbitrary number of image to task mappings can be made and are stored separately in _**task_images**_ folder. Image packs thus express the task structure in a way that is more transparent much like image folders in mkturk_v1 but with the flexibility of a hashed image repository.
 - `Inclusive Task Structuring:` Task is a set of screens with rules between screens. Each screen is a container of precisely specified images (x,y,t). This structure ideally will accommodate DMS, Go-No Go, SR, and N-back tasks.
 - `Bluetooth capability:` integrate bluetooth capability using chrome API. Requires android marshmallow.
+- 'Async/Await:' [syntax sugar on top of generators to make promise code more readable] (https://developers.google.com/web/fundamentals/getting-started/primers/async-functions)[babylon](https://www.eternalcoding.com/?p=1942)
 - `Add database functionality:` write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
 - `Long-term:` Create plugins for future RFID and weight sensors
 
