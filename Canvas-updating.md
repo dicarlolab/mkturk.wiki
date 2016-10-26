@@ -1,6 +1,8 @@
 mkturk swaps between pre-rendered canvases to display images. Timing is controlled by window.requestAnimationFrame.
 
-On a macbook pro, requestAnimationFrame does not drop frames (i.e. updates every 16.7 ms on a 60Hz lcd). On the Samsung Galaxy S 10.5 tablet running marshmallow, frame drops occur on occasion. This isn't a major problem for day to day use where image on/off is 100ms so that canvases do not need to be swapped every frame as in a movie.
+On a macbook pro, requestAnimationFrame does not drop frames (i.e. updates every 16.7 ms on a 60Hz lcd). This works for basic rsvp type use where image on/off is 100ms so that can buffer a handful of images and canvases do not need to be swapped on every frame and do not need to be rendered on the fly as in a movie.
+
+Note: A slowdown is observed when using chrome developer tools on tablet device (e.g. Samsung Galaxy Tab S 10.5). When usb debugging is not connected, then tablet performance is fast.
 
 # Approaches for requestAnimationFrame
 I've tried 3 approaches to improve display performance:
@@ -8,9 +10,9 @@ I've tried 3 approaches to improve display performance:
 
 **2 - Render new canvas into destination using drawImage:** Have a fixed foreground (destination) canvas. Use drawImage to render the new canvas into the destination canvas.
 
-**3 - Move new canvases into foreground only. Later, move to background:** Only move new canvases to foreground. Once display sequence is done, move all canvases to background prior to next display issue.
+**3 - Move new canvases into foreground only. In later cleanup, move to background:** Only move new canvases to foreground. Once display sequence is done, move all canvases to background prior to next display issue.
 
-Method 1 performed as well or better than Methods 2 & 3, so it is still the preferred method. Simply changing the canvas depth (3) or re-rendering into a fixed canvas(2), which involve less operations than (1), ultimately seem to require similar amount of graphics resources.
+Method 1 performed as well or better than Methods 2 & 3, so it is still the preferred method. Simply changing the canvas depth (3) or re-rendering into a fixed canvas (2), which involve less operations than (1), ultimately seem to require similar amount of graphics resources.
 
 ### Pseudo-code for methods 1-3
 
