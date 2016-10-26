@@ -14,16 +14,15 @@ Method 1 performed as well or better than Methods 2 & 3, so it is still the pref
 
 ### Pseudo-code for methods 1-3
 
-// ========== 1 ===========
-// Promise: display trial images
+// ========== 1 ===========  
+// Promise: display trial images  
 function displayTrial(sequence,tsequence){
 	var resolveFunc
 	var errFunc
-
 p = new Promise(function(resolve,reject){
 	resolveFunc = resolve;
 	errFunc = reject;
-}).then(function(){});
+}).then(function(){});  
 
 	var start = null;
 	function updateCanvas(timestamp){
@@ -59,20 +58,60 @@ return p
 } //displayTrial
 // ========== 1 ===========
 
+// ========== 2 ===========  
+// Promise: display trial images  
+function displayTrial(sequence,tsequence){  
+	var resolveFunc  
+	var errFunc  
+p = new Promise(function(resolve,reject){
+	resolveFunc = resolve;
+	errFunc = reject;  
+}).then(function(){});  
 
+	var start = null;
+	function updateCanvas(timestamp){
+	if (!start) start = timestamp;
+	console.log((timestamp-start) + ' ms')
+	if (timestamp - start > tsequence[frame.current]){
 
+		var destinationCanvas=document.getElementById("canvas" + canvas.view)
+		var destCtx = destinationCanvas.getContext('2d');
 
+		if (sequence[frame.current] == canvas.sample || 
+			sequence[frame.current] == canvas.test){
+			destinationCanvas.width=windowWidth*canvasScale
+			destinationCanvas.height=windowHeight*canvasScale
+			destinationCanvas.style.width = windowWidth + "px";
+			destinationCanvas.style.height = windowHeight + "px";
+		}
+		else {
+			destinationCanvas.width=windowWidth
+			destinationCanvas.height=windowHeight
+		}
+			destCtx.drawImage(curr_canvasobj,0,0);
+			canvas.front = sequence[frame.current];
+			
+			frame.shown[frame.current]=1;
+			console.log("******Frame" + frame.current + " t=" + (timestamp-start))
+			frame.current++;
+	}; // if show new frame
+}
 
-// ========== 3 ===========
-function displayTrial(sequence,tsequence){
-	var resolveFunc
-	var errFunc
+//requestAnimationFrame advantages: goes on next screen refresh and syncs to browsers refresh rate on separate clock (not js clock)
+window.requestAnimationFrame(updateCanvas); // kick off async work
+return p
+} //displayTrial  
+//=========== 2 =============
+
+// ========== 3 ===========  
+function displayTrial(sequence,tsequence){  
+	var resolveFunc  
+	var errFunc  
 	p = new Promise(function(resolve,reject){
 	resolveFunc = resolve;
-	errFunc = reject;
+	errFunc = reject;  
 }).then(moveCanvasesToBack());
-
-
+  
 	var start = null;
 	function updateCanvas(timestamp){
 		if (!start) start = timestamp;
@@ -104,17 +143,17 @@ function displayTrial(sequence,tsequence){
 window.requestAnimationFrame(updateCanvas); // kick off async work
 return p
 } //displayTrial
-
+  
 function moveCanvasesToBack(){
 var resolveFunc
-var errFunc
+var errFunc  
 p = new Promise(function(resolve,reject){
 	resolveFunc = resolve;
 	errFunc = reject;
-}).then(function(){
+}).then(function(){  
 });
-
-	//move all canvases except front canvas to default background position
+  
+	//move all canvases except front canvas to default background position  
 	function updateCanvasStack(timestamp){
 		console.log('sending canvases to back')
 		for (var i = 0; i <= canvas.blank; i++){
@@ -129,13 +168,11 @@ p = new Promise(function(resolve,reject){
 		var zCanvas = 11 + canvas.front
 		curr_canvasobj.style.zIndex = zCanvas.toString()
 		resolveFunc(1)
-	}
+	}  
 window.requestAnimationFrame(updateCanvasStack); // kick off async work
-return p
-} //moveCanvasesToBack
+return p  
+} //moveCanvasesToBack  
 // ========== 3 ===========
-
-
 
 
 
