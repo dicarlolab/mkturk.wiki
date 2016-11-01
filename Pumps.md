@@ -13,7 +13,7 @@ Power consumption
 ## Example Pumps  
 **Peristaltic** [Adafruit Peristaltic Liquid Pump (ID 1150)](https://www.adafruit.com/product/1150)  
 **Peristaltic** [Takasago RP-Q1](http://www.takasago-fluidics.com/products_pump/transfer/RP-Q1/)  
-**Centrifugal** [TCS Micropumps M100-Submersible-E](http://www.micropumps.co.uk/TCSM100range.htm)
-**Diaphragm** [TCS Micropumps D250S-L](http://www.micropumps.co.uk/TCSD200Lrange.htm)
+**Centrifugal** [TCS Micropumps M100-Submersible-E](http://www.micropumps.co.uk/TCSM100range.htm)  
+**Diaphragm** [TCS Micropumps D250S-L](http://www.micropumps.co.uk/TCSD200Lrange.htm)  
 **Diaphragm (piezoelectric)** [Takasago SDMP306D](http://www.takasago-fluidics.com/products_pump/transfer/SDMP_D/)
 
