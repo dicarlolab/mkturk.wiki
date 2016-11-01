@@ -15,4 +15,4 @@ screen /dev/tty.usbmodem1412
 
 -Finally, a bit of a quirk is that P0_19 (D13) which connects to the status LED operates in reverse logic (1 is low, 0 is high) whereas other pins P0_28 (D4) have the opposite logic.
 
--Once your nano is programmed, you can interact with it from the browser using Chrome 52+. Enable web bluetooth in chrome://flags, and you should be ready to go. mkturkble.js in this repository is example javascript code that uses the chrome bluetooth api.
+-Once your nano is programmed, you can interact with it from the browser using Chrome 52+. Enable web bluetooth in chrome://flags, and you should be ready to go. See [these examples](https://googlechrome.github.io/samples/web-bluetooth/index.html) or check out mkturkble.js in this repository for example javascript code using the chrome bluetooth api.
