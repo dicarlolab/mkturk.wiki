@@ -2,12 +2,15 @@ For the mkturk hardware, we exclusively use pumps for fluid delivery even though
   
 However, there are a number of parameters to consider in choosing pumps (see list of pumps below for examples):  
 
-## Pump Specifications
-###Pump mechanism: peristaltic, centrifugal, diaphragm. Centrifugal pumps use a rotating impeller that looks like a fan to create a vacuum in order to move fluid. Peristaltic pumps are positive displacement pumps that use a rotating gear or rotor to move fluid and then pinch the compressible tube. Diaphragm pumps are also positive displacement pumps but use a chamber where the movement of a diaphragm displaces water through simple valve system.
+## Pump Specifications ##
+###Pump mechanism  
+peristaltic, centrifugal, diaphragm. Centrifugal pumps use a rotating impeller that looks like a fan to create a vacuum in order to move fluid. Peristaltic pumps are positive displacement pumps that use a rotating gear or rotor to move fluid and then pinch the compressible tube. Diaphragm pumps are also positive displacement pumps but use a chamber where the movement of a diaphragm displaces water through simple valve system.
   
-###Power consumption: Power is an important consideration for a low power, battery-operated system. Many pumps will rely on 12V DC, but we sought low power pumps (<1 Watt) that used 3-5V DC and drew <200 mA so that they would work with USB power (5V, up to 500mA). This is where piezoelectric mechanisms stand out as they are very power efficient. The Takasago 7mL/min pump draws ~0.1 W.  
+###Power consumption  
+Power is an important consideration for a low power, battery-operated system. Many pumps will rely on 12V DC, but we sought low power pumps (<1 Watt) that used 3-5V DC and drew <200 mA so that they would work with USB power (5V, up to 500mA). This is where piezoelectric mechanisms stand out as they are very power efficient. The Takasago 7mL/min pump draws ~0.1 W.  
   
-###Self priming: This is an important consideration for a portable system where you would like to be able to start up and have the fluid line working even after changing out the fluid supply. Reduces number of components if pump is self priming.  
+###Self priming  
+This is an important consideration for a portable system where you would like to be able to start up and have the fluid line working even after changing out the fluid supply. Reduces number of components if pump is self priming.  
   
 ###Valve directionality (can use check valves): 
   
