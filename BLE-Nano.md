@@ -4,7 +4,7 @@ The RedBearLab BLE Nano's strength is its small size and relative ease of progra
   
 -The mbed API is web-based and is a relatively easy way to program for the Nano. Browse their code library to see some examples. https://developer.mbed.org/ &  https://developer.mbed.org/compiler  
   
--The nano board doesn't break out all of the pins on the Nordic nRF51822 chip. This leaves you with a few digital lines to work with on the standard board. Although D2,D1,D0,D3 appear to be available in the schematic, these are reserved for serial communication in the mbed pin specification. Then all that is left to use are D4,D5,D6,D7, and you'll see that these are flat gold contacts making them harder to attach to than regular headers. You'll probably just want to solder on your own row of header pins to thes 5 contacts.  
+-The nano board doesn't break out all of the pins on the Nordic nRF51822 chip (see the [Nordic nRF52 development kit](https://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF52-DK) for a larger board with more options). This leaves you with a few digital lines to work with on the standard board. Although D2,D1,D0,D3 appear to be available in the schematic, these are reserved for serial communication in the mbed pin specification. Then all that is left to use are D4,D5,D6,D7, and you'll see that these are flat gold contacts making them harder to attach to than regular headers. You'll probably just want to solder on your own row of header pins to thes 5 contacts.  
   
 -Serial port monitoring is your best way to test your code. On a mac, for example, open up terminal, search your ports, and open up a screen monitoring the appropriate one:  
 ls /dev/tty.*  
