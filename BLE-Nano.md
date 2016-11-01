@@ -6,9 +6,9 @@ The RedBearLab BLE Nano's strength is its small size and relative ease of progra
   
 -The nano board doesn't break out all of the pins on the Nordic nRF51822 chip. This leaves you with a few digital lines to work with on the standard board. Although D2,D1,D0,D3 appear to be available in the schematic, these are reserved for serial communication in the mbed pin specification. Then all that is left to use are D4,D5,D6,D7, and you'll see that these are flat gold contacts making them harder to attach to than regular headers. You'll probably just want to solder on your own row of header pins to thes 5 contacts.  
   
--Serial port monitoring is your best way to test your code. On a mac, for example, open up terminal, search your ports, and open up a screen monitoring the appropriate one:
-ls /dev/tty.*
-will list something like --> /dev/tty.Bluetooth-Incoming-Port	/dev/tty.usbmodem1412
+-Serial port monitoring is your best way to test your code. On a mac, for example, open up terminal, search your ports, and open up a screen monitoring the appropriate one:  
+ls /dev/tty.*  
+will return something like --> /dev/tty.Bluetooth-Incoming-Port	/dev/tty.usbmodem1412  
 screen /dev/tty.usbmodem1412  
   
 -Another handy tool for debugging is an app for communicating with the ble device using your phone or other device. The [Light Blue Explorer LE](https://itunes.apple.com/us/app/lightblue-explorer-bluetooth/id557428110?mt=8) works on iOS and lets you view the services and characteristics as well as read and write values.
