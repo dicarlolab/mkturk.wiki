@@ -12,9 +12,11 @@ Power is an important consideration for a low power, battery-operated system. Ma
 ###Self priming  
 This is an important consideration for a portable system where you would like to be able to start up and have the fluid line working even after changing out the fluid supply. Reduces number of components if pump is self priming. Self-priming pumps work by moving an air-water mixture which means that some water needs to be in the casing. Peristaltic and diaphragm pumps can be self-priming while only submersible centrifugal pumps are self-priming.   
   
-###Valve directionality (can use check valves): 
+###Valve system  
+Some pumps are valveless and allow free flow in both directions. For example, the tcs submersible M100 is of this type. One way to prevent backflow is to put a check valve downstream so that flow if prevented in the reverse direction. Check valves have a cracking pressure that your pump would need to overcome to push fluid downstream. However, obtaining the right check valve and one that is robust introduces a layer of complexity. Rather, one could choose a peristaltic pump. The adafruit peristaltic prevents flow in either direction by pinching the tube when no fluid is being actively displaced. This is not true of all peristaltics as the Takasago RP-Q1 did allow some flow, though attenuated, in both directions. Diaphragm pumps have valves that close, but if the back pressure or forward pressure are enough from the weight of the fluid column, these valves can be made to open. Therefore, it is best practice to always test your particular pump and fluid circuit configuration to see what direction fluid flows when the pump is not in operation. Our final solution for the Takasago piezoelectric which has flexible valves was to adjust its height until it was in the plane of the output (this pump was originally designed for "on the table" microfluidics). On the other hand, the tcs diaphragm pumps have strong enough valves to prevent backflow, so we place the water source below the level of the output.
   
 ###Flow rate  
+
   
 ###Flow continuity  
 ###Minimum drop size (tubing + mechanism)  
