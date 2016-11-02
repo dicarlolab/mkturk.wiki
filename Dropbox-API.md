@@ -1,3 +1,8 @@
+Create redirect_url  
+https://dl.dropboxusercontent.com/spa/pjlfdak1tmznswp/powered_by.js/public/index.html  
+  
+## API v2
+
 
 [From API v1 best practices documentation:](https://www.dropbox.com/developers-v1/core/bestpractices)
 **Rate limiting**
