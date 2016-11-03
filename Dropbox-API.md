@@ -1,6 +1,11 @@
 Create redirect_url  
 https://dl.dropboxusercontent.com/spa/pjlfdak1tmznswp/powered_by.js/public/index.html  
   
+  
+[Dropbox Javascript SDK documentation] (http://dropbox.github.io/dropbox-sdk-js/)
+Dropbox authoriztion workflow: https://www.dropbox.com/developers/reference/oauth-guide
+Dropbox Authorization example: https://github.com/dropbox/dropbox-sdk-js/blob/master/examples/auth/index.html
+
 ## API v2
 
 
