@@ -5,6 +5,8 @@ https://dl.dropboxusercontent.com/spa/pjlfdak1tmznswp/powered_by.js/public/index
 [Dropbox Javascript SDK documentation] (http://dropbox.github.io/dropbox-sdk-js/)  
 [Dropbox authoriztion workflow] (https://www.dropbox.com/developers/reference/oauth-guide)  
 [Dropbox API examples] (https://github.com/dropbox/dropbox-sdk-js/blob/master/examples/)  
+[Dropbox API developer support] (https://www.dropboxforum.com/t5/API-support/bd-p/101000014)  
+
 
 
 ## API v2
