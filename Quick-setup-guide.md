@@ -1,6 +1,5 @@
-## Steps for creating a dropbox hosted webpage
+Setting up a dropbox web app is easy and should only take a few minutes of your time. Here are the steps for creating a dropbox hosted webpage.
 
-Setting up a dropbox web app is easy and should only take a few minutes of your time
 
 ### 0 - Get a dropbox account if you don't already have one
 
