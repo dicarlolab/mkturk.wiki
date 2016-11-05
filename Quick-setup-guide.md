@@ -1,5 +1,9 @@
 ## Steps for creating a dropbox hosted webpage
 
+Setting up a dropbox web app is easy and should only take a few minutes of your time
+
+### 0 - Get a dropbox account if you don't already have one
+
 ### 1 - Url & folder creation
 - Go to [create redirect_url page for static web apps]
 (https://dl.dropboxusercontent.com/spa/pjlfdak1tmznswp/powered_by.js/public/index.html) and enter name of your app to generate a link
