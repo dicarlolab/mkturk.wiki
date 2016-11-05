@@ -5,7 +5,7 @@ On a macbook pro, requestAnimationFrame does not drop frames (i.e. updates every
 Note: A slowdown is observed when using chrome developer tools on tablet device (e.g. Samsung Galaxy Tab S 10.5). When usb debugging is not connected, then tablet performance is fast.
 
 # Approaches for requestAnimationFrame
-I've tried 3 approaches to improve display performance:
+I've tried 3 approaches to improve display performance:  
 **1 - Swap current and new canvas using zIndex:** Pre-render canvases. Bring the new canvas to foreground and move the current canvas back by setting CSS zIndex property.
 
 **2 - Render new canvas into destination using drawImage:** Have a fixed foreground (destination) canvas. Use drawImage to render the new canvas into the destination canvas.
