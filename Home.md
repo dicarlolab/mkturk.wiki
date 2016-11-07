@@ -7,8 +7,8 @@ The implemented code is very linear and long and by no means perfect. Now that t
 
 
 ### Desirables for mkturk_v2 in order
-- `Update dropbox functionality:` dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is that have a stable place to store data that requires little administrative overhead. [More on dropbox API v2](http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android): http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android
-- `Bluetooth capability:` integrate bluetooth capability using chrome API. Requires android marshmallow.
+- `Bluetooth capability (done):` integrate bluetooth capability using chrome API. Requires android marshmallow.
+- `Update dropbox functionality (done):` dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is that have a stable place to store data that requires little administrative overhead. [More on dropbox API v2](http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android): http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android
 - `Async/Await:` syntax sugar on top of generators to make promise code more readable [google] (https://developers.google.com/web/fundamentals/getting-started/primers/async-functions), [microsoft](https://www.eternalcoding.com/?p=1942)
 - `Add database functionality:` write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
 - `Image hashing:` refer to images by hashes, create single _**images**_ folder (image repository) with image files with hashes as filenames.
