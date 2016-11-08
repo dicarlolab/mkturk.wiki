@@ -21,7 +21,7 @@ With a gravity fed system, flow can be adjusted by changed the height of the wat
 ###Minimum drop size  
 Drop size is an important factor because it determines the resolution of fluid delivery. This is a product of the pump mechanism, the diameter of the tubing, and the viscosity of the fluid being delivered. In general, pumps with larger flow rates will pair with larger diameter tubing increasing minimum drop size. Pumps which depend on discrete mechanisms such as the 3 tooth rotor in some peristaltic pumps or other stepping motor mechanisms will be limited to some resolution. We found that the Takasago piezoelectric had a fairly continuous operating range and could deliver very small fluid amounts as its mechanism was more smooth.
   
-###Flow continuity  
+###Smoothness of flow  
 Piezoelectric pumps offer more smooth operation over time whereas pumps that rely on stepping mechanisms will tend to give give reward in a more discontinuous manner over long duration delivery.  
   
 ## Example Pumps  
