@@ -15,7 +15,7 @@ You'll find the DevTools to be so great that when you go to test your web app on
 
 ## But Javascript doesn't have...
 
-`Precise timing:` this has improved with the advent of performance.now()  
+`Precise timing:` this has improved with the advent of performance.now  
   
 `Synchronous code:` [async/await](https://www.eternalcoding.com/?p=1942) is in the most recent developer javascript ECMAScript 7. Also, generators & promises in ECMAScript 6 allowed you to write synchronous code that looks cleaner than previous approaches.  
   
