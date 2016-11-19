@@ -19,7 +19,7 @@ You'll find the DevTools to be so great that when you go to test your web app on
   
 **_Synchronous code:_** async/await functionality is in the most recent developer javascript. Also, generators & promises allow you to write synchronous code that looks cleaner than previous approaches.  
   
-**_Powerful rendering:_** WebGL libraries are fast improving. See [three.js](https://threejs.org/) and [babylon.js](http://babylonjs.com/) for examples.  
+**_3D rendering:_** WebGL libraries are fast improving. See [three.js](https://threejs.org/) and [babylon.js](http://babylonjs.com/) for examples.  
   
 **_Good audio:_** [see the webaudio api](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)  
   
