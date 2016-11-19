@@ -13,6 +13,15 @@ That's it, no real software installs, library dependencies, or purchase required
 
 You'll find the DevTools to be so great that when you go to test your web app on a phone or tablet, you'll be disappointed that they are not available there. You have two choices here. You can either [simulate a mobile device](https://developers.google.com/web/tools/chrome-devtools/device-mode/) within DevTools on chrome desktop or you can use [remote debugging](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/) via usb connection from your desktop to the mobile device. If you choose to do remote debugging, then you will need to activate developer mode on your phone/tablet and then navigate to [chrome://inspect](chrome://inspect) on your computer's chrome browser.
 
+## But Javascript doesn't have...
+
+_Precise timing:_ this has improved with the advent of performance.now()  
+_Synchronous code:_ async/await functionality is in the most recent developer javascript. Also, generators & promises allow you to write synchronous code that looks cleaner than previous approaches.  
+_Powerful rendering:_ WebGL libraries are fast improving. See [three.js](https://threejs.org/) and [babylon](http://babylonjs.com/) for examples.  
+_Good audio:_ [see the webaudio api](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)  
+_Access to the local system disk:_ One can [read local files from within the browser](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications). For security, you just can not write to the local disk.  
+_Real time communication to other devices:_ If you want a direct line, you can use the audio lines of the device. However, for fast wireless, [WebRTC](https://hpbn.co/webrtc/) may be the way forward.
+_Powerful computing:_ This may be true. We are still probing the limits of javascript with respect to display updates and computational power. However, we would say that for basic behavioral tasks, you don't need that much power, and browser-based solutions are enough to get you 95% of what you need if not more. For that other 5%, if you really want to be cutting edge, then of course, you should go for a tailored solution probably outside the browser and maybe even outside mobile devices on more dedicated hardware.
 
 
 
