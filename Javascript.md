@@ -15,19 +15,19 @@ You'll find the DevTools to be so great that when you go to test your web app on
 
 ## But Javascript doesn't have...
 
-**_Precise timing:_** this has improved with the advent of performance.now()  
+`Precise timing:` this has improved with the advent of performance.now()  
   
-**_Synchronous code:_** async/await functionality is in the most recent developer javascript. Also, generators & promises allow you to write synchronous code that looks cleaner than previous approaches.  
+`Synchronous code:` [async/await](https://www.eternalcoding.com/?p=1942) is in the most recent developer javascript ECMAScript 7. Also, generators & promises in ECMAScript 6 allowed you to write synchronous code that looks cleaner than previous approaches.  
   
-**_3D rendering:_** WebGL libraries are fast improving. See [three.js](https://threejs.org/) and [babylon.js](http://babylonjs.com/) for examples.  
+`3D rendering:` WebGL libraries are fast improving. See [three.js](https://threejs.org/) and [babylon.js](http://babylonjs.com/) for examples.  
   
-**_Good audio:_** [see the webaudio api](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)  
+`Good audio:` [see the webaudio api](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)  
   
-**_Access to the local system disk:_** One can [read local files from within the browser](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications). For security, you just can not write to the local disk.  
+`Access to the local system disk:` One can [read local files from within the browser](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications). For security, you just can not write to the local disk.  
   
-**_Real time communication to other devices:_** If you want a direct line, you can use the audio lines of the device. However, for fast wireless, [WebRTC](https://hpbn.co/webrtc/) may be the way forward.
+`Real time communication to other devices:` If you want a direct line, you can use the audio lines of the device. However, for fast wireless, [WebRTC](https://hpbn.co/webrtc/) may be the way forward.
   
-**_Powerful computing:_** This may be true. We are still probing the limits of javascript with respect to display updates and computational power. However, we would say that for basic behavioral tasks, you don't need that much power, and browser-based solutions are enough to get you 95% of what you need if not more. For that other 5%, if you really want to be cutting edge, then of course, you should go for a tailored solution probably outside the browser and maybe even outside mobile devices on more dedicated hardware.
+`Powerful computing:` This may be true. We are still probing the limits of javascript with respect to display updates and computational power. However, we would say that for basic behavioral tasks, you don't need that much power, and browser-based solutions are enough to get you 95% of what you need if not more. For that other 5%, if you really want to be cutting edge, then of course, you should go for a tailored solution probably outside the browser and maybe even outside mobile devices on more dedicated hardware.
 
 
 
