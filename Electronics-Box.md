@@ -1,6 +1,8 @@
 ## Version 1
 The original electronics box was designed around the Arduino Micro. The box could be triggered by audio input or photodiode input and had a 5V output for powering/triggering a pump. Three LEDs indicated various events.
 
+_(Contributions from W. Bendris in Conway lab)_  
+
 # Parts
 
 3.5mm TRRS Pigtail Cable [(Sparkfun, Part# 11580)] (https://www.adafruit.com/products/1384) **1x**  
@@ -20,7 +22,9 @@ Enclosure [(Allied Electronics, Part# 70075379)] (http://www.alliedelec.com/alte
 Toggle Switch [(Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/) **1x**  
 
 
-
 # Diagrams
+![Schematic](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/ControlBox_v3_ArduinoMicro_schem.pdf)
+
+
 
 # Construction
