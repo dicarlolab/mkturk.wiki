@@ -23,11 +23,11 @@ You'll find the DevTools to be so great that when you go to test your web app on
   
 `Good audio:` [see the webaudio api](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)  
   
-`Access to the local system disk:` One can [read local files from within the browser](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications). For security, you just can not write to the local disk.  
+`Access to the local system disk:` One can [read local files from within the browser](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications). You just can not write to the local disk for security.  
   
 `Real time communication to other devices:` If you want a direct line, you can use the audio lines of the device. However, for fast wireless, [WebRTC](https://hpbn.co/webrtc/) may be the way forward.
   
-`Powerful computing:` This may be true. We are still probing the limits of javascript with respect to display updates and computational power. However, we would say that for basic behavioral tasks, you don't need that much power, and browser-based solutions are enough to get you 95% of what you need if not more. For that other 5%, if you really want to be cutting edge, then of course, you should go for a tailored solution probably outside the browser and maybe even outside mobile devices on more dedicated hardware.
+`Powerful computing:` This may be true. We have not fully tested the limits of javascript with respect to display updates and computational power. However, we would say that for basic behavioral tasks, you don't need that much power, and browser-based solutions are enough to get you 95% of what you need if not more. For that other 5%, if you really want to be cutting edge, then of course, you should go for a tailored solution probably outside the browser and probably even outside mobile devices on more dedicated hardware.
 
 
 
