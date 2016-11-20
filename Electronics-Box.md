@@ -3,13 +3,21 @@ The original electronics box was designed around the Arduino Micro. The box coul
 
 # Parts
 
-[Enclosure (Allied Electronics, Part# 70075379)] (http://www.alliedelec.com/altech-corp-120-402/70075379/)  
-[Toggle Switch (Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/)  
-[Arduino Micro (Adafruit, Part# 1086)] (http://www.adafruit.com/products/1086)  
-[Photosensor (Adafruit, Part# 1384)] (https://www.adafruit.com/products/1384)  
-[TRRS Pigtail Cable (Sparkfun, Part# 11580)] (https://www.adafruit.com/products/1384)  
+[TRRS Pigtail Cable (Sparkfun, Part# 11580)] (https://www.adafruit.com/products/1384), *1x*  
 [TRRS Jack (Sparkfun, Part# 12639)] (https://www.sparkfun.com/products/11580)  
 [TRS Jack (Amazon, Part# B000ML4A2Q)] (http://www.amazon.com/3-5mm-Stereo-Panel-Mount-Jack/dp/B000ML4A2Q/ref=pd_sim_sbs_23_1?ie=UTF8&refRID=17YBJADJK0C1DW931VWX)  
+LED - Basic Red 3 mm  
+LED - Basic Yellow 3 mm  
+LED - Basic Green 3 mm  
+[Photosensor (Adafruit, Part# 1384)] (https://www.adafruit.com/products/1384)  
+[Arduino Micro with headers (Adafruit, Part# 1086)] (http://www.adafruit.com/products/1086)  
+180 ohm resistor  
+[Diode 1N4001 1A 50V (Allied Electronics, Part# 70015967)] (http://www.alliedelec.com/hvca-1n4001/70015967/)
+[NTE128 Transistor (Allied Electronics, Part# 70214874)] (http://www.alliedelec.com/nte-electronics-inc-nte128/70214874/)  
+[Enclosure (Allied Electronics, Part# 70075379)] (http://www.alliedelec.com/altech-corp-120-402/70075379/)  
+[Toggle Switch (Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/)  
+
+
 
 # Diagrams
 
