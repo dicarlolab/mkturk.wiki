@@ -29,5 +29,4 @@ Box Interior ![Box Interior](https://github.com/dicarlolab/mkturk/blob/master/ha
 Box Front ![Box Front](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/CompletedBox_Front.JPG)
 
 
-
 # Construction
