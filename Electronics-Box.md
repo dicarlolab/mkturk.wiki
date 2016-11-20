@@ -30,3 +30,5 @@ Box Front ![Box Front](https://github.com/dicarlolab/mkturk/blob/master/hardware
 
 
 # Construction
+
+http://conwaylab.wikispaces.com/file/view/MTelectronics1.JPG/582146221/278x208/MTelectronics1.JPG
