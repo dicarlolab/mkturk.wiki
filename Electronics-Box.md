@@ -23,7 +23,7 @@ Toggle Switch [(Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/
 
 
 # Diagrams
-![Schematic](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/ControlBox_v3_ArduinoMicro_schem.pdf)
+![Schematic](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/ControlBox_v3_ArduinoMicro_schem.png)
 
 
 
