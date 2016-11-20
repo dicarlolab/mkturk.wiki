@@ -30,5 +30,21 @@ Box Front ![Box Front](https://github.com/dicarlolab/mkturk/blob/master/hardware
 
 
 # Construction
+1. Solder wires onto panel mounted switch and audio jack. Attach 2 resistor's in parallel to the end of the wire attached to one of the switches end pins.  
+![img1](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/MTelectronics1.JPG)  
+![img1](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/MTelectronics2.JPG)  
 
-http://conwaylab.wikispaces.com/file/view/MTelectronics1.JPG/582146221/278x208/MTelectronics1.JPG
+2. Attach the two panel mount components' black wires.  
+3. Solder together the three LEDs with a common ground and a resistor in series with the green LED .
+Notes: The input of the LED (colored wires) is the side with the longer pin, the ground is the side with a flattened edge on the bulb itself.  
+![img1](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/MTelectronics3.JPG)  
+![img1](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/MTelectronics4.JPG)  
+
+4. Solder the arduino micro, surface-mount audio ports, diodes, and transistor to the PCB
+Notes: You may need to cut the PCB down to size beforehand. Make sure the diodes and transistor are facing the correct directions, the PCB is marked with a notch for the transistor and a filled in side for the diodes to make this easier.  
+5. Solder the LEDs to the board.  
+![img1](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/MTelectronics5.JPG)  
+![img1](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/MTelectronics6.JPG)  
+
+6. Solder the panel mount components to the board.  
+![img1](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/MTelectronics7.JPG)  
