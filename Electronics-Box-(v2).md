@@ -2,8 +2,10 @@ The second generation of the electronics box relies on bluetooth smart communica
 
 # Parts
 RedBearLab BLE Nano + MK20 USB nRF51822 [(Sparkfun, Part# WRL-14071)](https://www.sparkfun.com/products/14071) **1x**  
+microB USB Breakout Female [(Sparkfun, Part# BOB-12035)](https://www.sparkfun.com/products/12035)
 uxcell Waterproof plastic junction box [(Amazon, Part# B00O9Y633G)](https://www.amazon.com/uxcell-Waterproof-Electric-Junction-2-3x1-4-Inches/dp/B00O9Y633G/ref=sr_1_2?ie=UTF8&qid=1479738036&sr=8-2&keywords=Waterproof+Plastic+Electric+Project+Case+Junction+Box) **1x, comes with 5 boxes** 
-Sinddy DC Power Cable Male 10inch [(Amazon, Part# )](https://www.amazon.com/Sinddy-Quality-10pack-Pigtail-Female/dp/B00ZOFRBBM)
+Sinddy DC Power Cable Male 10inch [(Amazon, Part# B00ZOFRBBM)](https://www.amazon.com/Sinddy-Quality-10pack-Pigtail-Female/dp/B00ZOFRBBM)
+uxcell DC female jack PCB Mount [(Amazon, Part# B00HG8AYY6)](https://www.amazon.com/uxcell-DC005-2-1mmx5-5mm-Female-Socket/dp/B00HG8AYY6/ref=sr_1_6?s=pc&ie=UTF8&qid=1479738596&sr=1-6&keywords=dc+jack)
 LED - Basic Red 3 mm **1x**  
 LED - Basic Yellow 3 mm **1x**  
 LED - Basic Green 3 mm **1x**  
