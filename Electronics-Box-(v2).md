@@ -1,0 +1,3 @@
+The second generation of the electronics box relies on bluetooth smart communication to the tablet instead of receiving signals from the tablet's audio. This wireless solution was implemented in collaboration with S. Ohayon in the DiCarlo group. We used the RedBearLabs Blenano for the controller. This can be piggybacked on the first generation electronics box (photo below) or if you are starting from scratch, you can make a small, simple box that just has a pump out + prime switch especially if you don't need the functionality (audio input, photodiode input) of the first generation box.
+
+# Parts
