@@ -1,3 +1,12 @@
 The second generation of the electronics box relies on bluetooth smart communication to the tablet instead of receiving signals from the tablet's audio. This wireless solution was implemented in collaboration with S. Ohayon in the DiCarlo group. We used the RedBearLabs Blenano for the controller. This can be piggybacked on the first generation electronics box (photo below) or if you are starting from scratch, you can make a small, simple box that just has a pump out + prime switch especially if you don't need the functionality (audio input, photodiode input) of the first generation box.
 
 # Parts
+RedBearLab BLE Nano + MK20 USB nRF51822 [(Sparkfun, Part# WRL-14071)](https://www.sparkfun.com/products/14071) **1x**  
+uxcell Waterproof plastic junction box [(Amazon, Part# B00O9Y633G)](https://www.amazon.com/uxcell-Waterproof-Electric-Junction-2-3x1-4-Inches/dp/B00O9Y633G/ref=sr_1_2?ie=UTF8&qid=1479738036&sr=8-2&keywords=Waterproof+Plastic+Electric+Project+Case+Junction+Box) **1x, comes with 5 boxes** 
+Sinddy DC Power Cable Male 10inch [(Amazon, Part# )](https://www.amazon.com/Sinddy-Quality-10pack-Pigtail-Female/dp/B00ZOFRBBM)
+LED - Basic Red 3 mm **1x**  
+LED - Basic Yellow 3 mm **1x**  
+LED - Basic Green 3 mm **1x**  
+Diode 1N4001 1A 50V [(Allied Electronics, Part# 70015967)] (http://www.alliedelec.com/hvca-1n4001/70015967/) **2x**  
+NTE128 Transistor [(Allied Electronics, Part# 70214874)] (http://www.alliedelec.com/nte-electronics-inc-nte128/70214874/) **1x**  
+Toggle Switch [(Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/) **1x**  
