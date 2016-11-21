@@ -12,3 +12,9 @@ LED - Basic Green 3 mm **1x**
 Diode 1N4001 1A 50V [(Allied Electronics, Part# 70015967)] (http://www.alliedelec.com/hvca-1n4001/70015967/) **2x**  
 NTE128 Transistor [(Allied Electronics, Part# 70214874)] (http://www.alliedelec.com/nte-electronics-inc-nte128/70214874/) **1x**  
 Toggle Switch [(Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/) **1x**  
+
+# Photos
+Piggyback ble nano on generation 1 box ![nano+micro](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/CompletedBox_plusBLE.JPG)  
+BLE Nano on mk20 programmer
+
+BLE Nano with header pins for connection +3.3V power (orange), ground (black), P0_28 pump trigger (brown), P0_29 connection status LED (yellow)
