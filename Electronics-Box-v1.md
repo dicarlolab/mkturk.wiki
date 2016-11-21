@@ -1,5 +1,4 @@
-## Version 1
-The original electronics box was designed around the Arduino Micro. The box could be triggered by audio input or photodiode input and had a 5V output for powering/triggering a pump. Three LEDs indicated various events.
+The original electronics box (version 1) was designed around the Arduino Micro. The box could be triggered by audio input or photodiode input and had a 5V output for powering/triggering a pump. Three LEDs indicated various events.
 
 _(Contributions from W. Bendris in Conway lab)_  
 
