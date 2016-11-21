@@ -1,4 +1,4 @@
-The second generation of the electronics box relies on bluetooth smart communication to the tablet instead of receiving signals from the tablet's audio. This wireless solution was implemented in collaboration with S. Ohayon in the DiCarlo group. We used the RedBearLabs Blenano for the controller. This can be piggybacked on the first generation electronics box (photo below) or if you are starting from scratch, you can make a small, simple box that just has a pump out + prime switch especially if you don't need the functionality (audio input, photodiode input) of the first generation box.
+The second generation of the electronics box relies on bluetooth smart communication to the tablet instead of receiving signals from the tablet's audio. This wireless solution was implemented in collaboration with S. Ohayon in the DiCarlo group. We used the [RedBearLabs Blenano](http://redbearlab.com/blenano/) for the controller. This can be piggybacked on the first generation electronics box (photo below) or if you are starting from scratch, you can make a small, simple box that just has a pump out + prime switch especially if you don't need the functionality (audio input, photodiode input) of the first generation box. If you want a more flexible setup, we recommend going with the larger [sparkfun board built around the nRF52832 chip](https://www.sparkfun.com/products/13990) which has more breakouts.
 
 # Parts
 RedBearLab BLE Nano + MK20 USB nRF51822 [(Sparkfun, Part# WRL-14071)](https://www.sparkfun.com/products/14071) **1x**  
@@ -18,4 +18,7 @@ BLE Nano on mk20 programmer ![nano+mk20](https://github.com/dicarlolab/mkturk/bl
 
 BLE Nano with header pins for connection +3.3V power (orange), ground (black), P0_28 pump trigger (brown), P0_29 connection status LED (yellow) ![nano+connections top](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/BLENano_topside.png) ![nano+connections](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/BLENano_connections.jpg)
 
-Piggyback ble nano on generation 1 box ![nano+micro](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/CompletedBox_plusBLE.JPG)  
+Piggyback ble nano on arduino micro in generation 1 box ![nano+micro](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/CompletedBox_plusBLE.JPG)  
+  
+Simple box for just the ble nano ![nano box](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/BLENano_simplebox.png)  
+
