@@ -33,11 +33,9 @@ You'll find the DevTools to be so great that when you go to test your web app on
   
 ...Javascript is constantly evolving. If you wait long enough, the features you desire have a good chance of being implemented. As a recent example, something like seamless cloud based 3D CAD modeling, which you might have previously thought would be impossible in a browser, is now implemented in web apps such as Onshape. This case is illuminating in that it was enabled by key developments in javascript, developments that benefit many web apps including mkturk:  
 
->From [Phillip Greenspun's blog](http://blogs.harvard.edu/philg/2015/10/21/onshape-browser-based-mechanical-cad-system-exciting-use-of-webgl/)  
-
 > 1 - anything related to 3D graphics or display in a modern computer or smartphone is done by the graphics processor (GPU), not the CPU  
 > 2 - companies such as Google have put tremendous resources into making Javascript execute fast within browsers  
 > 3 - there is a 2011 standard that lets a Javascript program running inside a browser tell the GPU what to do: WebGL  
 
 > The client side of Onshape is essentially the mother-of-all-Javascript systems telling the graphics card what to do. It turns out to be more than sufficiently responsive. Other than a thin shell of an iOS or Android app, the company offers no software to download and install.  
-
+>(Source [Phillip Greenspun's blog](http://blogs.harvard.edu/philg/2015/10/21/onshape-browser-based-mechanical-cad-system-exciting-use-of-webgl/))  
