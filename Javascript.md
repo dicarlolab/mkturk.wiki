@@ -31,7 +31,9 @@ You'll find the DevTools to be so great that when you go to test your web app on
   
 `Powerful computing:` This may be true. We have not fully tested the limits of javascript with respect to display updates and computational power. However, we would say that for basic behavioral tasks, you don't need that much power, and browser-based solutions are enough to get you 95% of what you need if not more. For that other 5%, if you really want to be cutting edge, then of course, you should go for a tailored solution probably outside the browser and probably even outside mobile devices to more dedicated hardware.  
   
-The bottom line is that javascript is constantly evolving. If you wait long enough, the features you desire have a good chance of being implemented. As a recent example, something like seamless cloud based 3D CAD modeling, which you might have previously thought would be impossible in a browser, is now implemented in web apps such as Onshape. This case is illuminating in that it was enabled by key developments in javascript, developments that benefit many web apps including mkturk. From [Phillip Greenspun's blog](http://blogs.harvard.edu/philg/2015/10/21/onshape-browser-based-mechanical-cad-system-exciting-use-of-webgl/):  
+...Javascript is constantly evolving. If you wait long enough, the features you desire have a good chance of being implemented. As a recent example, something like seamless cloud based 3D CAD modeling, which you might have previously thought would be impossible in a browser, is now implemented in web apps such as Onshape. This case is illuminating in that it was enabled by key developments in javascript, developments that benefit many web apps including mkturk:  
+
+>From [Phillip Greenspun's blog](http://blogs.harvard.edu/philg/2015/10/21/onshape-browser-based-mechanical-cad-system-exciting-use-of-webgl/)  
 
 > 1 - anything related to 3D graphics or display in a modern computer or smartphone is done by the graphics processor (GPU), not the CPU  
 > 2 - companies such as Google have put tremendous resources into making Javascript execute fast within browsers  
