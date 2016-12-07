@@ -38,4 +38,5 @@ You'll find the DevTools to be so great that when you go to test your web app on
 > 3 - there is a 2011 standard that lets a Javascript program running inside a browser tell the GPU what to do: WebGL  
 
 > The client side of Onshape is essentially the mother-of-all-Javascript systems telling the graphics card what to do. It turns out to be more than sufficiently responsive. Other than a thin shell of an iOS or Android app, the company offers no software to download and install.  
->(Source [Phillip Greenspun's blog](http://blogs.harvard.edu/philg/2015/10/21/onshape-browser-based-mechanical-cad-system-exciting-use-of-webgl/))  
+  
+>(Source: [Phillip Greenspun's blog](http://blogs.harvard.edu/philg/2015/10/21/onshape-browser-based-mechanical-cad-system-exciting-use-of-webgl/))  
