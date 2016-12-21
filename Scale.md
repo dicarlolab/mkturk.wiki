@@ -2,6 +2,7 @@
 [hx711 arduino library on GitHub](https://github.com/bogde/HX711)  
 [SparkFun Load Cell Amplifier hx711](https://www.sparkfun.com/products/13879)  
 [**SparkFun Tutorial on Load Cells**](https://learn.sparkfun.com/tutorials/getting-started-with-load-cells)  
+[hx711 amplifier hookup guide](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide)  
   
 [Arduino digital scale hack](https://www.gadgetmakersblog.com/hacking-kitchen-scale/)  
 [**UChicago - load cell + INA125 op-amp + Arduino**](http://edg.uchicago.edu/tutorials/load_cell/)  
