@@ -6,6 +6,7 @@
   
 [Arduino digital scale hack](https://www.gadgetmakersblog.com/hacking-kitchen-scale/)  
 [**UChicago - load cell + INA125 op-amp + Arduino**](http://edg.uchicago.edu/tutorials/load_cell/)  
+[load cell + INA125](http://www.instructables.com/id/Arduino-Load-Cell-Scale/step2/The-Amplifier/)  
   
 [Arduino Primo](http://www.arduino.org/products/boards/arduino-primo)  
   
