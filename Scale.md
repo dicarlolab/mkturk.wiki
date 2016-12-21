@@ -1,1 +1,12 @@
 [hx711](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf)  
+[hx711 arduino library on GitHub](https://github.com/bogde/HX711)  
+[SparkFun Load Cell Amplifier hx711](https://www.sparkfun.com/products/13879)  
+[**SparkFun Tutorial on Load Cells**](https://learn.sparkfun.com/tutorials/getting-started-with-load-cells)  
+  
+[Arduino digital scale hack](https://www.gadgetmakersblog.com/hacking-kitchen-scale/)  
+[**UChicago - load cell + INA125 op-amp + Arduino**](http://edg.uchicago.edu/tutorials/load_cell/)  
+  
+[Arduino Primo](http://www.arduino.org/products/boards/arduino-primo)  
+  
+[RedBearLab nRF51822 Library for Arduino on GitHub](https://github.com/RedBearLab/nRF51822-Arduino#ble_hrm)  
+
