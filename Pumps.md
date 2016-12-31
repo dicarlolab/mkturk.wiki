@@ -28,8 +28,8 @@ Piezoelectric pumps offer more smooth operation over time whereas pumps that rel
 **Peristaltic** [Adafruit Peristaltic Liquid Pump (ID 1150)](https://www.adafruit.com/product/1150)  
 **Peristaltic** [Takasago RP-Q1](http://www.takasago-fluidics.com/products_pump/transfer/RP-Q1/)  
 **Centrifugal** [TCS Micropumps M100-Submersible-E](http://www.micropumps.co.uk/TCSM100range.htm)  
-**Diaphragm** [TCS Micropumps D250S-L](http://www.micropumps.co.uk/TCSD200Lrange.htm)  
-**Diaphragm - piezoelectric** [Takasago SDMP306D](http://www.takasago-fluidics.com/products_pump/transfer/SDMP_D/)
+**Diaphragm** [TCS Micropumps D250S-L](http://www.micropumps.co.uk/TCSD200Lrange.htm) + [3/32" ID nalgene tubing](https://www.thermofisher.com/order/catalog/product/8000-0002)  
+**Diaphragm - piezoelectric** [Takasago SDMP306D](http://www.takasago-fluidics.com/products_pump/transfer/SDMP_D/) + [1.59mm ID Tygon 2001 tubing available from Takasago](http://www.takasago-fluidics.com/products_pump/piezo/) 
 
 [Calibration curves for some of these pumps](https://github.com/dicarlolab/mkturk/blob/master/images/fig20151204-143952.pdf). The y-intercept gives a rough idea of minimum drop size.
 
