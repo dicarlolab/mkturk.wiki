@@ -8,7 +8,11 @@ The RedBearLab BLE Nano's strength is its small size and relative ease of progra
   
 -Serial port monitoring is your best way to test your code. On a mac, for example, open up terminal, search your ports, and open up a screen monitoring the appropriate one:  
 ls /dev/tty.*  
-will return something like --> /dev/tty.Bluetooth-Incoming-Port	/dev/tty.usbmodem1412  
+will return something like --> 
+/dev/tty.Bluetooth-Incoming-Port  
+/dev/tty.usbmodem1412  
+
+then type:  
 screen /dev/tty.usbmodem1412  
   
 -Another handy tool for debugging is an app for communicating with the ble device using your phone or other device. The [Light Blue Explorer LE](https://itunes.apple.com/us/app/lightblue-explorer-bluetooth/id557428110?mt=8) works on iOS and lets you view the services and characteristics as well as read and write values.
