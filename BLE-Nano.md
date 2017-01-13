@@ -14,6 +14,8 @@ will return something like -->
 
 then type:  
 screen /dev/tty.usbmodem1412  
+
+-The Arduino serial monitor is an even easier way to observe the serial output on your ble nano
   
 -Another handy tool for debugging is an app for communicating with the ble device using your phone or other device. The [Light Blue Explorer LE](https://itunes.apple.com/us/app/lightblue-explorer-bluetooth/id557428110?mt=8) works on iOS and lets you view the services and characteristics as well as read and write values.
 
