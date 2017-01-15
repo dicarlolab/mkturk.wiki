@@ -4,7 +4,7 @@ This tutorial will build up a fully working task from simple modules, each meant
 1. Display an image (_Canvases_)  
 2. Wait for user action (_Promises & Generators_)  
 3. Save data (_Dropbox_)  
-4. Control external hardware (_Bluetooth_)  
+4. Control external hardware (_Web Bluetooth_)  
 5. Plot data (_Googlecharts_)  
 6. Load parameters/images externally (_Dropbox_)  
 
@@ -26,7 +26,7 @@ This tutorial will build up a fully working task from simple modules, each meant
 
 ### Data Saving
 
-### Communicate with External Hardware
+### Communicating with External Hardware
 
 ### Data Plotting
 
