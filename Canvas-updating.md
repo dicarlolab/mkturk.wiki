@@ -2,7 +2,7 @@ mkturk swaps between pre-rendered canvases to display images. Timing is controll
 
 On a macbook pro, requestAnimationFrame does not drop frames (i.e. updates every 16.7 ms on a 60Hz lcd). This works for basic rsvp type use where image on/off is 100ms so that can buffer a handful of images and canvases do not need to be swapped on every frame and do not need to be rendered on the fly as in a movie.
 
-Note: A slowdown is observed when using chrome developer tools on tablet device (e.g. Samsung Galaxy Tab S 10.5). When usb debugging is not connected, then tablet performance is fast.
+Note: A slowdown is observed when using chrome developer tools on tablet device (e.g. Samsung Galaxy Tab S 10.5). When usb debugging is not connected, tablet performance is faster.
 
 # Approaches for requestAnimationFrame
 I've tried 3 approaches to improve display performance:  
