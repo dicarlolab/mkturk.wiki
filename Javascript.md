@@ -17,7 +17,7 @@ You'll find the DevTools to be so great that when you go to test your web app on
 
 `Precise timing:` this has improved with the introduction of performance.now  
   
-`Bluetooth:` web bluetooth is now possible through the chrome api and is available for origin trials. [Some limits](https://medium.com/@urish/is-now-a-good-time-to-start-using-web-bluetooth-hint-yes-yes-it-is-99e998d7b9f6#.5fl3078i9): BLE smart only, and there accepting multiple devices and scanning are still in development.  
+`Bluetooth:` web bluetooth is now possible through the chrome api and is available for origin trials. [Some limits](https://medium.com/@urish/is-now-a-good-time-to-start-using-web-bluetooth-hint-yes-yes-it-is-99e998d7b9f6#.5fl3078i9): BLE smart only, and accepting multiple devices and scanning are still in development.  
   
 `Synchronous code:` [async/await](https://www.eternalcoding.com/?p=1942) is in the most recent developer javascript ECMAScript 7. Also, generators & promises in ECMAScript 6 allowed you to write synchronous code that looks cleaner than previous approaches.  
   
