@@ -1,5 +1,5 @@
 Welcome to the mkturk wiki!
-~~temp~~
+
 ### Original idea & implementation:
   Build the simplest possible code to run psychophysics remotely on a tablet. The result was a couple client side files in html/javascript that run a delayed match to sample (DMS in **mkturk.html**) task and an automator for automatically updating the task parameters (**mkturkautomator.js**). The server side was left to dropbox (**mkturkdropox.js**) which not only hosted the webpage but also stored the images and data for the task.
 
@@ -7,7 +7,7 @@ The implemented code is very linear and long and by no means perfect. Now that t
 
 
 ### Desirables for mkturk_v2 in order
-- `~~Bluetooth capability~~ (done):` integrate bluetooth capability using chrome API. Requires android marshmallow.
+- `~~[Bluetooth capability]~~ (done):` integrate bluetooth capability using chrome API. Requires android marshmallow.
 - `Update dropbox functionality (done):` dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is in having a stable place to store data that requires little administrative overhead. [More on dropbox API v2](http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android): http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android
 - `Async/Await (done):` syntax sugar on top of generators to make promise code more readable [google] (https://developers.google.com/web/fundamentals/getting-started/primers/async-functions), [microsoft](https://www.eternalcoding.com/?p=1942)  
 - `Sensors:` Create plugins for RFID and weight sensors  
