@@ -1,0 +1,1 @@
+https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#image-display
