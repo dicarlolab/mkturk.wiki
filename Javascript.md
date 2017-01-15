@@ -15,7 +15,7 @@ You'll find the DevTools to be so great that when you go to test your web app on
 
 ## But Javascript doesn't have...
 
-`Precise timing:` this has improved with the advent of performance.now  
+`Precise timing:` this has improved with the introduction of performance.now  
   
 `Bluetooth:` web bluetooth is now possible through the chrome api and is available for origin trials. [Some limits](https://medium.com/@urish/is-now-a-good-time-to-start-using-web-bluetooth-hint-yes-yes-it-is-99e998d7b9f6#.5fl3078i9): BLE smart only, and there accepting multiple devices and scanning are still in development.  
   
