@@ -1,5 +1,5 @@
 Welcome to the mkturk wiki!
-
+~~temp~~
 ### Original idea & implementation:
   Build the simplest possible code to run psychophysics remotely on a tablet. The result was a couple client side files in html/javascript that run a delayed match to sample (DMS in **mkturk.html**) task and an automator for automatically updating the task parameters (**mkturkautomator.js**). The server side was left to dropbox (**mkturkdropox.js**) which not only hosted the webpage but also stored the images and data for the task.
 
