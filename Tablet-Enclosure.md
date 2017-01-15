@@ -8,7 +8,7 @@ Small enclosure
 ![marmoset](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/mkturk_enclosure_small.jpg)  
 
 #Parts
-An example parts list, not exhaustive (_Contribution from W. Bendris in Conway lab_)
+An example parts list, not exhaustive (_contribution from W. Bendris in Conway lab_)
 
 10' 8020 1010 - Aluminum T-Slotted Framing Extrusion Single Profile, 1" Size, Solid	[47065T101]	(http://www.mcmaster.com/mv1453753815/#47065t101/=10xu43u)	$31.59  **1x**  
   
