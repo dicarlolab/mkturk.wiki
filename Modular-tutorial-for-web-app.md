@@ -1,7 +1,7 @@
 ## Modular Tutorial
 This tutorial will build up a fully working task from simple modules, each meant to illustrate different concepts employed in a javascript web app that runs a behavioral task. Background reading and example code for each coding concept are included.  
 
-1. [Display an image](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#image-display) (_Canvases_)  
+1. [Display an image](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#image-display) (_Canvases_)(mkturkimagedisplay.js)  
 2. [Wait for user action](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#user-event-handling) (_Promises & Generators_)  
 3. [Save data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-saving) (_Dropbox_)  
 4. [Control external hardware](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#communicate-with-external-hardware) (_Web Bluetooth_)  
