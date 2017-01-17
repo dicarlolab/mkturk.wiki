@@ -1,12 +1,14 @@
 ## Modular Tutorial
 This tutorial will build up a fully working task from simple modules, each meant to illustrate different concepts employed in a javascript web app that runs a behavioral task. Background reading and example code for each coding concept are included.  
 
-1. [Display an image](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#image-display) (_Canvases_)(mkturkimagedisplay.js)  
-2. [Wait for user action](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#user-event-handling) (_Promises & Generators_)  
-3. [Save data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-saving) (_Dropbox_)  
-4. [Control external hardware](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#communicate-with-external-hardware) (_Web Bluetooth_)  
-5. [Plot data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-plotting) (_Googlecharts_)  
-6. [Load parameters/images externally](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#parameter--image-loading) (_Dropbox_)  
+1. [Display an image](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#image-display) (_Canvases_) -> _mkturkimagedisplay.js_  
+2. [Wait for user action](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#user-event-handling) (_Promises & Generators_) -> _mkturk.html_  
+3. [Save data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-saving) (_Dropbox_) -> _mkturkdropbox.js_  
+4. [Control external hardware](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#communicate-with-external-hardware) (_Web Bluetooth_) -> _mkturkble.js_  
+5. [Plot data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-plotting) (_Googlecharts_) -> _liveplot.html & liveplot_googlecharts.js_  
+6. [Load parameters/images externally](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#parameter--image-loading) (_Dropbox_) -> _mkturkdropbox.js_  
+7. [Make a Task] (_Task Parameters_) -> _mkturkparams.js & mkturk.html_  
+
 
 ### Image Display
 
@@ -31,3 +33,5 @@ This tutorial will build up a fully working task from simple modules, each meant
 ### Data Plotting
 
 ### Parameter & Image Loading  
+
+### Task Construction  
