@@ -6,30 +6,30 @@ This enclosure was made using an 80-20 extruded aluminum frame and has gone thro
 
 # General Box
 ![General Box](https://github.com/dicarlolab/mkturk/blob/master/images/BoxGeneral.jpg)  
-Front: arm opening and juice tube (original design with one center fluid tube with multiple dummy tubes)  
-Back: bracket for holding fluid container (500 mL beaker) and space for the pump and electronics box  
-Side: bottom and top hooks for mounting as well as side guard for juice tube. In newer designs, bottom latches are no longer needed.  
+*Front:* arm opening and juice tube (original design with one center fluid tube with multiple dummy tubes)  
+*Back:* bracket for holding fluid container (500 mL beaker) and space for the pump and electronics box  
+*Side:* bottom and top hooks for mounting as well as side guard for juice tube. In newer designs, bottom latches are no longer needed.  
 
 # Attachment Points
 ![Attachment Points](https://github.com/dicarlolab/mkturk/blob/master/images/AttachmentPoints.jpg)  
-Top: Top hooks are first mounted to hang the box on a horizontal bar at the top of the door opening.  
-Bottom: Box is then secured using a ring at the bottom. A padlock is looped through the ring around a bar at the bottom of the door opening.  
+*Top:* Top hooks are first mounted to hang the box on a horizontal bar at the top of the door opening.  
+*Bottom:* Box is then secured using a ring at the bottom. A padlock is looped through the ring around a bar at the bottom of the door opening.  
 _(credit to W. Bendris for bottom latching design)_  
 
 # Fluid Path
 ![Fluid Path Back](https://github.com/dicarlolab/mkturk/blob/master/images/BoxBackDetail.jpg)  
-Back: The tablet wirelessly sends triggers to the electronics box which controls when the pump delivers fluid.  
+*Back:* The tablet wirelessly sends triggers to the electronics box which controls when the pump delivers fluid.  
 
 ![Fluid Path Side](https://github.com/dicarlolab/mkturk/blob/master/images/TubeGuard.jpg)  
-Side: A side guard for the fluid line was necessary to prevent tampering.  
+*Side:* A side guard for the fluid line was necessary to prevent tampering.  
 
 ![Fluid Path Front](https://github.com/dicarlolab/mkturk/blob/master/images/FluidTubeFront.jpg)    
-Front: The latest juice tube design employs one large outer tube with a hole as the dummy tube. The mouthpiece is welded to the tube extension in a two piece design rather than bend a single piece. Plastic sleeve provides protection from tampering.  
+*Front:* The latest juice tube design employs one large outer tube with a hole as the dummy tube. The mouthpiece is welded to the tube extension in a two piece design rather than bend a single piece. Plastic sleeve provides protection from tampering.  
 _(credit to W. Bendris & H. Schwerdt for new mouthpiece design)_  
 
 #Tablet Holder
 ![Tablet Holder](https://github.com/dicarlolab/mkturk/blob/master/images/TabletHolder.jpg)    
-Tablet holder: Tablet in three sleeves and whole frame is slotted into the box. Large opening is for the task workspace on the screen, and the small opening is for the tablet's camera.  
+*Tablet holder:* Tablet in three sleeves and whole frame is slotted into the box. Large opening is for the task workspace on the screen, and the small opening is for the tablet's camera.  
   
 
 #Parts
