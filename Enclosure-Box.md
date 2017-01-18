@@ -29,7 +29,7 @@ _(credit to W. Bendris & H. Schwerdt for new mouthpiece design)_
 
 #Tablet Holder
 ![Tablet Holder](https://github.com/dicarlolab/mkturk/blob/master/images/TabletHolder.jpg)    
-*Tablet holder:* Tablet in three sleeves and whole frame is slotted into the box. Large opening is for the task workspace on the screen, and the small opening is for the tablet's camera.  
+*Tablet holder:* Tablet is held by three clamps on the back of the frame positioned so as to not obstruct usb power and audio ports of tablet, and the whole frame is slotted into the box. Large opening is for the task workspace on the screen, and the small opening is for the tablet's camera.  
   
 
 #Parts
