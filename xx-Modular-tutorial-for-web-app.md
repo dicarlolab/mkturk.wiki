@@ -10,18 +10,6 @@ This tutorial will build up a fully working task from simple modules, each meant
 7. [Make a Task](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#task-construction) (_Task Parameters_) -> _mkturkparams.js & mkturk.html_  
 
 
-```javascript
-// 2: Setup canvas layout
-for (var i=0; i<=canvas.ncanvas-1; i++){
-	canvas.objs.push(document.getElementById("displaycanvas" + i)
-	canvas.objs[i].style.top = "0px"
-	canvas.objs[i].style.left = "0px"
-	canvas.objs[i].width = window.innerWidth //get true window dimensions at last moment
-	canvas.objs[i].height = window.innerHeight
-	canvas.objs[i].style.margin = "0 auto"
-	canvas.objs[i].style.display = "block"
-} //for canvas setup
-```
 
 ### Image Display
 
