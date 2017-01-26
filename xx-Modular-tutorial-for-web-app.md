@@ -7,7 +7,7 @@ This tutorial will build up a fully working task from simple modules, each meant
 
 Each .html contains a <head> and <body> section. For this module, we just need to create an html page with two canvases for displaying our two images in rapid succession and a paragraph element for showing the statistics text.  
 
-In the <head>, we add a couple lines that will make our html page open in fullscreen, emulating app behavior.
+In the "head" section, we add a couple lines that will make our html page open in fullscreen, emulating app behavior.
 ```html
 <!doctype html>
 <head>
@@ -18,7 +18,7 @@ In the <head>, we add a couple lines that will make our html page open in fullsc
 </head>
 ``` 
 
-Beginning of the <body> tag:  
+Beginning of the "body" tag:  
 ```html
 <body bgcolor=#7F7F7F>
 	<div id="canvasdiv" style="position:relative; width:100vw; height:100vh">
