@@ -2,6 +2,41 @@
 This tutorial will build up a fully working task from simple modules, each meant to illustrate different concepts employed in a javascript web app that runs a behavioral task. Background reading and example code for each coding concept are included.  
 
 1. [Display an image](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#image-display) (_Canvases_) -> _mkturkimagedisplay.js_  
+
+**Overview:** In this module, we will examine how to display successive images rapidly. The speed of image display has come a long way in javascript with the introduction of performance.now() and window.requestAnimationFrame. In addition, we will buffer our two images on two canvases so that come display time, we only need to flip their canvas depth order to display one image or the other. In the future, this approach could be extended to a double buffering scenario where upcoming frames are pre-rendered on "offscreen" canvases during the display of the current frame's canvas.
+
+Each .html contains a <head> and <body> section. For this module, we just need to create an html page with two canvases for displaying our two images in rapid succession and a paragraph element for showing the statistics text.  
+
+In the <head>, we add a couple lines that will make our html page open in fullscreen, emulating app behavior.
+```html
+<!doctype html>
+<head>
+<meta name="mobile-web-app-capable" content="yes"> <!-- full screen https://developer.chrome.com/multidevice/android/installtohomescreen -->
+<meta name="viewport" content="width=device-width, user-scalable=no"> <!-- do not allow window rescaling.  To avoid window rescaling in portrait mode, added with=device-width from http://stackoverflow.com/questions/22771523/ipad-w-retina-safari-reported-dimensions-in-landscape-make-no-sense -->
+<script>
+</script>
+</head>
+``` 
+
+Beginning of the <body> tag:  
+```html
+<body bgcolor=#7F7F7F>
+	<div id="canvasdiv" style="position:relative; width:100vw; height:100vh">
+
+		<p id="statstext" style="z-index:101; position: absolute; left: 1px; top: 1px; height: 40%; width: 80%; font-size: 18px; color: white; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;"></p>
+
+		<canvas id="displaycanvas0" width="0" height="0" src="" style="z-index:0; position: absolute; left: 0px; top: 0px;"></canvas>
+
+		<canvas id="displaycanvas1" width="0" height="0" src="" style="z-index:1; position: absolute; left: 0px; top: 0px;"></canvas>
+	</div>
+```
+
+
+
+
+
+
+
 2. [Wait for user action](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#user-event-handling) (_Promises & Generators_) -> _mkturk.html_  
 3. [Save data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-saving) (_Dropbox_) -> _mkturkdropbox.js_  
 4. [Control external hardware](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#communicate-with-external-hardware) (_Web Bluetooth_) -> _mkturkble.js_  
