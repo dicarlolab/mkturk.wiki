@@ -63,12 +63,63 @@ var images = {
 *images.leftcorner* & *images.topcorner* specify the x,y coordinate of the top left corner of where the images will be render. This is another parameter to vary. For example, you may want to move the images to flash underneath a photodiode you are using to test display times.
 
 *images.scale* can be used to see how upscaling (image.scale>1) or downscaling (image.scale<1) of the original image (image.scale=1) affects rendering quality. Below, we'll discuss how to display the image most crisply given the advent of retina displays.
+```
 
+The sequence we'll use is simply to alternate which of two canvases is in front at rate *canvas.framerate* for *canvas.duration* seconds:
+```javascript
+// 1: Create the canvas sequence (start at gray, then alternate between two images for canvas.totaldur seconds, then go back to gray canvas)
+canvas.sequence.push(0)
+canvas.tsequence.push(100)
+var nframes = Math.round(canvas.totaldur*canvas.framerate/2)
+for (var i=1; i<=nframes; i++){
+	canvas.sequence.push(0)
+	canvas.sequence.push(1)
+	canvas.tsequence.push(2*i * 1000/canvas.framerate + canvas.tsequence[0]) //in milliseconds
+	canvas.tsequence.push((2*i+1) * 1000/canvas.framerate + canvas.tsequence[0])
+}
+```
+  
+Next, we'll setup the canvases. This is the most important part of this module to follow. We have to think about the concept of the logical pixel versus the device pixel. The device pixel is just what it says, it's how many pixels are on the actual, physical screen as you might find on the specs for your tablet. The logical pixel used to be the same as the device pixel up until the introduction of retina displays. In a typical retina display, there can be a devicePixelRatio of 2 so that each 1x1 logical pixel is rendered using 2x2 logical pixels. This upsampling requires interpolation and can lead to blurring over your image.  
+  
+To work around this issue, you have to know an additional quantity, the *webkitBackingStorePixelRatio*. The backingStore is where canvas elements are rendered, and the BackingStoreRatio tells us the relative size of the backingStore to the canvas. For a simple example, say the backingStoreRatio = 2, then you are rendering your image in a space twice as large as the logical pixels of the canvas. While this results in a downscaling to go from the backingStore to the canvas, this is immediately compensated by the devicePixelRatio = 2 of a retina display, so you're image ends up being rendered pixel for physical pixel on the screen as your backingStore.  
 
+Unfortunately, the backingStoreRatio is browser dependent. In Chrome, the backingStoreRatio = 1, so now you are back to the situation where your image gets upsampled to the physical screen of a retina display. However, you can avoid this by doubling the size of your BackingStore through the canvasobj.width/height property then setting canvasobj.getContext("2d").scale(2,2). This creates a backingStore that is twice the size of the canvas. You render on this 2x backingStore, it gets scaled down to the logical pixels of the canvas and then scaled back up to the physical pixels of the device. You may be wondering why you had to manually rescale the canvas & backingStore. The idea was to give the user the option of deciding whether they want to create such large backingStores and take up memory or are ok with their image being upsampled. Other browsers automatically make that decision for you. Here's the code for setting up a standard canvas:
+```Javascript
+// 2: Setup canvas layout
+for (var i=0; i<=canvas.ncanvas-1; i++){
+	canvas.objs.push(document.getElementById("displaycanvas" + i))
+	canvas.objs[i].style.top = "0px"
+	canvas.objs[i].style.left = "0px"
+	canvas.objs[i].width = window.innerWidth //get true window dimensions at last moment
+	canvas.objs[i].height = window.innerHeight
+	canvas.objs[i].style.margin = "0 auto"
+	canvas.objs[i].style.display = "block"
+} //for canvas setup
+```
+  
+Followed by code for updating the canvas BackingStore to work with HiDPI displays:  
+```Javascript
+// 3: Scale for HiDPI display
+canvas.devicePixelRatio = window.devicePixelRatio || 1
+var visiblecontext = canvas.objs[0].getContext("2d");
+canvas.backingStoreRatio = visiblecontext.webkitBackingStorePixelRatio || visiblecontext.mozBackingStorePixelRatio || visiblecontext.msBackingStorePixelRatio || visiblecontext.oBackingStorePixelRatio || visiblecontext.backingStorePixelRatio || 1;
+canvas.scale = canvas.devicePixelRatio/canvas.backingStoreRatio
 
-
-
-
+for (var i=0; i<=canvas.ncanvas-1; i++){
+	if (canvas.devicePixelRatio !== canvas.backingStoreRatio){
+		context = canvas.objs[i].getContext("2d")
+		canvas.objs[i].width = canvas.objs[i].width * canvas.scale
+		canvas.objs[i].height = canvas.objs[i].height * canvas.scale
+		canvas.objs[i].style.width = window.innerWidth + "px"
+		canvas.objs[i].style.height = window.innerHeight + "px"
+		canvas.objs[i].style.margin = "0 auto"
+		canvas.objs[i].getContext("2d").scale(canvas.scale,canvas.scale)
+	}
+	else{
+		//do nothing
+	} //if scaleCanvasforHiDPI
+}//for HiDPI
+```
 
 
 2. [Wait for user action](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#user-event-handling) (_Promises & Generators_) -> _mkturk.html_  
