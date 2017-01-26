@@ -57,13 +57,13 @@ var images = {
 	topcorner: 500, //pixels
 	filenameprefix: "imagetest",
 }
+```
   
 *canvas.framerate* will set how fast we want the images to display. Most tablets have a 60 fps refresh rate (16.667 ms between frames). This code is meant to test rendering at the specified frame rate and report back on how well javacript did rendering in time for the requested frame.
 
 *images.leftcorner* & *images.topcorner* specify the x,y coordinate of the top left corner of where the images will be render. This is another parameter to vary. For example, you may want to move the images to flash underneath a photodiode you are using to test display times.
 
 *images.scale* can be used to see how upscaling (image.scale>1) or downscaling (image.scale<1) of the original image (image.scale=1) affects rendering quality. Below, we'll discuss how to display the image most crisply given the advent of retina displays.
-```
 
 The sequence we'll use is simply to alternate which of two canvases is in front at rate *canvas.framerate* for *canvas.duration* seconds:
 ```javascript
