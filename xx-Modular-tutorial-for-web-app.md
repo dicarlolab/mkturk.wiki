@@ -5,9 +5,9 @@ This tutorial will build up a fully working task from simple modules, each meant
 
 **Overview:** In this module, we will examine how to display successive images rapidly. The speed of image display has come a long way in javascript with the introduction of performance.now() and window.requestAnimationFrame. In addition, we will buffer our two images on two canvases so that come display time, we only need to flip their canvas depth order to display one image or the other. In the future, this approach could be extended to a double buffering scenario where upcoming frames are pre-rendered on "offscreen" canvases during the display of the current frame's canvas.
 
-Each .html contains a <head> and <body> section. For this module, we just need to create an html page with two canvases for displaying our two images in rapid succession and a paragraph element for showing the statistics text.  
+Each .html contains a *head* and *body* section. For this module, we just need to create an html page with two canvases for displaying our two images in rapid succession and a paragraph element for showing the statistics text.  
 
-In the "head" section, we add a couple lines that will make our html page open in fullscreen, emulating app behavior.
+In the *head* section, we add a couple lines that will make our html page open in fullscreen, emulating app behavior.
 ```html
 <!doctype html>
 <head>
@@ -18,7 +18,7 @@ In the "head" section, we add a couple lines that will make our html page open i
 </head>
 ``` 
 
-Beginning of the "body" tag:  
+Beginning of the *body* tag which contains our two canvases and paragraph element:  
 ```html
 <body bgcolor=#7F7F7F>
 	<div id="canvasdiv" style="position:relative; width:100vw; height:100vh">
@@ -30,6 +30,40 @@ Beginning of the "body" tag:
 		<canvas id="displaycanvas1" width="0" height="0" src="" style="z-index:1; position: absolute; left: 0px; top: 0px;"></canvas>
 	</div>
 ```
+  
+Next, we initialize some variables that control how the images will display inside a *script* tag:
+```javascript
+<script>
+var canvas = {
+	framerate: 50, //fps
+	totaldur: 5, //seconds
+	sequence: [],
+	tsequence: [],
+	tsequenceActual: [0],
+	front: 0,
+	currentframe: 0,
+	ncanvas: 2,
+	scale: 1,
+	backingStoreRatio: 1,
+	devicePixelRatio: 1,
+	objs: [],
+}
+
+var images = {
+	image: [],
+	nums: [0,1],
+	scale: 1, //1=display on same # of pixels as image. <1 undersample, >1 large, oversampled
+	leftcorner: 500, //pixels
+	topcorner: 500, //pixels
+	filenameprefix: "imagetest",
+}
+  
+*canvas.framerate* will set how fast we want the images to display. Most tablets have a 60 fps refresh rate (16.667 ms between frames). This code is meant to test rendering at the specified frame rate and report back on how well javacript did rendering in time for the requested frame.
+
+*images.leftcorner* & *images.topcorner* specify the x,y coordinate of the top left corner of where the images will be render. This is another parameter to vary. For example, you may want to move the images to flash underneath a photodiode you are using to test display times.
+
+*images.scale* can be used to see how upscaling (image.scale>1) or downscaling (image.scale<1) of the original image (image.scale=1) affects rendering quality. Below, we'll discuss how to display the image most crisply given the advent of retina displays.
+
 
 
 
