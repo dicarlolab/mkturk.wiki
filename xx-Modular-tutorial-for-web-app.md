@@ -2,7 +2,16 @@
 This tutorial will build up a fully working task from simple modules, each meant to illustrate different concepts employed in a javascript web app that runs a behavioral task. Background reading and example code for each coding concept are included.  
 
 1. [Display an image](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#image-display) (_Canvases_) -> _mkturkimagedisplay.js_  
+2. [Wait for user action](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#user-event-handling) (_Promises & Generators_) -> _mkturk.html_  
+3. [Save data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-saving) (_Dropbox_) -> _mkturkdropbox.js_  
+4. [Control external hardware](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#communicate-with-external-hardware) (_Web Bluetooth_) -> _mkturkble.js_  
+5. [Plot data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-plotting) (_Googlecharts_) -> _liveplot.html & liveplot_googlecharts.js_  
+6. [Load parameters/images externally](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#parameter--image-loading) (_Dropbox_) -> _mkturkdropbox.js_  
+7. [Make a Task](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#task-construction) (_Task Parameters_) -> _mkturkparams.js & mkturk.html_  
 
+
+
+### Image Display
 **Overview:** In this module, we will examine how to display successive images rapidly. The speed of image display has come a long way in javascript with the introduction of performance.now() and window.requestAnimationFrame. In addition, we will buffer our two images on two canvases so that come display time, we only need to flip their canvas depth order to display one image or the other. In the future, this approach could be extended to a double buffering scenario where upcoming frames are pre-rendered on "offscreen" canvases during the display of the current frame's canvas.
 
 Each .html contains a *head* and *body* section. For this module, we just need to create an html page with two canvases for displaying our two images in rapid succession and a paragraph element for showing the statistics text.  
@@ -121,17 +130,6 @@ for (var i=0; i<=canvas.ncanvas-1; i++){
 }//for HiDPI
 ```
 
-
-2. [Wait for user action](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#user-event-handling) (_Promises & Generators_) -> _mkturk.html_  
-3. [Save data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-saving) (_Dropbox_) -> _mkturkdropbox.js_  
-4. [Control external hardware](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#communicate-with-external-hardware) (_Web Bluetooth_) -> _mkturkble.js_  
-5. [Plot data](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#data-plotting) (_Googlecharts_) -> _liveplot.html & liveplot_googlecharts.js_  
-6. [Load parameters/images externally](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#parameter--image-loading) (_Dropbox_) -> _mkturkdropbox.js_  
-7. [Make a Task](https://github.com/dicarlolab/mkturk/wiki/Modular-tutorial-for-web-app#task-construction) (_Task Parameters_) -> _mkturkparams.js & mkturk.html_  
-
-
-
-### Image Display
 
 [high dpi displays](https://www.html5rocks.com/en/tutorials/canvas/hidpi/#disqus_thread)  
 > In case you're wondering why you can't use the devicePixelRatio to determine the backing store size, the answer is that they aren't guaranteed to match. Despite presenting the same devicePixelRatio value, Chrome and Safari 6 can and do have entirely different approaches for the backing store size (and therefore the webkitBackingStorePixelRatio) on HiDPI devices. The net result is that we can't rely on devicePixelRatio to know how the browser is going to scale images that are written into the canvas.  http://www.html5rocks.com/en/tutorials/canvas/hidpi/  
