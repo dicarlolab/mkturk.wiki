@@ -1,7 +1,7 @@
 
 
-Screen update stress test (implemented by ImageDisplay module):
-fps,dur,Mean|∆|,Expected|∆|  
+## Basic screen update stress test (implemented by ImageDisplay module):
+**fps,dur,Mean|∆|,Expected|∆|**  
 
 **MacBook Pro** 2.6 GHz Intel Core i5, Intel Iris 1536 MB, Chrome 56  
 10,10,4.77,5.61  
