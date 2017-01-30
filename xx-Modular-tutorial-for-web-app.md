@@ -143,7 +143,8 @@ for (var i=0; i<=canvas.ncanvas-1; i++){
 > Thankfully, ES6 adds Promises to address one of the major shortcomings of callbacks: lack of trust in predictable behavior. Promises represent the future completion value from a potentially async task, normalizing behavior across sync and async boundaries.
 
 > But it's the combination of Promises with generators that fully realizes the benefits of rearranging our async flow control code to de-emphasize and abstract away that ugly callback soup (aka "hell").
-
+  
+[Async callback stack in chrome devtools](https://www.html5rocks.com/en/tutorials/developertools/async-call-stack/)  
 
 ### Data Saving
 
