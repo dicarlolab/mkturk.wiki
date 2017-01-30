@@ -3,7 +3,7 @@
 Screen update stress test (implemented by ImageDisplay module):
 fps,dur,Mean|∆|,Expected|∆|  
 
-**MacBook Pro** 2.6 GHz Intel Core i5, Intel Iris 1536 MB, Chrome 56
+**MacBook Pro** 2.6 GHz Intel Core i5, Intel Iris 1536 MB, Chrome 56  
 10,10,4.77,5.61  
 20,10,4.86,5.64  
 30,10,4.61,5.59  
@@ -11,7 +11,7 @@ fps,dur,Mean|∆|,Expected|∆|
 50,10,8.33,7.78  
 60,10,[16.23 7.98 20.82 4.36 4.15 12.38],5.57  
 
-**Google Pixel-C** Nvidia Tegra X1,Chrome 55,Full-screen
+**Google Pixel-C** Nvidia Tegra X1,Chrome 55,Full-screen  
 10,10,8.12,5.61  
 20,10,8.57,5.64  
 30,10,8.38,5.59  
