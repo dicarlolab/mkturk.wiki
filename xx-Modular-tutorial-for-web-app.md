@@ -148,8 +148,8 @@ for (var i=0; i<=canvas.ncanvas-1; i++){
 
 Copied from mkturk.html comments section
 
-<!-- ************ COMMENT SECTION ************ -->
-<!-- This code uses generators & promises from ESM6 harmony to implement a state machine.  This is experimental and only supported on modern browsers (see http://caniuse.com/#feat=promises for full support).
+<-- ************ COMMENT SECTION ************ -->
+This code uses generators & promises from ESM6 harmony to implement a state machine.  This is experimental and only supported on modern browsers (see http://caniuse.com/#feat=promises for full support).
 The reasons for using this approach are twofold:
 (1) Solving the inversion of control with the old way of using async callbacks in javascript (http://blog.getify.com/promises-part-2/)
 (2) readability of the code (http://davidwalsh.name/async-generators)
@@ -160,8 +160,7 @@ As of 2014.12.01, generators are not supported in safari and not in iOS (even Ch
 // Load audio webkit, see http://middleearmedia.com/controlling-web-audio-api-oscillators/
 // var audiocontext = new webkitAudioContext(); // Create audio container with webkit prefix
 // In case you're wondering why you can't use the devicePixelRatio to determine the backing store size, the answer is that they aren't guaranteed to match. Despite presenting the same devicePixelRatio value, Chrome and Safari 6 can and do have entirely different approaches for the backing store size (and therefore the webkitBackingStorePixelRatio) on HiDPI devices. The net result is that we can't rely on devicePixelRatio to know how the browser is going to scale images that are written into the CANVAS.  http://www.html5rocks.com/en/tutorials/canvas/hidpi/
--->
-<!-- ************ /COMMENT SECTION ************ -->
+<-- ************ /COMMENT SECTION ************ -->
 
 ### Data Saving
 
