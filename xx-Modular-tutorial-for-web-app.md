@@ -136,7 +136,7 @@ for (var i=0; i<=canvas.ncanvas-1; i++){
 
 
 ### User Event Handling
-
+[Event logic of javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)
 [Going Async with ES6 Generators, David Walsh blog](https://davidwalsh.name/async-generators)  
 
 [Chapter 4: Async flow control in You Don't Know JS, by Kyle Simpson](https://github.com/getify/You-Dont-Know-JS/blob/master/es6%20%26%20beyond/ch4.md)  
