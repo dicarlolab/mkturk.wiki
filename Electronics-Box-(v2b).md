@@ -28,12 +28,12 @@ Male & Female Header Socket Row Strip [(Amazon, Part# B019WOPOHI](https://www.am
 Since the protoboards are nicely labeled, it's basically paint (solder) by numbers to make more of these. This is our medium term, small scale solution. For making more than a couple of these, a PCB is eventually desired. The advantage of this protoboard implementation is that it is more flexible if you want to change anything or add components. As you'll see, there is lots of extra space left on the board should we want to add more sensors or actuators in the future.  
 
 Rows 1-6: BLE Nano  
-Row 7: Digital Line from Nano Pin 29
-Rows 7-8: 180ohm resistor
-Rows 8-9: Photodiode
+Row 7: Digital Line from Nano Pin 29  
+Rows 7-8: 180ohm resistor  
+Rows 8-9: Photodiode  
 Rows 9-13: MicroUSB-b Connector (row 9=ground, row 13=5V)  
 Row 17,13: Diode  
-Row 15,17: Diode 
+Row 15,17: Diode  
 Row 13: Transistor C(ollector)  
 Row 14: Transistor B(ase)  
 Row 16: Transistor E(mitter)  
