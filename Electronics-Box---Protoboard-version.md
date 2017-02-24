@@ -14,15 +14,10 @@ Solder top of pins for micro-usb connector ![add micro-usb](https://github.com/d
 
 Location of microusb connector on protoboard. Only 5V and ground pins are used. Resistor for LED has been added ![micro-usb on protoboard](https://github.com/dicarlolab/mkturk/blob/master/images/03_usb%20connector%20to%20board%20plus%20resistor.jpg)  
 
-Add diodes and transistor [add transistor](https://github.com/dicarlolab/mkturk/blob/master/images/04_add%20diodes%20and%20transistor.jpg)  
+Add diodes and transistor ![add transistor](https://github.com/dicarlolab/mkturk/blob/master/images/04_add%20diodes%20and%20transistor.jpg)  
   
-The diodes connected in way that saves space around the layouts for the usb & dc connectors [add diodes](https://github.com/dicarlolab/mkturk/blob/master/images/04_add%20diodes%20and%20transistor2.jpg)  
+The diodes connected in way that saves space around the layouts for the usb & dc connectors ![add diodes](https://github.com/dicarlolab/mkturk/blob/master/images/04_add%20diodes%20and%20transistor2.jpg)  
 
-Add DC jack. Note that front center pin and back center pin are signal and ground,respectively. Lateral pin is shield. On the underside of the protoboard, the lead from power needs to be cut and separated from the other holes in that row. [dc connector](https://github.com/dicarlolab/mkturk/blob/master/images/05_add%20DC%20jack.jpg)  
+Add DC jack. Note that front center pin and back center pin are signal and ground,respectively. Lateral pin is shield. On the underside of the protoboard, the lead from power needs to be cut and separated from the other holes in that row. ![dc connector](https://github.com/dicarlolab/mkturk/blob/master/images/05_add%20DC%20jack.jpg)  
 
-A toggle switch is added that goes straight from 5V to the pump +terminal. [toggle switch](https://github.com/dicarlolab/mkturk/blob/master/images/06_add%20switch.jpg)  
-
-
-
-
-
+A toggle switch is added that goes straight from 5V to the pump +terminal. ![toggle switch](https://github.com/dicarlolab/mkturk/blob/master/images/06_add%20switch.jpg)  
