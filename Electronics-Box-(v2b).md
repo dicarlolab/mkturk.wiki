@@ -18,7 +18,6 @@ Jameco DC female jack Breadboard male 10-pack [(Amazon, Part# B00R5C9AQQ)](https
 Toggle Switch [(Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/) **1x**  
 DC Power Cable Male, 5.5/2.1mm [(Amazon, Part# B0054D80LE)](https://www.amazon.com/iMBAPrice-iMBA-CCTV-PGTM-10-Security-Camera-Pigtail/dp/B0054D80LE/) **1x**  
 
-Other generally helpful items for prototyping:  
 Female-to-Female Jumper Wires 4-inch & 8-inch [(Amazon, Part# B01L5ULRUA)](https://www.amazon.com/dp/B01L5ULRUA?psc=1)  
 Male-to-Female Jumper Wires 4-inch & 8-inch [(Amazon, Part# B01L5UKAPI)](https://www.amazon.com/GenBasic-Female-Solderless-Breadboard-Prototyping/dp/B01L5UKAPI/ref=pd_sim_147_1?_encoding=UTF8&pd_rd_i=B01L5UKAPI&pd_rd_r=ZWMJPR69E598JG6Q36S8&pd_rd_w=n7y6y&pd_rd_wg=rlaST&psc=1&refRID=ZWMJPR69E598JG6Q36S8)  
 Male & Female Header Socket Row Strip [(Amazon, Part# B019WOPOHI](https://www.amazon.com/C-J-SHOP-2-54mm-Connector-Arduino/dp/B019WOPOHI/ref=sr_1_4?s=electronics&ie=UTF8&qid=1484315018&sr=1-4&keywords=header+pins)  
