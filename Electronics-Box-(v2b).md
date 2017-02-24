@@ -41,6 +41,7 @@ Row 14: Header for Digital Line from Nano Pin 28
 Row 17: Positive, rear Pin of DC Jack (cut PCB trace to isolate negative, front pin of DC jack. Negative, front pin needs to be tied to row 15 needs to be tied to ground)  
 Row 13,18: Toggle Switch  
 Rows 16-18 are soldered together underneath the board to make a junction  
+And don't forget to power the Nano on rows 1-2 on the other side of the board!  
 
 
 Protoboard is cut to fit in a 2.5" box ![00_Protoboard cut to box](https://github.com/dicarlolab/mkturk/blob/master/images/00_cut%20protoboard%20to%20fit%20in%20box.jpg)  
