@@ -27,6 +27,22 @@ Male & Female Header Socket Row Strip [(Amazon, Part# B019WOPOHI](https://www.am
 ### Assembly
 Since the protoboards are nicely labeled, it's basically paint (solder) by numbers to make more of these. This is our medium term, small scale solution. For making more than a couple of these, a PCB is eventually desired. The advantage of this protoboard implementation is that it is more flexible if you want to change anything or add components. As you'll see, there is lots of extra space left on the board should we want to add more sensors or actuators in the future.  
 
+Rows 1-6: BLE Nano  
+Row 7: Digital Line from Nano Pin 29
+Rows 7-8: 180ohm resistor
+Rows 8-9: Photodiode
+Rows 9-13: MicroUSB-b Connector (row 9=ground, row 13=5V)  
+Row 17,13: Diode  
+Row 15,17: Diode 
+Row 13: Transistor C(ollector)  
+Row 14: Transistor B(ase)  
+Row 16: Transistor E(mitter)  
+Row 14: Header for Digital Line from Nano Pin 28  
+Row 17: Positive, rear Pin of DC Jack (cut PCB trace to isolate negative, front pin of DC jack. Negative, front pin needs to be tied to row 15 needs to be tied to ground)  
+Row 13,18: Toggle Switch  
+Rows 16-18 are soldered together underneath the board to make a junction  
+
+
 Protoboard is cut to fit in a 2.5" box ![00_Protoboard cut to box](https://github.com/dicarlolab/mkturk/blob/master/images/00_cut%20protoboard%20to%20fit%20in%20box.jpg)  
 
 Right angle pins are added to the digital gold pads of the ble nano. Headers for easy insertion and removal of the nano are added to the protoboard ![nano header](https://github.com/dicarlolab/mkturk/blob/master/images/01_headers%20for%20nano1.jpg)  
