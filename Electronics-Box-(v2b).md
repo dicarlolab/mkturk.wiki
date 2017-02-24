@@ -61,3 +61,5 @@ The diodes connected in way that saves space around the layouts for the usb & dc
 Add DC jack. Note that front center pin and back center pin are signal and ground,respectively. Lateral pin is shield. On the underside of the protoboard, the lead from power needs to be cut and separated from the other holes in that row. ![dc connector](https://github.com/dicarlolab/mkturk/blob/master/images/05_add%20DC%20jack.jpg)  
 
 A toggle switch is added that goes straight from 5V to the pump +terminal. ![toggle switch](https://github.com/dicarlolab/mkturk/blob/master/images/06_add%20switch.jpg)  
+
+What the underside of the board looks like after all is said and done ![board underside](https://github.com/dicarlolab/mkturk/blob/master/images/07_underside%20of%20board.jpg)  
