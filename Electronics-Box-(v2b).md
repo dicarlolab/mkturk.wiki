@@ -2,9 +2,11 @@ We got around to making a cleaner version of the bluetooth electronics box. To r
 
 ![Basic Circuit](https://github.com/dicarlolab/mkturk/blob/master/images/Basic%20Pump%20Circuit%20Diagram.jpg)  
 
-This circuit only takes a few minutes to wire up on a breadboard. A quick and easy way to go from a breadboard to a more permanent solution is to use a protoboard. What follows are some pics of how the circuit was created on a protoboard. Since the protoboards are nicely labeled, it's basically paint (solder) by numbers to make more of these. This is our medium term, small scale solution. For making more than a couple of these, a PCB is eventually desired. The advantage of the protoboard implementation is that it is more flexible if you want to change anything or add components. As you'll see, there is lots of extra space in the board below should we want to add more sensors or actuators in the future.   
+This circuit only takes a few minutes to wire up on a breadboard. A quick and easy way to go from a breadboard to a compact solution is to use [this protoboard](https://www.adafruit.com/products/571) which is a PCB version of a breadboard.   
 
 ### Assembly
+Since the protoboards are nicely labeled, it's basically paint (solder) by numbers to make more of these. This is our medium term, small scale solution. For making more than a couple of these, a PCB is eventually desired. The advantage of this protoboard implementation is that it is more flexible if you want to change anything or add components. As you'll see, there is lots of extra space left on the board should we want to add more sensors or actuators in the future.  
+
 Protoboard is cut to fit in a 2.5" box ![00_Protoboard cut to box](https://github.com/dicarlolab/mkturk/blob/master/images/00_cut%20protoboard%20to%20fit%20in%20box.jpg)  
 
 Right angle pins are added to the digital gold pads of the ble nano. Headers for easy insertion and removal of the nano are added to the protoboard ![nano header](https://github.com/dicarlolab/mkturk/blob/master/images/01_headers%20for%20nano1.jpg)  
