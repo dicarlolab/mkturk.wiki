@@ -1,15 +1,15 @@
 ## Factors in choosing a tablet
 
-DPI
-Runs Chrome or Firefox
-OS & Timeliness of OS updates
-Graphics
-Touch sensitivity
-Touch detail - size, aspect ratio, rotation angle, force
-Longevity of battery
-Home screen buttons - none preferred
-Power connector - location and type
-Cost
+DPI  
+Runs Chrome or Firefox  
+OS & Timeliness of OS updates  
+Graphics  
+Touch sensitivity  
+Touch detail - size, aspect ratio, rotation angle, force  
+Longevity of battery  
+Home screen buttons - none preferred  
+Power connector - location and type  
+Cost  
 
 ## Basic screen update stress test (implemented by ImageDisplay module):
 **fps,dur,Mean|∆|,Expected|∆|**  
