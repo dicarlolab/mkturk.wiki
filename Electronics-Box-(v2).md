@@ -14,11 +14,11 @@ NTE128 Transistor [(Allied Electronics, Part# 70214874)] (http://www.alliedelec.
 Toggle Switch [(Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/) **1x**  
 
 # Photos
-BLE Nano on mk20 programmer ![nano+mk20](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/BLENano%2BMK20.jpg)  
+BLE Nano on mk20 programmer ![nano+mk20](https://github.com/dicarlolab/mkturk/blob/master/archive/hardware_v1/BLENano%2BMK20.jpg)  
 
-BLE Nano with header pins for connection +3.3V power (orange), ground (black), P0_28 pump trigger (brown), P0_29 connection status LED (yellow) ![nano+connections top](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/BLENano_topside.png) ![nano+connections](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/BLENano_connections.jpg)
+BLE Nano with header pins for connection +3.3V power (orange), ground (black), P0_28 pump trigger (brown), P0_29 connection status LED (yellow) ![nano+connections top](https://github.com/dicarlolab/mkturk/blob/master/archive/hardware_v1/BLENano_topside.png) ![nano+connections](https://github.com/dicarlolab/mkturk/blob/master/archive/hardware_v1/BLENano_connections.jpg)
 
-Piggyback ble nano on arduino micro in generation 1 box ![nano+micro](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/CompletedBox_plusBLE.JPG)  
+Piggyback ble nano on arduino micro in generation 1 box ![nano+micro](https://github.com/dicarlolab/mkturk/blob/master/archive/hardware_v1/CompletedBox_plusBLE.JPG)  
   
-Simple box for just the ble nano ![nano box](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/BLENano_simplebox.png)  
+Simple box for just the ble nano ![nano box](https://github.com/dicarlolab/mkturk/blob/master/archive/hardware_v1/BLENano_simplebox.png)  
 
