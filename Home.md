@@ -26,9 +26,9 @@ This is a work-in-progress.
 * ~~Convert mkturk v1 code to work with Dropbox API v2.~~ 
 * Create a codebase that allows for variants of the delayed AFC match-to-sample task template to be easily written (e.g. stimulus-response, serial target match-to-sample, n-back)
 * In the spirit of v1's params.txt system, have a human-readable, online interface that can be used to specify aspects of the monkey's task while it is running
-* ~~Streamline the current process for adding novel stimuli to a preexisting task 
+* ~~Streamline the current process for adding novel stimuli to a preexisting task~~ 
 	* automate the packing of images 
-	* remove the user's responsibility to follow hard-coded naming / folder-ing conventions on the user's image files~~
+	* remove the user's responsibility to follow hard-coded naming / folder-ing conventions on the user's image files
 * ~~Replicate the functionality of "automator.js" - a task-switching automator that allows for automated traversal through a monkey training pipeline~~
 * Add a functionality for automatically archiving tasks and stimulus images, and enabling one-command recreation of previous task HTMLs for record-keeping / replication / inheritance purposes
 * Automate database storage of monkey psychophysics data to a local lab server (e.g. dicarlo5), in line with the lab specified data format
