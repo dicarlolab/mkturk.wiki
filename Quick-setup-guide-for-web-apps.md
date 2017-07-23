@@ -4,9 +4,7 @@ Here are the steps for creating a dropbox hosted webpage.
 ### 0 - Get a dropbox account if you don't already have one
 
 ### 1 - Url & folder creation
-- Go to [create redirect_url page for static web apps]
-(https://dl.dropboxusercontent.com/spa/pjlfdak1tmznswp/powered_by.js/public/index.html) and enter name of your app to generate a link
-- Copy the link
+You will need to host the html/javascript code on a web service as dropbox no longer hosts web apps (will store html but not load up as a web page). However, all other file storage -- parameters, stimuli, and data -- is handled through dropbox in mkturk_dropbox.js
 
 ### 2 - Go to Dropbox Developers
 - click "Create your app"
