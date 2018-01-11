@@ -1,4 +1,7 @@
 autoconnect (ble: turn on device bluetooth + manual ble device selection)
+disconnect less likely
+connect multiple devices simultaneously
+can choose from different transfer types (size, speed, control)
 
 ?10ms roundtrip (ble: 100 ms)
 
