@@ -182,3 +182,11 @@ return p
 For basic image draws, the current implementation #1 is sufficient. In the future, [offscreen canvases](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas) should be used once they become available. This feature gives _true concurrency_ as rendering is done in a separate thread off screen and then the bitmap is transferred onscreen. Current implementations lack true concurrency, so that the main thread has to handle canvas operations and can become bottlenecked.
 
 https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/
+
+https://html.spec.whatwg.org/multipage/canvas.html#the-offscreencanvas-interface
+
+Rendering webgl using the commit API - 
+https://github.com/jdashg/misc/tree/master/webgl-from-worker
+
+Using one webgl to render many canvases - 
+https://github.com/jdashg/misc/blob/master/webgl-one-to-many/index.html
