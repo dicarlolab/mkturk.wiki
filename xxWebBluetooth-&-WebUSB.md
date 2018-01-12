@@ -2,12 +2,16 @@
 Compared to a system app, a web app is limited in interfacing with external hardware. However, new APIs are emerging that allow the browser to communicate with external devices. Web Bluetooth is one example, and WebUSB are another example. mkturk has implementations of both for sending a signal to trigger an external device and receiving messages back from that device (two-way communication), and you can choose which communication technology (bluetooth or USB) serves your hardware needs.
 
 ### Resources
-Overview:
+**Overview:**
+* [Web Bluetooth Overview](https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web)
+* [WebUSB Overview](https://developers.google.com/web/updates/2016/03/access-usb-devices-on-the-web)
 
-API Spec:
+**API Spec:**
+* [Web Bluetooth API Spec](https://webbluetoothcg.github.io/web-bluetooth/)
+* [WebUSB API Spec](https://wicg.github.io/webusb/)
 
-GitHub:
-
+**GitHub:**
+* [Web Bluetooth GitHub](https://github.com/WebBluetoothCG/web-bluetooth)
 * [WebUSB GitHub](https://github.com/WICG/webusb)
 
 ### Web Bluetooth versus WebUSB
