@@ -1,3 +1,6 @@
+### Brief Background
+Compared to a system app, a web app is limited in interfacing with external hardware. However, new APIs are emerging that allow the browser to communicate with other devices. WebBluetooth is one example.
+
 autoconnect (ble: turn on device bluetooth + manual ble device selection)
 
 disconnect less likely
