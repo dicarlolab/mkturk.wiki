@@ -4,15 +4,15 @@ Compared to a system app, a web app is limited in interfacing with external hard
 ### Web Bluetooth versus WebUSB
 Both BLE (bluetooth low energy) and USB are proven connection technologies that are universally available on almost all devices. Either can be used if all you need is to send small amounts of information (bytes), infrequently (100 ms). For high bandwidth applications (data size or speed), WebUSB is recommended. Here are the pros & cons of both platforms:
 
-* Supported Devices (BLE): Web Bluetooth only works with bluetooth smart (aka bluetooth low energy or ble). This is a slower but low energy implementation of bluetooth. Any device that implements GATT characteristics and attributes can be queried by the Web Bluetooth API. On the other hand, device firmware needs to be updated for WebUSB. There is already an implementation for the Arduino, but if you want other devices, this may be a more involved process as WebUSB is very new. For now, the edge goes to Web Bluetooth in flexibility of supported devices.
+* **Supported Devices** (_BLE_): Web Bluetooth only works with bluetooth smart (aka bluetooth low energy or ble). This is a slower but low energy implementation of bluetooth. Any device that implements GATT characteristics and attributes can be queried by the Web Bluetooth API. On the other hand, device firmware needs to be updated for WebUSB. There is already an implementation for the Arduino, but if you want other devices, this may be a more involved process as WebUSB is very new. For now, the edge goes to Web Bluetooth in flexibility of supported devices.
 
-* Ease of Connecting (USB): With WebUSB, you are physically plugging the device in, so it is explicitly paired with the corresponding hardware. Furthermore, you can auto-connect to USB devices on page load if you've already granted permission previously. So most of the time, you don't need to do anything other than plug in the hardware. For Web Bluetooth, you have to manually select the device on every page load.
+* **Ease of Connecting** (_USB_): With WebUSB, you are physically plugging the device in, so it is explicitly paired with the corresponding hardware. Furthermore, you can auto-connect to USB devices on page load if you've already granted permission previously. So most of the time, you don't need to do anything other than plug in the hardware. For Web Bluetooth, you have to manually select the device on every page load.
 
-* Robustness of Connection (Tie): Because of the physical USB connection, it unlikely to be easily disconnected. However, in our experience BLE is quite robust. Since it's wireless, this reduces the amount of wires (though we use a USB hub to combine arduino + battery power into a single connection into the tablet).
+* **Robustness of Connection** (_Tie_): Because of the physical USB connection, it unlikely to be easily disconnected. However, in our experience BLE is quite robust. Since it's wireless, this reduces the amount of wires (though we use a USB hub to combine arduino + battery power into a single connection into the tablet).
 
-* Multiple Simultaneous Devices (USB): Currently, Web Bluetooth is limited to a single device. You can connect multiple simultaneous devices with USB.
+* **Multiple Simultaneous Devices** (_USB_): Currently, [web bluetooth is limited to a single device](https://medium.com/@urish/is-now-a-good-time-to-start-using-web-bluetooth-hint-yes-yes-it-is-99e998d7b9f6). You can connect multiple simultaneous devices with USB.
 
-* Transfer Speed:
+* **Transfer Speed** (_USB_): We observe 100-200ms roundtrip times in our mkturk Web Bluetooth implementation and 10ms roundtrip times in our mkturk WebUSB implementation. However, it is important to note that we haven't fully explored the potential of WebUSB (see Transfer Size & Types below).
 
 * Transfer Size:
 
