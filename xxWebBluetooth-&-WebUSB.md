@@ -1,12 +1,21 @@
 ### Brief Background
-Compared to a system app, a web app is limited in interfacing with external hardware. However, new APIs are emerging that allow the browser to communicate with external devices. Web Bluetooth is one example, and WebUSB are another example. mkturk has implementations of both for sending a signal to trigger an external device and receiving messages from the device, and you can choose which communication technology (bluetooth or USB) serves your hardware needs.
+Compared to a system app, a web app is limited in interfacing with external hardware. However, new APIs are emerging that allow the browser to communicate with external devices. Web Bluetooth is one example, and WebUSB are another example. mkturk has implementations of both for sending a signal to trigger an external device and receiving messages back from that device (two-way communication), and you can choose which communication technology (bluetooth or USB) serves your hardware needs.
+
+### Resources
+Overview:
+
+API Spec:
+
+GitHub:
+
+* [WebUSB GitHub](https://github.com/WICG/webusb)
 
 ### Web Bluetooth versus WebUSB
 Both BLE (bluetooth low energy) and USB are proven connection technologies that are universally available on almost all devices. Either can be used if all you need is to send small amounts of information (bytes), infrequently (100 ms). For high bandwidth applications (data size or speed), WebUSB is recommended. Here are the pros & cons of both platforms:
 
-* **Supported Devices** (_BLE_): Web Bluetooth only works with bluetooth smart (aka bluetooth low energy or ble). This is a slower but low energy implementation of bluetooth. Any device that implements GATT characteristics and attributes can be queried by the Web Bluetooth API. On the other hand, device firmware needs to be updated for WebUSB. There is already an implementation for the Arduino, but if you want other devices, this may be a more involved process as WebUSB is very new. For now, the edge goes to Web Bluetooth in flexibility of supported devices.
+* **Supported Devices** (_BLE_): Web Bluetooth only works with bluetooth smart (aka bluetooth low energy or ble). This is a slower but low energy implementation of bluetooth. Any device that implements GATT characteristics and attributes can be queried by the Web Bluetooth API. On the other hand, [device firmware needs to be updated for webusb](https://medium.com/@kennethrohde/program-a-smart-device-directly-no-install-needed-cd8b29320d76). There is already [a WebUSB implementation for the Arduino](https://github.com/webusb/arduino), but if you want other devices, this may be a more involved process as WebUSB is very new. For now, the edge goes to Web Bluetooth in flexibility of supported devices.
 
-* **Ease of Connecting** (_USB_): With WebUSB, you are physically plugging the device in, so it is explicitly paired with the corresponding hardware. Furthermore, you can auto-connect to USB devices on page load if you've already granted permission previously. So most of the time, you don't need to do anything other than plug in the hardware. For Web Bluetooth, you have to manually select the device on every page load.
+* **Ease of Connecting** (_USB_): With WebUSB, you are physically plugging the device in, so it is explicitly paired with the corresponding hardware. Furthermore, you can _auto-connect to USB devices on page load_ if you've already granted permission previously. So most of the time, you don't need to do anything other than plug in the hardware. For Web Bluetooth, you have to manually select the device on every page load.
 
 * **Robustness of Connection** (_Tie_): Because of the physical USB connection, it unlikely to be easily disconnected. However, in our experience BLE is quite robust. Since it's wireless, this reduces the amount of wires (though we use a USB hub to combine arduino + battery power into a single connection into the tablet).
 
@@ -18,15 +27,7 @@ Both BLE (bluetooth low energy) and USB are proven connection technologies that 
 
 * Transfer Types:
 
-autoconnect (ble: turn on device bluetooth + manual ble device selection)
-
-disconnect less likely
-
-connect multiple devices simultaneously
-
 can choose from different transfer types (size, speed, control)
-
-?10ms roundtrip (ble: 100 ms)
 
 http://projectsfromtech.blogspot.com/2013/09/combine-2-bytes-into-int-on-arduino.html
 http://forum.arduino.cc/index.php?topic=396450.0
