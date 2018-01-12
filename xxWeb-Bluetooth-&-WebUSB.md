@@ -27,7 +27,7 @@ Both BLE (bluetooth low energy) and USB are proven connection technologies that 
 
 * **Transfer Speed** (_USB_): We observe 100-200ms roundtrip times in our mkturk Web Bluetooth implementation and 10ms roundtrip times in our mkturk WebUSB implementation. However, it is important to note that we haven't fully explored the potential of WebUSB (see Transfer Size & Types below).
 
-* Transfer Size:
+* **Transfer Size**: The exact bandwidth of BLE depends on the connection configuration and specific device. You can read more about ble bandwdiths here. In practice, you can send on the order of a few kilobytes per second and there is an upper limit of ~100 bytes per packet or communication event. While we haven't tested the full potential of WebUSB yet, suffice it to say, _we expect WebUSB (o(10^3 kb/sec)) to allow 2-3 orders of magnitude greater bandwidth than WebBluetooth (O(1kb/sec))_.
 
 * Transfer Types:
 
