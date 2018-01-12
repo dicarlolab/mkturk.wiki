@@ -1,5 +1,5 @@
 ### Brief Background
-Compared to a system app, a web app is limited in interfacing with external hardware. However, new APIs are emerging that allow the browser to communicate with external devices. Web Bluetooth is one example, and WebUSB are another example. mkturk has implementations of both for sending a signal to trigger an external device and receiving messages back from that device (two-way communication), and you can choose which communication technology (bluetooth or USB) serves your hardware needs.
+Compared to a system app, a web app is limited in interfacing with external hardware. However, new APIs are emerging that allow the browser to communicate with external devices. Web Bluetooth is one example, and WebUSB is another example. mkturk has implementations of both for basic operations such as sending a signal to trigger an external device and receiving messages back from that device (two-way communication). In terms of choosing which communication technology, BLE or USB, serves your hardware needs, think of BLE as useful for infrequent polling of basic sensors (beacons, RFID tags) given its low speed and bandwidth. For applications such as controlling a mouse or transmitting audio, then the faster, higher bandwidth USB connection is warranted.
 
 ### Resources
 **Overview**
@@ -27,11 +27,9 @@ Both BLE (bluetooth low energy) and USB are proven connection technologies that 
 
 * **Transfer Speed** (_USB_): We observe 100-200ms roundtrip times in our mkturk Web Bluetooth implementation and 10ms roundtrip times in our mkturk WebUSB implementation. However, it is important to note that we haven't fully explored the potential of WebUSB (see Transfer Size & Types below).
 
-* **Transfer Size**: The exact bandwidth of BLE depends on the connection configuration and specific device. You can read more about ble bandwdiths here. In practice, you can send on the order of a few kilobytes per second and there is an upper limit of ~100 bytes per packet or communication event. While we haven't tested the full potential of WebUSB yet, suffice it to say, _we expect WebUSB (o(10^3 kb/sec)) to allow 2-3 orders of magnitude greater bandwidth than WebBluetooth (O(1kb/sec))_.
+* **Transfer Size** (_USB_): The exact bandwidth of BLE depends on the connection configuration and specific device limitations. You can read more about ble bandwdiths [here](https://punchthrough.com/blog/posts/maximizing-ble-throughput-on-ios-and-android) and also [see this plot](https://atmosphere.anaren.com/wiki/File:Conn_interval-throughput_PNG.png). In practice, you can send on the order of a few kilobytes per second and there is an upper limit of ~100 bytes per packet or communication event. While we haven't tested the full potential of WebUSB yet, suffice it to say, _we expect WebUSB (o(10^3 kb/sec)) to allow 2-3 orders of magnitude greater bandwidth than WebBluetooth (O(1kb/sec))_.
 
-* Transfer Types:
-
-can choose from different transfer types (size, speed, control)
+* **Transfer Types** (_USB_): You have can set connection interval in some cases to change the speed. In WebUSB, you have more options for connection type - bulk (data), isochronous (audio,video), and interrupt (blocking for temporal precision). 
 
 http://projectsfromtech.blogspot.com/2013/09/combine-2-bytes-into-int-on-arduino.html
 http://forum.arduino.cc/index.php?topic=396450.0
