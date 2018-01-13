@@ -193,3 +193,6 @@ https://github.com/jdashg/misc/blob/master/webgl-one-to-many/index.html
 
 Discussion of use of synch/async offscreen:
 https://github.com/w3ctag/design-reviews/issues/141
+
+Proposal for future changes to make various animations possible - 
+https://github.com/junov/OffscreenCanvasAnimation/blob/master/OffscreenCanvasAnimation.md
