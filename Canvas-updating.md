@@ -196,3 +196,6 @@ https://github.com/w3ctag/design-reviews/issues/141
 
 Proposal for future changes to make various animations possible - 
 https://github.com/junov/OffscreenCanvasAnimation/blob/master/OffscreenCanvasAnimation.md
+
+VERY GOOD video overviewing canvas optimization (image loading, animation) - especially see last slide summary - 
+https://www.youtube.com/watch?v=wkDd-x0EkFU
