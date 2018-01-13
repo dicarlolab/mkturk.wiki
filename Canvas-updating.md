@@ -190,3 +190,6 @@ https://github.com/jdashg/misc/tree/master/webgl-from-worker
 
 Using one webgl to render many canvases - 
 https://github.com/jdashg/misc/blob/master/webgl-one-to-many/index.html
+
+Discussion of use of synch/async offscreen:
+https://github.com/w3ctag/design-reviews/issues/141
