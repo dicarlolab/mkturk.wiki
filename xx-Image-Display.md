@@ -7,7 +7,7 @@ The drawImage command will load an image into a 2D canvas context = canvas.getCo
 2. In principle, the offscreenCanvas api allows use of webworkers to draw into the offscreen canvas context. However, this only works for webgl contexts. Webworkers are severely constrained in the type of data they can transfer to and from the main thread and the javascript/dom operations they can perform. Currently, webworkers cannot transfer 2d canvas contexts.  
 
 **Bottom Line:** The best method for rendering images is to use the canvas 2d context on the main thread. There you have control over how pixels will appear, and in practice, we can achieve 60 fps for movies just by swapping 2d canvases. An alternative is to create an offscreenCanvas and have it render upcoming frames then transfer them to the visible canvas:   
-```
+```javascript
 var bitmap = this.transferToImageBitmap();
 destinationcanvas.transferFromImageBitmap(bitmap);
 ```
@@ -22,12 +22,41 @@ var worker = new Worker('offscreenworker.js');
 worker.postMessage({cmd: 'start', canvas: offscreen, 
 					innerWidth: window.innerWidth,
 					innerHeight: window.innerHeight,
-					devicePixelRatio: window.devicePixelRatio,
-					images: images}, [offscreen,images]);
+					devicePixelRatio: window.devicePixelRatio
+			}, [offscreen]); // where the second argument are transferable (no copy) data
+//when ready to draw
 worker.postMessage({cmd: 'renderFrame',idx: canvas.currentframe});
+```javascript
+And in the worker:
+onmessage = function(e) {
+	var data = e.data;
+	switch (data.cmd) {
+	case 'start':
+		initCanvas(e.data.canvas,e.data.devicePixelRatio,
+					e.data.innerWidth,e.data.innerHeight)
+		self.postMessage('WORKER STARTED: ' + data.cmd);
+		break;
+	case 'render':
+		renderFrame(i); //,images,canvasWidth,canvasHeight,canvasScale)
+	case 'stop':
+	  self.postMessage('WORKER STOPPED: ' + data.cmd +
+					   '. (buttons will no longer work)');
+	  self.close(); // Terminates the worker.
+	  break;   
+	default:
+	  self.postMessage('Unknown command: ' + data.cmd);
+	}
+  postMessage(workerResult);
+}
+function initCanvas(args){
+//canvas initialization, formatting
+}
+
+function renderFrame(i,canvasWidth,canvasHeight,canvasScale){
+//rendering operations
+	offscreencanvas.getContext('webgl').commit();
+}
 ```
-
-
 
 The issues involved in producing fast, light image presentations
 Where web workers and transferrable objects come in
