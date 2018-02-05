@@ -16,7 +16,7 @@ Unfortunately, this transfers a bitmap which may not be scaled appropriately on 
 ### Webgl Context -- canvas.getContext('webgl')
 Webgl is meant for rendering 2D & 3D graphics. If you're using webgl, then more options open up as far as working off the main thread using webworkers. In main, you would do something like:
 
-`
+```javascript
 var offscreen = canvas.objs[0].transferControlToOffscreen();
 var worker = new Worker('offscreenworker.js');
 worker.postMessage({cmd: 'start', canvas: offscreen, 
@@ -25,7 +25,7 @@ worker.postMessage({cmd: 'start', canvas: offscreen,
 					devicePixelRatio: window.devicePixelRatio,
 					images: images}, [offscreen,images]);
 worker.postMessage({cmd: 'renderFrame',idx: canvas.currentframe});
-`
+```
 
 
 
