@@ -26,8 +26,11 @@ worker.postMessage({cmd: 'start', canvas: offscreen,
 			}, [offscreen]); // where the second argument are transferable (no copy) data
 //when ready to draw
 worker.postMessage({cmd: 'renderFrame',idx: canvas.currentframe});
+```
+
+And in the worker, you would handle all drawing operations offscreen prior to committing to the visible parent canvas:
+
 ```javascript
-And in the worker:
 onmessage = function(e) {
 	var data = e.data;
 	switch (data.cmd) {
