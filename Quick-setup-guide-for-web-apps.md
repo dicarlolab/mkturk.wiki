@@ -13,9 +13,9 @@ You will need to host the html/javascript code on a web service as dropbox no lo
 - also copy app key which will need to be placed in .html for client authorization
 
 ### 3 - Create your .html file
-- go to "Static Web Apps" in your dropbox and save the .html there (e.g. ~/Dropbox (MIT)/Apps/Static Web Apps/mkturk/public/mkturk.html)
 - don't forget to include the appropriate app key that was generated on the Dropbox Developers site
 - use the dropbox javascript api v2 if you need to read/write files in your dropbox from within the web app
 - see code in this repository for example .html files
+- find a host for your web app like github pages, google firebase, or amazon
 
 ### 4 - Enter the URL into a browser and start your web app!
