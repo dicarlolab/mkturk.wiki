@@ -6,14 +6,27 @@ The drawImage command will load an image into a 2D canvas context = canvas.getCo
 1. For one thing, the offscreenCanvas API only works by transferring bitmaps to the visible canvas context=visiblecanvas.getContext('bitmaprenderer'). This bitmap transfer works fine until you have a device with a retina display (e.g. 2:1 physical:logical pixel ratio). Here, you get **aliasing** because the bitmap gets rescaled to match the physical pixel size of the retina display, **losing the crispness of the image**. Normally, this would have been handled by the scale operation on the 2d canvas context's backingStore, but when you use a bitmaprenderer context, you don't have access to this rescaling functionality.
 2. In principle, the offscreenCanvas api allows use of webworkers to draw into the offscreen canvas context. However, this only works for webgl contexts. Webworkers are severely constrained in the type of data they can transfer to and from the main thread and the javascript/dom operations they can perform. Currently, webworkers cannot transfer 2d canvas contexts.  
 
-**Bottom Line:** The best method for rendering images is to use the canvas 2d context on the main thread. There you have control over how pixels will appear, and in practice, we can achieve 60 fps for movies just by swapping 2d canvases. An alternative is to create an offscreenCanvas and have it render upcoming frames then transfer them to the visible canvas   
+**Bottom Line:** The best method for rendering images is to use the canvas 2d context on the main thread. There you have control over how pixels will appear, and in practice, we can achieve 60 fps for movies just by swapping 2d canvases. An alternative is to create an offscreenCanvas and have it render upcoming frames then transfer them to the visible canvas:   
 ```
 var bitmap = this.transferToImageBitmap();
 destinationcanvas.transferFromImageBitmap(bitmap);
 ```
-. Unfortunately, this transfers a bitmap which may not be scaled appropriately on retina display devices. Furthermore, in our speed tests, this offscreen method and direct rendering are achieving similar frame rates. So if you can limit your frame operation to simple image draws with limited other computations, you should experience good display performance given the cpu/gpu capabilities of most modern devices.
+Unfortunately, this transfers a bitmap which may not be scaled appropriately on retina display devices. Furthermore, in our speed tests, this offscreen method versus direct rendering is achieving similar frame rates. So if you can limit your frame operation to simple image draws with limited other computations, you should experience good display performance given the cpu/gpu capabilities of most modern devices.
 
-### Webgl Context
+### Webgl Context -- canvas.getContext('webgl')
+Webgl is meant for rendering 2D & 3D graphics. If you're using webgl, then more options open up as far as working off the main thread using webworkers. In main, you would do something like:
+
+```
+var offscreen = canvas.objs[0].transferControlToOffscreen();
+var worker = new Worker('offscreenworker.js');
+worker.postMessage({cmd: 'start', canvas: offscreen, 
+					innerWidth: window.innerWidth,
+					innerHeight: window.innerHeight,
+					devicePixelRatio: window.devicePixelRatio,
+					images: images}, [offscreen,images]);
+worker.postMessage({cmd: 'renderFrame',idx: canvas.currentframe});
+```
+
 
 
 The issues involved in producing fast, light image presentations
