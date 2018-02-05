@@ -25,7 +25,7 @@ worker.postMessage({cmd: 'start', canvas: offscreen,
 					devicePixelRatio: window.devicePixelRatio
 			}, [offscreen]); // where the second argument are transferable (no copy) data
 //when ready to draw
-worker.postMessage({cmd: 'renderFrame',idx: canvas.currentframe});
+worker.postMessage({cmd: 'renderFrame',args: renderingargs});
 ```
 
 And in the worker, you would handle all drawing operations offscreen prior to committing to the visible parent canvas:
@@ -60,14 +60,7 @@ function renderFrame(i,canvasWidth,canvasHeight,canvasScale){
 	offscreencanvas.getContext('webgl').commit();
 }
 ```
-
-The issues involved in producing fast, light image presentations
-Where web workers and transferrable objects come in
-The canvas way of doing things
-Retina Display Sampling Strategy
-Device Pixel Ratio
-Backing Store Ratio
-
+This code pattern would be useful for animations or rendering of parametrically generated stimuli. However, not having made a full implementation yet, it is unclear how retina displays would be handled 
 The two new modes in the new offscreen canvas
 Major limitation is that really meant for webgl which could be an advantage for parametric stimuli
 how is backingstore handled in offscreen canvas
