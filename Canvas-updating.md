@@ -16,6 +16,8 @@ Method 1 performed as well or better than Methods 2 & 3, so it is still the pref
 
 ### Pseudo-code for methods 1-3
 
+**1 - Swap current and new canvas using zIndex:** Pre-render canvases. Bring the new canvas to foreground and move the current canvas back by setting CSS zIndex property.
+```javascript
 // ========== 1 ===========  
 // Promise: display trial images  
 function displayTrial(sequence,tsequence){
@@ -59,7 +61,10 @@ window.requestAnimationFrame(updateCanvas); // kick off async work
 return p
 } //displayTrial
 // ========== 1 ===========
+```
 
+**2 - Render new canvas into destination using drawImage:** Have a fixed foreground (destination) canvas. Use drawImage to render the new canvas into the destination canvas.
+```javascript
 // ========== 2 ===========  
 // Promise: display trial images  
 function displayTrial(sequence,tsequence){  
@@ -104,7 +109,10 @@ window.requestAnimationFrame(updateCanvas); // kick off async work
 return p
 } //displayTrial  
 //=========== 2 =============
+```
 
+**3 - Move new canvases into foreground only. In later cleanup, move to background:** Only move new canvases to foreground. Once display sequence is done, move all canvases to background prior to next display issue.
+```javascript
 // ========== 3 ===========  
 function displayTrial(sequence,tsequence){  
 	var resolveFunc  
@@ -175,8 +183,7 @@ window.requestAnimationFrame(updateCanvasStack); // kick off async work
 return p  
 } //moveCanvasesToBack  
 // ========== 3 ===========
-
-
+```
 
 # Future Directions
 For basic image draws, the current implementation #1 is sufficient. In the future, [offscreen canvases](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas) should be used once they become available. This feature gives _true concurrency_ as rendering is done in a separate thread off screen and then the bitmap is transferred onscreen. Current implementations lack true concurrency, so that the main thread has to handle canvas operations and can become bottlenecked.
