@@ -8,7 +8,7 @@ The goal in mkturk is to deliver images or frames of a movie at the fastest spee
 
 Currently, two rendering modes are generally useful. The first is for drawing the pixel based content of images, the second is the rendering of 3D scenes using webgl graphics api.
 
-If you are really interested in knowing more about the issues around image displays in javascript, this is a [VERY GOOD video overviewing canvas optimization](https://www.youtube.com/watch?v=wkDd-x0EkFU) - especially see last slide summary.
+If you are really interested in knowing more about the issues around image displays in javascript, this is a [very good video overviewing canvas optimization](https://www.youtube.com/watch?v=wkDd-x0EkFU) - especially see last slide summary.
 
 ### 2D Image Context -- canvas.getContext('2d')
 The drawImage command will render an image into a 2D canvas _context = canvasobject.getContext('2d')_. When showing a sequence of images, it would be nice to load the upcoming image offscreen and concurrently (parallel thread) while the current image displays. However, because of limitations on how web workers operate, they aren't compatible with 2D contexts. It is still possible to use an offScreenCanvas to feed a visible canvas. While the current frame is waiting to be displayed on the next refresh, the offScreenCanvas can prepare the upcoming frame (think double buffering). This transfer is done via a _no copy_ operation of the bitmap, and the offscreenCanvas can feed multiple canvases, making this a memory efficient solution. The only drawback is that rendering, though happening offscreen, is still done using the main thread.  
