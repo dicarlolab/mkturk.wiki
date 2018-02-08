@@ -26,7 +26,7 @@ offscreen.renderFrame = function(args){
 };
 ```
 
-```
+```javascript
 // ANIMATION LOOP
 offscreen.renderFrame(args); //prepare first frame
 function displayImages(){
