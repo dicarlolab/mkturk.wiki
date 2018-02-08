@@ -71,27 +71,18 @@ worker.postMessage({cmd: 'renderFrame',args: renderingargs});
 ```javascript
 //ANIMATION LOOP
 function displayImages() {
-	window.requestAnimationFrame(updateCanvasOrder)
+	window.requestAnimationFrame(updateCanvas)
 	var starttime = null
-	function updateCanvasOrder(timestamp){
-		if (!starttime) starttime = timestamp //initialize starttime
-		if (timestamp - starttime > canvas.tsequence[canvas.currentframe]){
-			canvas.tsequenceActual[canvas.currentframe] = timestamp - starttime
-			canvas.currentframe = canvas.currentframe + 1
+	function updateCanvas(timestamp){
+		worker.postMessage({cmd: 'renderFrame',idx: canvas.currentframe});
 
-			worker.postMessage({cmd: 'renderFrame',
-								idx: canvas.currentframe});
-		}
-		if (canvas.currentframe < canvas.sequence.length){
+		if still rendering {
 			window.requestAnimationFrame(updateCanvasOrder)
 		}
-		else{
-			//Once done displaying, report on timing of display draws
-			displayStats()
-		}
+		else {//done}
 	}
 }
-
+```
 And in the worker, you would handle all drawing operations offscreen prior to committing to the visible parent canvas:
 
 ```javascript
@@ -124,14 +115,9 @@ function renderFrame(i,canvasWidth,canvasHeight,canvasScale){
 	offscreencanvas.getContext('webgl').commit();
 }
 ```
-This code pattern would be useful for animations or rendering of parametrically generated stimuli. However, not having made a full implementation yet, it is unclear how retina displays would be handled 
-The two new modes in the new offscreen canvas
-Major limitation is that really meant for webgl which could be an advantage for parametric stimuli
-how is backingstore handled in offscreen canvas
+This code pattern would be useful for animations or rendering of parametrically generated stimuli. For retina displays, you would follow the same canvas and backingStore set up as for 2D contexts. The logical screen size would be specificed in the canvas.style.width/height property. The physical pixel (retina display) workspace would be defined for the backingStore (canvas.width/height) and webgl context sizes.
 
-
-
-DPI for fleet of tablets
+DPI for many tablets and phones
 264 dpi - Samsung Galaxy Tab S2 9.7  
 281 dpi - Nexus 9  
 287 dpi - Samsung Galaxy S 10.5  
@@ -140,6 +126,4 @@ DPI for fleet of tablets
 458 dpi - Apple iPhone X  
 538 dpi - Google Pixel 2 XL  
 
-Unit tests: bump on line for different number of pixels, vernier at different pixel spacings
-Results of fps tests
-Effect of memory load
+Unit tests: qr code, white pixel noise, bump on line for different number of pixels, vernier at different pixel spacings
