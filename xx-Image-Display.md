@@ -13,9 +13,18 @@ The drawImage command will render an image into a 2D canvas _context = canvasobj
 
 ```javascript
 // CANVAS SETUP
+
+// The drawing workspace is the total physical pixels and is the size of the desired bitmap from offscreenCanvas.
+var visiblecanvas.width = window.innerWidth*window.devicePixelRatio
+var visiblecanvas.height = window.innerHeight*window.devicePixelRatio
+
+// The CSS size of the canvas is in logical pixels and is actual canvas coordinates (e.g. locations of user touches)
+visiblecanvas.style.width = window.innerWidth + "px"
+visiblecanvas.style.height = window.innerHeight + "px"
+
 var destinationcontext = visiblecanas.getContext("bitmaprenderer");
 
-var offscreen = new OffscreenCanvas(visiblecanvas.width,visiblecanvas.height);
+var offscreen = new OffscreenCanvas(visiblecanvas.width,visiblecanvas.height); //should be # of physical pixels 
 var offscreenContext = offscreen.getContext('2d');
 offscreen.commitTo = function(destinationcontext) {
     var bitmap = this.transferToImageBitmap();
@@ -42,18 +51,14 @@ function displayImages(){
 }
 displayImages() //kick off display loop
 ```
-
-1. For one thing, the offscreenCanvas API only works by transferring bitmaps to the visible canvas context=visiblecanvas.getContext('bitmaprenderer'). This bitmap transfer works fine until you have a device with a retina display (e.g. 2:1 physical:logical pixel ratio). Here, you get **aliasing** because the bitmap gets rescaled to match the physical pixel size of the retina display, **losing the crispness of the image**. Normally, this would have been handled by the scale operation on the 2d canvas context's backingStore, but when you use a bitmaprenderer context, you don't have access to this rescaling functionality.
-2. In principle, the offscreenCanvas api allows use of webworkers to draw into the offscreen canvas context. However, this only works for webgl contexts. Webworkers are severely constrained in the type of data they can transfer to and from the main thread and the javascript/dom operations they can perform. Currently, webworkers cannot transfer 2d canvas contexts.  
-
-**Bottom Line:** The best method for rendering images is to use the canvas 2d context on the main thread. There you have control over how pixels will appear, and in practice, we can achieve 60 fps for movies just by swapping 2d canvases. An alternative is to create an offscreenCanvas and have it render upcoming frames then transfer them to the visible canvas:   
-Unfortunately, this transfers a bitmap which may not be scaled appropriately on retina display devices. Furthermore, in our speed tests, this offscreen method versus direct rendering is achieving similar frame rates. So if you can limit your frame operation to simple image draws with limited other computations, you should experience good display performance given the cpu/gpu capabilities of most modern devices.
+In our speed tests, the offscreen method versus direct rendering is achieving similar frame rates. If you can limit your frame operation to simple image draws with limited other computations, you should experience good display performance given the cpu/gpu capabilities of most modern devices.
 
 ### Webgl Context -- canvas.getContext('webgl')
-Webgl is meant for rendering 2D & 3D graphics. If you're using webgl, then more options open up as far as working off the main thread using webworkers. In main, you would do something like:
+Webgl is meant for rendering 2D & 3D graphics. If you're using webgl, then more options open up as far as working off the main thread using webworkers (which currently do not work with 2D contexts). In main, you would do something like:
 
 ```javascript
-var offscreen = canvas.objs[0].transferControlToOffscreen();
+// SEND OFFSCREEN CANVAS TO WORKER
+var offscreen = visiblecanvas.transferControlToOffscreen();
 var worker = new Worker('offscreenworker.js');
 worker.postMessage({cmd: 'start', canvas: offscreen, 
 					innerWidth: window.innerWidth,
@@ -63,6 +68,29 @@ worker.postMessage({cmd: 'start', canvas: offscreen,
 //when ready to draw
 worker.postMessage({cmd: 'renderFrame',args: renderingargs});
 ```
+```javascript
+//ANIMATION LOOP
+function displayImages() {
+	window.requestAnimationFrame(updateCanvasOrder)
+	var starttime = null
+	function updateCanvasOrder(timestamp){
+		if (!starttime) starttime = timestamp //initialize starttime
+		if (timestamp - starttime > canvas.tsequence[canvas.currentframe]){
+			canvas.tsequenceActual[canvas.currentframe] = timestamp - starttime
+			canvas.currentframe = canvas.currentframe + 1
+
+			worker.postMessage({cmd: 'renderFrame',
+								idx: canvas.currentframe});
+		}
+		if (canvas.currentframe < canvas.sequence.length){
+			window.requestAnimationFrame(updateCanvasOrder)
+		}
+		else{
+			//Once done displaying, report on timing of display draws
+			displayStats()
+		}
+	}
+}
 
 And in the worker, you would handle all drawing operations offscreen prior to committing to the visible parent canvas:
 
