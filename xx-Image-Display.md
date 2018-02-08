@@ -1,5 +1,12 @@
-## Goal for image display
-Our goal for a visual psychophysics experiment is to display images or frames of a movie with high temporal precision, ideally at the refresh rate of the screen. We would like to do this with minimal usage of memory and cpu resources on the main thread. As it turns, as of the date of writing, this is not entirely possible for pixel based frames or 2D contexts but is possible for webgl contexts. This presents a fork in the road in terms of implementation. For showing pixel based images, we will utilize 2D contexts running on the main thread, though this is slower, this is the most spatially precise way to display images. In the future, webgl is an option for 3D rendering of object environments where now we can do operations off of the main thread in a web worker working on an offscreen canvas and transfer into the onscreen canvas using a transferrable (no copy) object.
+## Image display desirables
+The goal in mkturk is to deliver images or frames of a movie at the fastest speed and highest precision possible. Because of advances in display hardware (retina display) and software (javascript), the speed and precision of image display in the browser has steadily improved. Here are few notable improvements:
+
+* timing: window.requestAnimationFrame can display images locked to the next screen refresh thanks in part to improved timing precision from the performance.now() function
+
+* resolution: retina displays and in particular those on tablets and smartphones are pushing dpi to new levels from >200 on tablets up to 538 dpi on the newest google pixel phone. This allows greater detail in image content. Alternatively, this allows viewers to be positioned much closer to screen, reducing space requirements, while still delivering rich content.
+
+* speed & memory: improvements in the canvas feature in javascript to utilize offScreenCanvas can reduce memory load of images (offScreenCanvas to render images using transferable (no copy) objects for distribution to visible canvases) and/or increase speed by rendering on a separate thread from main (webgl running on a web worker), 
+
 
 ### 2D Image Context -- canvas.getContext('2d')
 The drawImage command will load an image into a 2D canvas context = canvas.getContext('2d'). This is how images are rendered. When showing a sequence of images, it would be nice to load the upcoming image offscreen and concurrently (parallel thread) while the current image displays. However, both features are currently not implemented to produce the exact desired behavior.  
