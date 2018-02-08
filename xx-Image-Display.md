@@ -1,5 +1,5 @@
 ## Image display desirables
-The goal in mkturk is to deliver images or frames of a movie at the fastest speed and highest precision possible. Because of advances in display hardware (retina display) and software (javascript), the speed and precision of image display in the browser has steadily improved. Here are few notable improvements:
+The goal in mkturk is to deliver images or frames of a movie at the fastest speed and highest precision possible. Because of advances in display hardware (retina display) and software (javascript canvas), the speed and precision of image display in the browser has steadily improved. Here are few notable improvements:
 
 * timing: window.requestAnimationFrame can display images locked to the next screen refresh thanks in part to improved timing precision from the performance.now() function
 
@@ -7,9 +7,10 @@ The goal in mkturk is to deliver images or frames of a movie at the fastest spee
 
 * speed & memory: improvements in the canvas feature in javascript to utilize offScreenCanvas can reduce memory load of images (offScreenCanvas to render images using transferable (no copy) objects for distribution to visible canvases) and/or increase speed by rendering on a separate thread from main (webgl running on a web worker), 
 
+Currently, two rendering modes are generally useful. The first is for drawing the pixel based content of images, the second is the rendering of 3D scenes using webgl graphics api.
 
 ### 2D Image Context -- canvas.getContext('2d')
-The drawImage command will load an image into a 2D canvas context = canvas.getContext('2d'). This is how images are rendered. When showing a sequence of images, it would be nice to load the upcoming image offscreen and concurrently (parallel thread) while the current image displays. However, both features are currently not implemented to produce the exact desired behavior.  
+The drawImage command will load an image into a 2D canvas _context = canvasobject.getContext('2d')_. This is how images are rendered. When showing a sequence of images, it would be nice to load the upcoming image offscreen and concurrently (parallel thread) while the current image displays. However, both features are currently not implemented to produce the exact desired behavior.  
 1. For one thing, the offscreenCanvas API only works by transferring bitmaps to the visible canvas context=visiblecanvas.getContext('bitmaprenderer'). This bitmap transfer works fine until you have a device with a retina display (e.g. 2:1 physical:logical pixel ratio). Here, you get **aliasing** because the bitmap gets rescaled to match the physical pixel size of the retina display, **losing the crispness of the image**. Normally, this would have been handled by the scale operation on the 2d canvas context's backingStore, but when you use a bitmaprenderer context, you don't have access to this rescaling functionality.
 2. In principle, the offscreenCanvas api allows use of webworkers to draw into the offscreen canvas context. However, this only works for webgl contexts. Webworkers are severely constrained in the type of data they can transfer to and from the main thread and the javascript/dom operations they can perform. Currently, webworkers cannot transfer 2d canvas contexts.  
 
