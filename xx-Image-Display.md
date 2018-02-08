@@ -137,7 +137,7 @@ On a macbook pro, requestAnimationFrame does not drop frames (i.e. updates every
 
 Note: A slowdown is observed when using chrome developer tools on tablet device (e.g. Samsung Galaxy Tab S 10.5). When usb debugging is not connected, tablet performance is faster.
 
-## Approaches for requestAnimationFrame
+**Approaches for requestAnimationFrame:**
 I've tried 3 approaches to improve display performance prior to the availability of offscreenCanvas:  
 **1 - Swap current and new canvas using zIndex:** Pre-render canvases. Bring the new canvas to foreground and move the current canvas back by setting CSS zIndex property.
 
@@ -318,18 +318,15 @@ return p
 // ========== 3 ===========
 ```
 
-# Future Directions
-For basic image draws, the current implementation #1 is sufficient. However, [offscreen canvases](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas) can now be used (see top of this wiki). Some further reading on offscreenCanvas can be found here:
+# Further Reading
+[MDN spec for offscreen canvases](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas)
 
-https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/
+[motivating code pattern](https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/)
 
-https://html.spec.whatwg.org/multipage/canvas.html#the-offscreencanvas-interface
+[html canvas spec](https://html.spec.whatwg.org/multipage/canvas.html#the-offscreencanvas-interface)
 
-Rendering webgl using the commit API - 
-https://github.com/jdashg/misc/tree/master/webgl-from-worker
+[Rendering webgl using the commit API](https://github.com/jdashg/misc/tree/master/webgl-from-worker)
 
-Using one webgl to render many canvases - 
-https://github.com/jdashg/misc/blob/master/webgl-one-to-many/index.html
+[Using one webgl to render many canvases](https://github.com/jdashg/misc/blob/master/webgl-one-to-many/index.html)
 
-Discussion of use of synch/async offscreen:
-https://github.com/w3ctag/design-reviews/issues/141
+[Discussion of use of synch/async offscreen](https://github.com/w3ctag/design-reviews/issues/141)
