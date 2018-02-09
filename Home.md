@@ -5,7 +5,7 @@ Welcome to the mkturk wiki!
 
 The implemented code is very linear and long and by no means perfect. Now that this proof-of-concept system works, the intent is for anyone to be able to use it as a starting point for quickly implementing their own web-based, touchscreen systems. For additional examples, inquire about MMturk by shayo, ptap by mlee3142 both in DiCarlo lab or the implementation by W. Bendris in Conway lab. The goal of this repository is to give you resources to get up and running. Of course, we would love feedback on things you do differently or improve upon to relay those contributions back to the community. For our part, our future plans are below.
 
-# mkturk_v2
+# mkturk v2
 ### Desirables in order
 - ~~`Bluetooth capability:`~~ _(done)_ integrate bluetooth capability using chrome API. Requires android marshmallow.
 - ~~`Update dropbox functionality:`~~ _(done)_ dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is in having a stable place to store data that requires little administrative overhead. [More on dropbox API v2](http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android): http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android
