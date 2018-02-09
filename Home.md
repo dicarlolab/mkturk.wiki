@@ -5,14 +5,14 @@ Welcome to the mkturk wiki!
 
 The implemented code is very linear and long and by no means perfect. Now that this proof-of-concept system works, the intent is for anyone to be able to use it as a starting point for quickly implementing their own web-based, touchscreen systems. For additional examples, inquire about MMturk by shayo, ptap by mlee3142 both in DiCarlo lab or the implementation by W. Bendris in Conway lab. The goal of this repository is to give you resources to get up and running. Of course, we would love feedback on things you do differently or improve upon to relay those contributions back to the community. For our part, our future plans are below.
 
-
-### Desirables for mkturk_v2 in order
+# mkturk_v2 in order
+### Desirables in order
 - ~~`Bluetooth capability:`~~ _(done)_ integrate bluetooth capability using chrome API. Requires android marshmallow.
-- ~~`USB capability:`~~ _(done)_ integrate usb capability using chrome webusb API available in chrome 61+ allowing direct communication with an arduino.
 - ~~`Update dropbox functionality:`~~ _(done)_ dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is in having a stable place to store data that requires little administrative overhead. [More on dropbox API v2](http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android): http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android
 - ~~`Async/Await:`~~ _(done)_ syntax sugar on top of generators to make promise code more readable [google] (https://developers.google.com/web/fundamentals/getting-started/primers/async-functions), [microsoft](https://www.eternalcoding.com/?p=1942)  
 - ~~`Drag & Drop Image Loading:`~~ _(done)_ Objects are organized by label folders. New folders can be added without having to update code, simply add folder to parameter file. Folders should be organized by objects and images referred to by descriptive label that includes metaparameters and hash.
 - ~~`Automator improvements:`~~ _(done)_ create block modes to select subsets of images based on metaparameters or designated train/test splits.  
+- ~~`USB capability:`~~ _(done)_ integrate usb capability using chrome webusb API available in chrome 61+ allowing direct communication with an arduino.
 - ~~`Use offscreenCanvas for image rendering`~~ _(done)_
 - `Sensors:` Create plugins for RFID and weight sensors  
 - `Database functionality:` _(postponed)_ write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
