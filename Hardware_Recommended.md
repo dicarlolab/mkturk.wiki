@@ -1,14 +1,13 @@
-See the individual guides for conceptual and technical information on the hardware aspects of the behavioral system (pumps, display screens, bluetooth & usb, electronics & circuit). These guides are intended to help users make informed decisions on the type of hardware that best suits their application. The recommendation below is specific to one of our most recent implemented systems and, much like our code, is only meant to serve as a working starting point. We encourage you to purchase any of these items and try them before committing to a particular implementation.
+See the individual guides for conceptual and technical information on the hardware aspects of the behavioral system (pumps, display screens, bluetooth & usb, electronics & circuit). These guides are intended to help users make informed decisions on the type of hardware that best suits their application. The recommendation below is specific to one of our most recent implemented systems and, much like the code, is only meant to serve as a working starting point. We encourage you to purchase any of these items and try them before committing to a particular implementation.
 
 ### Touchscreen - [Google Pixel C](https://www.android.com/tablets/pixel-c/)
-Google Pixel C 10.5" Touchscreen
 
-### Pump - [Takasago SDMP306D](http://www.takasago-fluidics.com/products_pump/transfer/SDMP_D/) or [TCS Micropumps D250S-L](http://www.micropumps.co.uk/TCSD200Lrange.htm)
-Takasago Piezoelectric Pump 7mL/min
+### Pump - [Takasago SDMP306D](http://www.takasago-fluidics.com/products_pump/transfer/SDMP_D/) or [TCS Micropumps 
 
-Arduino Leonardo
+### Microcontroller - [Arduino Leonardo](https://store.arduino.cc/usa/arduino-leonardo-with-headers)
 
-Yoobao 20000 mAH Charger Bank
+### USB Battery Pack - [Yoobao 20000mAH Battery](https://www.amazon.com/Yoobao-P20000L-20000mAh-Portable-External/dp/B074J13HL4/ref=sr_1_3?ie=UTF8&qid=1518208481&sr=8-3&keywords=yoobao+20000mAh+charger+bank)
+
 
 
 
