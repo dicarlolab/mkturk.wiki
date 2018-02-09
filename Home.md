@@ -13,9 +13,9 @@ The implemented code is very linear and long and by no means perfect. Now that t
 - ~~`Drag & Drop Image Loading:`~~ _(done)_ Objects are organized by label folders. New folders can be added without having to update code, simply add folder to parameter file. Folders should be organized by objects and images referred to by descriptive label that includes metaparameters and hash.
 - ~~`Automator improvements:`~~ _(done)_ create block modes to select subsets of images based on metaparameters or designated train/test splits.  
 - ~~`USB capability:`~~ _(done)_ integrate usb capability using chrome webusb API available in chrome 61+ allowing direct communication with an arduino.
-- ~~`Use offscreenCanvas for image rendering`~~ _(done)_
-- `Add Google Drive Integration`
-- `Add Amazon Mechanical Turk Integration`
+- ~~`OffscreenCanvas for image rendering`~~ _(done)_
+- `Google Drive Integration`
+- `Amazon Mechanical Turk Integration`
 - `Sensors:` Create plugins for RFID and weight sensors  
 - ~~`Parameter GUI:`~~ _(postponed; instead added in situ parameter text editing at beginning of task)_ gui that allows user to view and set parameters for a given subject that day and for setting up training schedules for the automator. GUI could also display image previews or recent performance stats of subject.  
 - `Database functionality:` _(postponed)_ write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
