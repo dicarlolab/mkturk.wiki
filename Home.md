@@ -25,7 +25,7 @@ The implemented code is very linear and long and by no means perfect. Now that t
 
 This is a work-in-progress.  
 
-*`Liveplot Leaderboard:` Extend liveplot to show data for multiple subjects or extended performance history of one subject
+* `Liveplot Leaderboard:` Extend liveplot to show data for multiple subjects or extended performance history of one subject
 * `Inclusive Task Structuring:` Task is a set of screens with rules between screens. Each screen is a container of precisely specified images (x,y,t). This structure ideally will accommodate DMS, Go-No Go, SR, and N-back tasks.  
 * Add a functionality for automatically archiving tasks and stimulus images, and enabling one-command recreation of previous task HTMLs for record-keeping / replication / inheritance purposes
 * Base code which applies to every mkturk task - does universal things like specifying a base HTML template, logging to Dropbox / some DB, etc.
