@@ -117,7 +117,7 @@ function renderFrame(i,canvasWidth,canvasHeight,canvasScale){
 	offscreencanvas.getContext('webgl').commit();
 }
 ```
-This code pattern would be useful for animations or rendering of parametrically generated stimuli. For retina displays, you would follow the same canvas and backingStore set up as for 2D contexts. The logical screen size would be specificed in the canvas.style.width/height property. The physical pixel (retina display) workspace would be defined for the backingStore (canvas.width/height) and webgl context sizes.
+This code pattern would be useful for animations or rendering of parametrically generated stimuli. For using [webgl with retina displays](https://www.khronos.org/webgl/wiki/HandlingHighDPI), you would follow the same canvas and backingStore set up as for 2D contexts. The logical screen size would be specificed in the canvas.style.width/height property. The physical pixel (retina display) workspace would be defined for the backingStore (canvas.width/height) and webgl context sizes.
 
 ## DPI for tablets and smartphones
 264 dpi - Samsung Galaxy Tab S2 9.7  
