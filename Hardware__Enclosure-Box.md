@@ -2,7 +2,7 @@ For housing tablets and electronics, we have built enclosures that attach to the
 
 ## Large Enclosure
 This enclosure was made using an 80/20 extruded aluminum frame and has gone through a couple iterations.  
-![macaque](https://github.com/dicarlolab/mkturk/blob/master/hardware_v1/mkturk_enclosure_large.png)  
+![macaque](https://github.com/dicarlolab/mkturk/blob/master/archive/hardware_v1/mkturk_enclosure_large.png)  
 
 # General Box
 ![General Box](https://github.com/dicarlolab/mkturk/blob/master/images/BoxGeneral.jpg)  
