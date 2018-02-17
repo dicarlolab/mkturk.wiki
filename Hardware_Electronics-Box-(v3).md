@@ -50,30 +50,30 @@ Once you have made the board, you can simply upload the .brd file to manufacture
 
 Here is the simple arduino leonardo shield that is the current design. A lot of the components were pulled from the sparkfun or adafruit libraries for eagle. This design uses a full copper ground plane on the top side of the board.
 
-![EAGLE SCHEMATIC](https://drive.google.com/file/d/1q8_3IEq7-3xarYyW64sjuvrlzixdpaTq/view?usp=sharing)
+![EAGLE SCHEMATIC](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_eagle_schematic.png)
 
-![EAGLE BOARD](https://drive.google.com/file/d/1tWavyJcWjKhS_IRvfq5KzyI1lcmd8M9d/view?usp=sharing)
+![EAGLE BOARD](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_eagle_board.png)
 
-![OSHPARK TOP](https://drive.google.com/open?id=1tHWr88ELoqJOLUC-f0sUj8kdPTw4iTn8)
+![OSHPARK TOP](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_oshpark_top.png)
 
 ### PCB ASSEMBLY
 The best way to start is to attach the arduino headers first. Place the board upside down resting on the headers and solder on the bottom side of the board. As long as you pay attention to make sure the 4 headers are aligned before soldering, you should get a good fit of the shield to the Arduino. The same trick can be used to solder the 3 pin jumpers for 5V, 3V, and ground. You can insert them into the board and turn upside down, align, then solder.
 
-![adding stackable headers](https://drive.google.com/file/d/1c35DNOPHUDAzuAZxEXAnDxgltlTWV7zH/view?usp=sharing)
+![adding stackable headers](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_adding stackable header.png)
 
 Add the USB connectors next, that way you have full access to soldering their small terminals before adding other components.
 
-![adding USB connectors](https://drive.google.com/file/d/1e3OZJxyH-NGiPzCxFDtD5GWGTfSDyAcs/view?usp=sharing)
+![adding USB connectors](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_adding usb.png)
 
 Once the USB connectors are done, you can add the remaining components in any order you choose holding the DC jack to the penultimate step and the tall toggle switch to be the last component added.
 
-![adding remaining components except DC jack and toggle switch](https://drive.google.com/file/d/1qpoCRYNhv5j0eO8DlRX2pPC78ZmI2eKr/view?usp=sharing)
+![adding remaining components except DC jack and toggle switch](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_all except tall components.png)
 
-![completed boards](https://drive.google.com/open?id=1EA18Jr4ZIc8eEeMT3kbxs4aRx5xN_nBW)
+![completed boards](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_pcb assembled.png)
 
 Once you have completed the board, program the arduino, and add it to your mkturk system. Here is what that looks like:
 
-![complete system](https://drive.google.com/file/d/1wulwiI3kcztLuxif-Eu8182TxUhYmUmc/view?usp=sharing)
+![complete system](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_full system.png)
 
 ### Arduino Code
 This is a working example only and is subject to change. See the code repository for latest code.
