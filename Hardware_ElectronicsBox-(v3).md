@@ -24,6 +24,31 @@ Here is the simple arduino leonardo shield that is the current design. A lot of 
 
 ![OSHPARK TOP](https://drive.google.com/open?id=1tHWr88ELoqJOLUC-f0sUj8kdPTw4iTn8)
 
+### PCB ASSEMBLY
+The best way to start is to attach the arduino headers first. Place the board upside down resting on the headers and solder on the bottom side of the board. As long as you pay attention to make sure the 4 headers are aligned before soldering, you should get a good fit of the shield to the Arduino. The same trick can be used to solder the 3 pin jumpers for 5V, 3V, and ground. You can insert them into the board and turn upside down, align, then solder.
+
+![adding stackable headers](https://drive.google.com/file/d/1c35DNOPHUDAzuAZxEXAnDxgltlTWV7zH/view?usp=sharing)
+
+Add the USB connectors next, that way you have full access to soldering their small terminals before adding other components.
+
+![adding USB connectors](https://drive.google.com/file/d/1e3OZJxyH-NGiPzCxFDtD5GWGTfSDyAcs/view?usp=sharing)
+
+Once the USB connectors are done, you can add the remaining components in any order you choose holding the DC jack to the penultimate step and the tall toggle switch to be the last component added.
+
+![adding remaining components except DC jack and toggle switch](https://drive.google.com/file/d/1qpoCRYNhv5j0eO8DlRX2pPC78ZmI2eKr/view?usp=sharing)
+
+![completed boards](https://drive.google.com/open?id=1EA18Jr4ZIc8eEeMT3kbxs4aRx5xN_nBW)
+
+Once you have completed the board, program the arduino, and add it to your mkturk system. Here is what that looks like:
+
+![complete system](https://drive.google.com/file/d/1wulwiI3kcztLuxif-Eu8182TxUhYmUmc/view?usp=sharing)
+
+### Arduino Code
+This is a working example only and is subject to change. See the code repository for latest code.
+
+### 3D Printed Enclosure
+
+
 
 https://playground.arduino.cc/Code/ID12
 
