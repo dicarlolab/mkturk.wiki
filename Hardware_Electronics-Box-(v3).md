@@ -9,28 +9,32 @@ The latest electronics box is slightly larger than the previous versions but is 
 
 ### Parts
 
-**Arduino Leonardo** with Headers [(Sparkfun,Part# DEV-11286)](https://www.sparkfun.com/products/11286) **1x** 
+Arduino Leonardo with Headers [(Sparkfun,Part# DEV-11286)](https://www.sparkfun.com/products/11286) 
 
-**Arduino Stackable Header** Kit [(Sparkfun, PRT-11417)](https://www.sparkfun.com/products/11417)
+Arduino Stackable Header Kit [(Sparkfun, PRT-11417)](https://www.sparkfun.com/products/11417)
+
+Break Away Headers - Straight [(Sparkfun, PRT-00116)](https://www.sparkfun.com/products/116)
+
 
 USB Female Type A SMD Connector [(Sparkfun, PRT-09011)](https://www.sparkfun.com/products/9011) **3x**
 
-Break Away Headers - Straight [(Sparkfun, PRT-00116)](https://www.sparkfun.com/products/116) **1x**
+LED 5mm assorted 20-pack [(Sparkfun, Part# 12062)](https://www.sparkfun.com/products/12062)  
 
-
-LED 5mm assorted 20-pack [(Sparkfun, Part# 12062)](https://www.sparkfun.com/products/12062) **1x**  
 Diode 1N4001 1A 50V [(Allied Electronics, Part# 70015967)] (http://www.alliedelec.com/hvca-1n4001/70015967/) **2x**  
-NTE128 Transistor [(Allied Electronics, Part# 70214874)] (http://www.alliedelec.com/nte-electronics-inc-nte128/70214874/) **1x**  
-E-Projects 180 ohm resistors [(Amazon, Part# B0185FHGBM)](https://www.amazon.com/dp/B0185FHGBM/ref=biss_dp_t_asn)
+
+NTE128 Transistor [(Allied Electronics, Part# 70214874)] (http://www.alliedelec.com/nte-electronics-inc-nte128/70214874/) 
+
+180 ohm resistors [(Amazon, Part# B0185FHGBM)](https://www.amazon.com/dp/B0185FHGBM/ref=biss_dp_t_asn)
   
 
-Jameco DC female jack Breadboard male 10-pack [(Amazon, Part# B00R5C9AQQ)](https://www.amazon.com/2-1mm-Breadboard-Male-Power-Jack/dp/B00R5C9AQQ/ref=sr_1_17?ie=UTF8&qid=1486564336&sr=8-17-spons&keywords=dc+barrel+jack+breadboard&psc=1) **1x**  
+DC female jack Breadboard male 10-pack [(Amazon, Part# B00R5C9AQQ)](https://www.amazon.com/2-1mm-Breadboard-Male-Power-Jack/dp/B00R5C9AQQ/ref=sr_1_17?ie=UTF8&qid=1486564336&sr=8-17-spons&keywords=dc+barrel+jack+breadboard&psc=1)
 
-Toggle Switch [(DigiKey, Part# 432-1170-ND)] (https://www.digikey.com/product-detail/en/carling-technologies/2M1-SP2-T1-B1-M2QE/432-1170-ND/668386) **1x**  
+Toggle Switch [(DigiKey, Part# 432-1170-ND)](https://www.digikey.com/product-detail/en/carling-technologies/2M1-SP2-T1-B1-M2QE/432-1170-ND/668386)
 
-DC Power Cable Male, 5.5/2.1mm [(Amazon, Part# B0054D80LE)](https://www.amazon.com/iMBAPrice-iMBA-CCTV-PGTM-10-Security-Camera-Pigtail/dp/B0054D80LE/) **1x**  
+DC Power Cable Male, 5.5/2.1mm [(Amazon, Part# B0054D80LE)](https://www.amazon.com/iMBAPrice-iMBA-CCTV-PGTM-10-Security-Camera-Pigtail/dp/B0054D80LE/) 
 
 Female-to-Female Jumper Wires 4-inch & 8-inch [(Amazon, Part# B01L5ULRUA)](https://www.amazon.com/dp/B01L5ULRUA?psc=1)  
+
 Male-to-Male Jumper Wires 4-inch [(Amazon, Part# B077N6HFCX)](https://www.amazon.com/GenBasic-Solderless-Ribbon-Breadboard-Prototyping/dp/B077N6HFCX/ref=pd_sim_147_3?_encoding=UTF8&pd_rd_i=B01L5UJ36U&pd_rd_r=4MEMFMRH35ZFY9256EAS&pd_rd_w=bHWrA&pd_rd_wg=epPPU&refRID=4MEMFMRH35ZFY9256EAS&th=1)
 
 
