@@ -1,6 +1,8 @@
 ##Background
 v1 - The first electronics box was built around the arduino nano and received commands from the audio port of the tablet 
+
 v2 - The second electronics box was built around the redbearlabs nano and received commands via bluetooth low energy
+
 v3 - This iteration of the electronics box returns to an arduino controller, this time the Leonardo, and communicates with the tablet using serial over usb
 
 The latest electronics box is slightly larger than the previous versions but is also meant to have more flexibility by using the Arduino Leonardo. A PCB shield interfaces with the arduino and breaks out a couple analog lines (for interfacing sensors such as photodiodes) as well as a serial line (for rfid). The headers allow flexible testing on the remaining arduino pins. The pump circuit is the same as the original electronics including a prime toggle switch.
