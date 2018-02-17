@@ -1,0 +1,27 @@
+Background
+v1 - The first electronics box was built around the arduino nano and received commands from the audio port of the tablet
+v2 - The second electronics box was built around the redbearlabs nano and received commands via bluetooth low energy
+v3 - This iteration of the electronics box returns to an arduino controller, this time the Leonardo, and communicates with the tablet using serial over usb
+
+The latest electronics box is slightly larger than the previous versions but is also meant to have more flexibility by using the Arduino Leonardo. A PCB shield interfaces with the arduino and breaks out a couple analog lines (for interfacing sensors such as photodiodes) as well as a serial line (for rfid). The headers allow flexible testing on the remaining arduino pins. The pump circuit is the same as the original electronics including a prime toggle switch.
+
+### PCB
+The PCB was made in [Eagle](https://www.autodesk.com/products/eagle/overview) (free for academics) and produced by [oshpark](www.oshpark.com).
+Sparkfun has a number of useful tutorials for basic PCB design. Particularly relevant:
+- [installing eagle](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle)
+- [schematic in eagle](https://learn.sparkfun.com/tutorials/using-eagle-schematic)
+- [board layout in eagle](https://learn.sparkfun.com/tutorials/using-eagle-board-layout)
+
+Once you have made the board, you can simply upload the .brd file to manufacture at oshpark in runs of 3,6,9,etc. Oshpark has fairly quick turnaround so that you should receive your boards in a week.
+
+
+
+https://playground.arduino.cc/Code/ID12
+
+http://bildr.org/2011/02/rfid-arduino/
+
+http://www.instructables.com/id/Reading-RFID-Tags-with-an-Arduino/
+
+https://learn.sparkfun.com/tutorials/sparkfun-rfid-starter-kit-hookup-guide
+  
+https://www.arduino.cc/en/Tutorial/SoftwareSerialExample
