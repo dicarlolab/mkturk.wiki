@@ -1,5 +1,5 @@
-Background
-v1 - The first electronics box was built around the arduino nano and received commands from the audio port of the tablet
+##Background
+v1 - The first electronics box was built around the arduino nano and received commands from the audio port of the tablet 
 v2 - The second electronics box was built around the redbearlabs nano and received commands via bluetooth low energy
 v3 - This iteration of the electronics box returns to an arduino controller, this time the Leonardo, and communicates with the tablet using serial over usb
 
