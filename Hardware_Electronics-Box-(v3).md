@@ -63,13 +63,13 @@ The best way to start is to attach the arduino headers first. Place the board up
 
 Add the USB connectors next, that way you have full access to soldering their small terminals before adding other components.
 
-![adding USB connectors](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_adding usb.png)
+![adding USB connectors](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_adding%20usb.JPG)
 
 Once the USB connectors are done, you can add the remaining components in any order you choose holding the DC jack to the penultimate step and the tall toggle switch to be the last component added.
 
-![adding remaining components except DC jack and toggle switch](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_all except tall components.png)
+![adding remaining components except DC jack and toggle switch](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_all%20except%20tall%20componenets.JPG)
 
-![completed boards](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_pcb assembled.png)
+![completed boards](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_pcb assembled.JPG)
 
 Once you have completed the board, program the arduino, and add it to your mkturk system. Here is what that looks like:
 
