@@ -69,11 +69,11 @@ Once the USB connectors are done, you can add the remaining components in any or
 
 ![adding remaining components except DC jack and toggle switch](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_all%20except%20tall%20componenets.JPG)
 
-![completed boards](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_pcb assembled.JPG)
+![completed boards](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_pcb%20assembled.JPG)
 
 Once you have completed the board, program the arduino, and add it to your mkturk system. Here is what that looks like:
 
-![complete system](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_full system.png)
+![complete system](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_full%20system.JPG)
 
 ### Arduino Code
 This is a working example only and is subject to change. See the code repository for latest code.
