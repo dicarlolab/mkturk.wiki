@@ -59,7 +59,7 @@ Here is the simple arduino leonardo shield that is the current design. A lot of 
 ### PCB ASSEMBLY
 The best way to start is to attach the arduino headers first. Place the board upside down resting on the headers and solder on the bottom side of the board. As long as you pay attention to make sure the 4 headers are aligned before soldering, you should get a good fit of the shield to the Arduino. The same trick can be used to solder the 3 pin jumpers for 5V, 3V, and ground. You can insert them into the board and turn upside down, align, then solder.
 
-![adding stackable headers](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_adding stackable header.png)
+![adding stackable headers](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_adding%20stackable%20header.JPG)
 
 Add the USB connectors next, that way you have full access to soldering their small terminals before adding other components.
 
