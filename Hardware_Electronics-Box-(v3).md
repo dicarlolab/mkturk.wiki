@@ -46,6 +46,93 @@ Once you have completed the board, program the arduino, and add it to your mktur
 ### Arduino Code
 This is a working example only and is subject to change. See the code repository for latest code.
 
+```C
+#include <WebUSB.h>
+
+WebUSB WebUSBSerial(1, "webusb.github.io/arduino/demos");
+
+#define Serial WebUSBSerial
+
+// Example 3 - Receive with start- and end-markers
+
+const byte numChars = 32;
+char receivedChars[numChars];
+boolean newData = false;
+const int pumpPIN=13;
+int pumpdur;
+
+void setup() {
+  pinMode(pumpPIN, OUTPUT);
+  while (!Serial) {
+    ;
+  }
+  Serial.begin(9600);
+  Serial.println("<Arduino is ready> Sketch begins \r\n>");
+  Serial.flush();
+}
+
+void loop() {
+    recvWithStartEndMarkers();
+    showNewData();
+    turnOnPump();
+}
+
+void recvWithStartEndMarkers() {
+    static boolean recvInProgress = false;
+    static byte ndx = 0;
+    char startMarker = '<';
+    char endMarker = '>';
+    char rc;
+ 
+    while (Serial && Serial.available() > 0 && newData == false) {
+        rc = Serial.read();
+
+        if (recvInProgress == true) {
+            if (rc != endMarker) {
+                receivedChars[ndx] = rc;
+                ndx++;
+                if (ndx >= numChars) {
+                    ndx = numChars - 1;
+                }
+            }
+            else {
+                receivedChars[ndx] = '\0'; // terminate the string
+                recvInProgress = false;
+                ndx = 0;
+                newData = true;
+            }
+        }
+
+        else if (rc == startMarker) {
+            recvInProgress = true;
+        }
+    }
+}
+
+void showNewData() {
+    if (newData == true) {
+        Serial.print("This just in ... ");
+        Serial.println(receivedChars);
+        Serial.flush();
+    }
+}
+
+void turnOnPump() {
+  if (newData == true) {
+    pumpdur = atoi(receivedChars);
+    digitalWrite(pumpPIN,HIGH);
+    delay(pumpdur);
+    digitalWrite(pumpPIN,LOW);
+    newData = false;
+    
+    Serial.print("Pump triggered, dur=");
+    Serial.print(pumpdur);
+    Serial.flush();
+  }
+}
+```
+
+
 ### 3D Printed Enclosure
 
 
