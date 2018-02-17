@@ -1,4 +1,4 @@
-##Background
+## Background
 v1 - The first electronics box was built around the arduino nano and received commands from the audio port of the tablet 
 
 v2 - The second electronics box was built around the redbearlabs nano and received commands via bluetooth low energy
@@ -7,7 +7,7 @@ v3 - This iteration of the electronics box returns to an arduino controller, thi
 
 The latest electronics box is slightly larger than the previous versions but is also meant to have more flexibility by using the Arduino Leonardo. A PCB shield interfaces with the arduino and breaks out a couple analog lines (for interfacing sensors such as photodiodes) as well as a serial line (for rfid). The headers allow flexible testing on the remaining arduino pins. The pump circuit is the same as the original electronics including a prime toggle switch.
 
-### PCB
+## PCB
 The PCB was made in [Eagle](https://www.autodesk.com/products/eagle/overview) (free for academics) and produced by [oshpark](www.oshpark.com).
 Sparkfun has a number of useful tutorials for basic PCB design. Particularly relevant:
 - [installing eagle](https://learn.sparkfun.com/tutorials/how-to-install-and-setup-eagle)
@@ -16,7 +16,11 @@ Sparkfun has a number of useful tutorials for basic PCB design. Particularly rel
 
 Once you have made the board, you can simply upload the .brd file to manufacture at oshpark in runs of 3,6,9,etc. Oshpark has fairly quick turnaround so that you should receive your boards in a week.
 
+Here is the simple arduino leonardo shield that is the current design. A lot of the components were pulled from the sparkfun or adafruit libraries for eagle. This design uses a full copper ground plane on the top side of the board.
 
+[EAGLE SCHEMATIC](https://drive.google.com/file/d/1q8_3IEq7-3xarYyW64sjuvrlzixdpaTq/view?usp=sharing)
+[EAGLE BOARD](https://drive.google.com/file/d/1tWavyJcWjKhS_IRvfq5KzyI1lcmd8M9d/view?usp=sharing)
+[OSHPARK TOP](https://drive.google.com/open?id=1tHWr88ELoqJOLUC-f0sUj8kdPTw4iTn8)
 
 https://playground.arduino.cc/Code/ID12
 
