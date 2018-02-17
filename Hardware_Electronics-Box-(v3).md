@@ -24,6 +24,24 @@ Here is the simple arduino leonardo shield that is the current design. A lot of 
 
 ![OSHPARK TOP](https://drive.google.com/open?id=1tHWr88ELoqJOLUC-f0sUj8kdPTw4iTn8)
 
+### Parts
+Adafruit Perma-Proto Half-sized Breadboard PCB 3-pack [(Adafruit, Part# 571)](https://www.adafruit.com/products/571) **1x**  
+RedBearLab BLE Nano + MK20 USB nRF51822 [(Sparkfun, Part# WRL-14071)](https://www.sparkfun.com/products/14071) **1x**  
+Altech enclosure 3.7"x2.56"x2.24", clear lid [(Allied Electronics, Part# 70074464)](http://www.alliedelec.com/altech-corp-111-002/70074464/) **1x**  
+  
+LED 5mm assorted 20-pack [(Sparkfun, Part# 12062)](https://www.sparkfun.com/products/12062) **1x**  
+Diode 1N4001 1A 50V [(Allied Electronics, Part# 70015967)] (http://www.alliedelec.com/hvca-1n4001/70015967/) **2x**  
+NTE128 Transistor [(Allied Electronics, Part# 70214874)] (http://www.alliedelec.com/nte-electronics-inc-nte128/70214874/) **1x**  
+  
+Adafruit micro-usb-b female breakout [(Amazon, Part# B00KLDPZVU)](https://www.amazon.com/Adafruit-USB-Micro-B-Breakout-Board/dp/B00KLDPZVU/ref=sr_1_1?ie=UTF8&qid=1478037540&sr=8-1&keywords=microusb+breakout)  
+Jameco DC female jack Breadboard male 10-pack [(Amazon, Part# B00R5C9AQQ)](https://www.amazon.com/2-1mm-Breadboard-Male-Power-Jack/dp/B00R5C9AQQ/ref=sr_1_17?ie=UTF8&qid=1486564336&sr=8-17-spons&keywords=dc+barrel+jack+breadboard&psc=1) **1x**  
+Toggle Switch [(Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/) **1x**  
+DC Power Cable Male, 5.5/2.1mm [(Amazon, Part# B0054D80LE)](https://www.amazon.com/iMBAPrice-iMBA-CCTV-PGTM-10-Security-Camera-Pigtail/dp/B0054D80LE/) **1x**  
+
+Female-to-Female Jumper Wires 4-inch & 8-inch [(Amazon, Part# B01L5ULRUA)](https://www.amazon.com/dp/B01L5ULRUA?psc=1)  
+Male-to-Female Jumper Wires 4-inch & 8-inch [(Amazon, Part# B01L5UKAPI)](https://www.amazon.com/GenBasic-Female-Solderless-Breadboard-Prototyping/dp/B01L5UKAPI/ref=pd_sim_147_1?_encoding=UTF8&pd_rd_i=B01L5UKAPI&pd_rd_r=ZWMJPR69E598JG6Q36S8&pd_rd_w=n7y6y&pd_rd_wg=rlaST&psc=1&refRID=ZWMJPR69E598JG6Q36S8)  
+Male & Female Header Socket Row Strip [(Amazon, Part# B019WOPOHI](https://www.amazon.com/C-J-SHOP-2-54mm-Connector-Arduino/dp/B019WOPOHI/ref=sr_1_4?s=electronics&ie=UTF8&qid=1484315018&sr=1-4&keywords=header+pins)  
+
 ### PCB ASSEMBLY
 The best way to start is to attach the arduino headers first. Place the board upside down resting on the headers and solder on the bottom side of the board. As long as you pay attention to make sure the 4 headers are aligned before soldering, you should get a good fit of the shield to the Arduino. The same trick can be used to solder the 3 pin jumpers for 5V, 3V, and ground. You can insert them into the board and turn upside down, align, then solder.
 
