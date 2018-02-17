@@ -18,9 +18,12 @@ Once you have made the board, you can simply upload the .brd file to manufacture
 
 Here is the simple arduino leonardo shield that is the current design. A lot of the components were pulled from the sparkfun or adafruit libraries for eagle. This design uses a full copper ground plane on the top side of the board.
 
-[EAGLE SCHEMATIC](https://drive.google.com/file/d/1q8_3IEq7-3xarYyW64sjuvrlzixdpaTq/view?usp=sharing)
-[EAGLE BOARD](https://drive.google.com/file/d/1tWavyJcWjKhS_IRvfq5KzyI1lcmd8M9d/view?usp=sharing)
-[OSHPARK TOP](https://drive.google.com/open?id=1tHWr88ELoqJOLUC-f0sUj8kdPTw4iTn8)
+![EAGLE SCHEMATIC](https://drive.google.com/file/d/1q8_3IEq7-3xarYyW64sjuvrlzixdpaTq/view?usp=sharing)
+
+![EAGLE BOARD](https://drive.google.com/file/d/1tWavyJcWjKhS_IRvfq5KzyI1lcmd8M9d/view?usp=sharing)
+
+![OSHPARK TOP](https://drive.google.com/open?id=1tHWr88ELoqJOLUC-f0sUj8kdPTw4iTn8)
+
 
 https://playground.arduino.cc/Code/ID12
 
