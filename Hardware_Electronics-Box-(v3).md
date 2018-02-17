@@ -1,9 +1,9 @@
 ## Background
-v1 - The first electronics box was built around the arduino nano and received commands from the audio port of the tablet 
+**v1** - The first electronics box was built around the arduino nano and received commands from the audio port of the tablet 
 
-v2 - The second electronics box was built around the redbearlabs nano and received commands via bluetooth low energy
+**v2** - The second electronics box was built around the redbearlabs nano and received commands via bluetooth low energy
 
-v3 - This iteration of the electronics box returns to an arduino controller, this time the Leonardo, and communicates with the tablet using serial over usb
+**v3** - This iteration of the electronics box returns to an arduino controller, this time the Leonardo, and communicates with the tablet using serial over usb
 
 The latest electronics box is slightly larger than the previous versions but is also meant to have more flexibility by using the Arduino Leonardo. A PCB shield interfaces with the arduino and breaks out a couple analog lines (for interfacing sensors such as photodiodes) as well as a serial line (for rfid). The headers allow flexible testing on the remaining arduino pins. The pump circuit is the same as the original electronics including a prime toggle switch.
 
@@ -25,22 +25,24 @@ Here is the simple arduino leonardo shield that is the current design. A lot of 
 ![OSHPARK TOP](https://drive.google.com/open?id=1tHWr88ELoqJOLUC-f0sUj8kdPTw4iTn8)
 
 ### Parts
-Adafruit Perma-Proto Half-sized Breadboard PCB 3-pack [(Adafruit, Part# 571)](https://www.adafruit.com/products/571) **1x**  
-RedBearLab BLE Nano + MK20 USB nRF51822 [(Sparkfun, Part# WRL-14071)](https://www.sparkfun.com/products/14071) **1x**  
-Altech enclosure 3.7"x2.56"x2.24", clear lid [(Allied Electronics, Part# 70074464)](http://www.alliedelec.com/altech-corp-111-002/70074464/) **1x**  
-  
+
+**Arduino Leonardo** with Headers [(Sparkfun,Part# DEV-11286)](https://www.sparkfun.com/products/11286) **1x**
+**Arduino Stackable Header** Kit [(Sparkfun, PRT-11417)](https://www.sparkfun.com/products/11417)
+USB Female Type A SMD Connector [(Sparkfun, PRT-09011)](https://www.sparkfun.com/products/9011) **3x**
+Break Away Headers - Straight [(Sparkfun, PRT-00116)](https://www.sparkfun.com/products/116) **1x**
+
 LED 5mm assorted 20-pack [(Sparkfun, Part# 12062)](https://www.sparkfun.com/products/12062) **1x**  
 Diode 1N4001 1A 50V [(Allied Electronics, Part# 70015967)] (http://www.alliedelec.com/hvca-1n4001/70015967/) **2x**  
 NTE128 Transistor [(Allied Electronics, Part# 70214874)] (http://www.alliedelec.com/nte-electronics-inc-nte128/70214874/) **1x**  
+E-Projects 180 ohm resistors [(Amazon, Part# B0185FHGBM)](https://www.amazon.com/dp/B0185FHGBM/ref=biss_dp_t_asn)
   
-Adafruit micro-usb-b female breakout [(Amazon, Part# B00KLDPZVU)](https://www.amazon.com/Adafruit-USB-Micro-B-Breakout-Board/dp/B00KLDPZVU/ref=sr_1_1?ie=UTF8&qid=1478037540&sr=8-1&keywords=microusb+breakout)  
 Jameco DC female jack Breadboard male 10-pack [(Amazon, Part# B00R5C9AQQ)](https://www.amazon.com/2-1mm-Breadboard-Male-Power-Jack/dp/B00R5C9AQQ/ref=sr_1_17?ie=UTF8&qid=1486564336&sr=8-17-spons&keywords=dc+barrel+jack+breadboard&psc=1) **1x**  
-Toggle Switch [(Allied Electronics, Part# 70156044)] (http://www.alliedelec.com/te-connectivity-mta106f/70156044/) **1x**  
+Toggle Switch [(DigiKey, Part# 432-1170-ND)] (https://www.digikey.com/product-detail/en/carling-technologies/2M1-SP2-T1-B1-M2QE/432-1170-ND/668386) **1x**  
 DC Power Cable Male, 5.5/2.1mm [(Amazon, Part# B0054D80LE)](https://www.amazon.com/iMBAPrice-iMBA-CCTV-PGTM-10-Security-Camera-Pigtail/dp/B0054D80LE/) **1x**  
 
 Female-to-Female Jumper Wires 4-inch & 8-inch [(Amazon, Part# B01L5ULRUA)](https://www.amazon.com/dp/B01L5ULRUA?psc=1)  
-Male-to-Female Jumper Wires 4-inch & 8-inch [(Amazon, Part# B01L5UKAPI)](https://www.amazon.com/GenBasic-Female-Solderless-Breadboard-Prototyping/dp/B01L5UKAPI/ref=pd_sim_147_1?_encoding=UTF8&pd_rd_i=B01L5UKAPI&pd_rd_r=ZWMJPR69E598JG6Q36S8&pd_rd_w=n7y6y&pd_rd_wg=rlaST&psc=1&refRID=ZWMJPR69E598JG6Q36S8)  
-Male & Female Header Socket Row Strip [(Amazon, Part# B019WOPOHI](https://www.amazon.com/C-J-SHOP-2-54mm-Connector-Arduino/dp/B019WOPOHI/ref=sr_1_4?s=electronics&ie=UTF8&qid=1484315018&sr=1-4&keywords=header+pins)  
+Male-to-Male Jumper Wires 4-inch [(Amazon, Part# B077N6HFCX)](https://www.amazon.com/GenBasic-Solderless-Ribbon-Breadboard-Prototyping/dp/B077N6HFCX/ref=pd_sim_147_3?_encoding=UTF8&pd_rd_i=B01L5UJ36U&pd_rd_r=4MEMFMRH35ZFY9256EAS&pd_rd_w=bHWrA&pd_rd_wg=epPPU&refRID=4MEMFMRH35ZFY9256EAS&th=1)
+
 
 ### PCB ASSEMBLY
 The best way to start is to attach the arduino headers first. Place the board upside down resting on the headers and solder on the bottom side of the board. As long as you pay attention to make sure the 4 headers are aligned before soldering, you should get a good fit of the shield to the Arduino. The same trick can be used to solder the 3 pin jumpers for 5V, 3V, and ground. You can insert them into the board and turn upside down, align, then solder.
