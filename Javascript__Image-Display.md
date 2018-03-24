@@ -24,7 +24,7 @@ var visiblecanvas.height = window.innerHeight*window.devicePixelRatio
 visiblecanvas.style.width = window.innerWidth + "px"
 visiblecanvas.style.height = window.innerHeight + "px"
 
-var destinationcontext = visiblecanas.getContext("bitmaprenderer");
+var destinationcontext = visiblecanvas.getContext("bitmaprenderer");
 
 var offscreen = new OffscreenCanvas(visiblecanvas.width,visiblecanvas.height); //should be # of physical pixels 
 var offscreenContext = offscreen.getContext('2d');
