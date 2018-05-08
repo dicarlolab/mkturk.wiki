@@ -98,11 +98,13 @@ WebUSB WebUSBSerial(1, "webusb.github.io/arduino/demos");
 const byte numChars = 32;
 char receivedChars[numChars];
 boolean newData = false;
-const int pumpPIN=13;
+const int pumpPIN=2;
+const int pumpLEDPIN=7;
 int pumpdur;
 
 void setup() {
   pinMode(pumpPIN, OUTPUT);
+  pinMode(pumpLEDPIN, OUTPUT);
   while (!Serial) {
     ;
   }
@@ -161,8 +163,10 @@ void turnOnPump() {
   if (newData == true) {
     pumpdur = atoi(receivedChars);
     digitalWrite(pumpPIN,HIGH);
+    digitalWrite(pumpLEDPIN,HIGH);
     delay(pumpdur);
     digitalWrite(pumpPIN,LOW);
+    digitalWrite(pumpLEDPIN,LOW);
     newData = false;
     
     Serial.print("Pump triggered, dur=");
