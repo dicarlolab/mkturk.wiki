@@ -84,7 +84,8 @@ Complete system
 ![](https://github.com/dicarlolab/mkturk/blob/ei_branch/images/electronics_v3_full%20system.JPG)
 
 ### Arduino Code
-Before writing any code, you will need to create a Webusb-compatible version of the arduino sdk's serial library. The instructions for adding this library in arduino and configuring the Arduino Leonardo can be found at [webusb arduino] (https://github.com/webusb/arduino).
+Before writing any code, you will need to create a Webusb-compatible version of the arduino sdk's serial library. The instructions for adding this library in arduino and configuring the Arduino Leonardo can be found at [webusb arduino](https://github.com/webusb/arduino).  
+
 Below is working example code for the Arduino Leonardo. The arduino receives characters via serial over usb (character string encodes the pump on duration from the browser), and then triggers a digital line that turns on the pump for a specified amount of time.
 
 ```C
