@@ -14,7 +14,7 @@ Compared to a system app, a web app is limited in interfacing with external hard
 * [Web Bluetooth GitHub](https://github.com/WebBluetoothCG/web-bluetooth)
 * [WebUSB GitHub](https://github.com/WICG/webusb)
 
-**Monitoring Debugging**
+**Monitoring/Debugging**
 * [Web Bluetooth Spec](https://sites.google.com/a/chromium.org/dev/developers/how-tos/file-web-bluetooth-bugs)
 
 ### Web Bluetooth versus WebUSB
