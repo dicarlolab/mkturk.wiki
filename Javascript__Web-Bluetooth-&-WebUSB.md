@@ -14,8 +14,8 @@ Compared to a system app, a web app is limited in interfacing with external hard
 * [Web Bluetooth GitHub](https://github.com/WebBluetoothCG/web-bluetooth)
 * [WebUSB GitHub](https://github.com/WICG/webusb)
 
-**Monitoring/Debugging**
-* [Web Bluetooth Spec](https://sites.google.com/a/chromium.org/dev/developers/how-tos/file-web-bluetooth-bugs)
+**Developer Tools**
+* [Web Bluetooth Spec (e.g. nRF toolbox or chrome://bluetooth-internals](https://sites.google.com/a/chromium.org/dev/developers/how-tos/file-web-bluetooth-bugs)
 
 ### Web Bluetooth versus WebUSB
 Both BLE (bluetooth low energy) and USB are proven connection technologies that are universally available on almost all devices. Either can be used if all you need is to send small amounts of information (bytes), infrequently (100 ms). For high bandwidth applications (data size or speed), WebUSB is recommended. Here are the pros & cons of both platforms:
