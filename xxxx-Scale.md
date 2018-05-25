@@ -1,3 +1,9 @@
+
+[btscale github](https://github.com/bpowers/btscale) (appears to be for acaia lunar)
+[decent scale](https://decentespresso.com/scale) (ships September 30, 2018)
+
+___________  
+
 [hx711](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf)  
 [hx711 arduino library on GitHub](https://github.com/bogde/HX711)  
 [SparkFun Load Cell Amplifier hx711](https://www.sparkfun.com/products/13879)  
