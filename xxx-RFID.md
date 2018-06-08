@@ -44,7 +44,7 @@ Also, you will integrate the RFID sensor module with the working Electronics Box
 **RFID CIRCUIT DIAGRAM**
 ![](https://raw.githubusercontent.com/dicarlolab/mkturk/master/images/RFID%20circuit.jpg)
 
-  D0 of the RFID module sends signals and D1 receives signals. Thus, to read a tag from the sensor, you should connect D0 in the breakout board to one of the digital pins in the Arduino (pin 0 to pin 13). 
+  D0 of the RFID module sends signals and D1 receives signals. Thus, to read a tag from the sensor, you should connect D0 from the breakout board to one of the digital pins in the Arduino (pin 0 to pin 13). 
 
   To read an RFID tag repeatedly, you should connect the RES (Reset) pin from the Breakout board to one of the digital pins of the Arduino board. Essentially, you are resetting the RFID sensor every few seconds or any given time interval. 
 
