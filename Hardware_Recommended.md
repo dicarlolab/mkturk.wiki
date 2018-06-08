@@ -17,5 +17,6 @@ There are many USB battery packs out there. We simply liked this one because it 
 
 ### Bluetooth Scale - [Motif Mentor](http://www.motifcoffee.com/products/scale/mentor-coffee-brewing-scale/)
 Ideally, a bluetooth scale would have an API available, but most don't, and we ended up reverse engineering them by finding the service/characteristic transmitting the weight and decoding that using known weights. So far, our favorite scale is the Motif Mentor. It is small and thin, has a good range 3kg while being precise ~0.1g. It's auto-shutoff time is 5 minutes which is better than most. But what is really unique about the Mentor is that it has no visible buttons, so it is just a black box that can be read remotely. The Acaia line of coffee scales has similar accuracy as the Mentor but costs significantly more, and does not provide access to the weights. However, Acaia is planning on releasing an API to make their high quality scales open, so you may want to keep an eye for that.
+For any larger weights, you should be in luck as there is a plethora of bluetooth scales for weighing in ranges of 3kg and up.
 
 
