@@ -22,9 +22,7 @@ The implemented code is by no means perfect. Now that this proof-of-concept syst
 - ~~`Database functionality:`~~ _(postponed)_ write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
 
 
-# mkturk v3.0
-
-This is a work-in-progress.  
+# Bucket List Items
 
 * `Liveplot Leaderboard:` Extend liveplot to show data for multiple subjects or extended performance history of one subject
 * `Inclusive Task Structuring:` Task is a set of screens with rules between screens. Each screen is a container of precisely specified images (x,y,t). This structure ideally will accommodate DMS, Go-No Go, SR, and N-back tasks.  
