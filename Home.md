@@ -19,7 +19,7 @@ The implemented code is by no means perfect. Now that this proof-of-concept syst
 - `RFID Sensor` _(ongoing)_
 - `Smart Scale` _(ongoing)_
 - ~~`Parameter GUI:`~~ _(postponed; instead added in situ parameter text editing at beginning of task)_ gui that allows user to view and set parameters for a given subject that day and for setting up training schedules for the automator. GUI could also display image previews or recent performance stats of subject.  
-- `Database functionality:` _(postponed)_ write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
+- ~~`Database functionality:`~~ _(postponed)_ write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
 
 
 # mkturk v3.0
