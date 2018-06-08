@@ -13,13 +13,13 @@ All tests done with vertical capsule parallel to plane of antenna unless otherwi
 
 ## Background
 
-This page describes how to set up an RFID sensor module that reads RFID tags "repeatedly." The original RFID sensor sold by SparkFun can read a tag once when it is in the readable range and again only after it leaves the range and reenters. Using Arduino Leonardo, you can write a program that reads a tag after every user-defined time interval while the tag is within the readable range. 
+  This page describes how to set up an RFID sensor module that reads RFID tags "repeatedly." The original RFID sensor sold by SparkFun can read a tag once when it is in the readable range and again only after it leaves the range and reenters. Using Arduino Leonardo, you can write a program that reads a tag after every user-defined time interval while the tag is within the readable range. 
 Also, you will integrate the RFID sensor module with the working Electronics Box. ([Please refer to the Electronics_box_v3 page for necessary parts and assembly.](https://github.com/dicarlolab/mkturk/wiki/Hardware_Electronics-Box-(v3))) The integration process requires two different serial libraries in the Arduino: WebUSB and SoftwareSerial.
 
 ## Parts
- RFID Reader ID-20LA# [(SparkFun, PRT-11828)] (https://www.sparkfun.com/products/11828)
+ RFID Reader ID-20LA [(SparkFun, PRT-11828)](https://www.sparkfun.com/products/11828)
  
- RFID Reader Breakout# [(SparkFun, PRT-13030)] (https://www.sparkfun.com/products/13030)
+ RFID Reader Breakout [(SparkFun, PRT-13030)](https://www.sparkfun.com/products/13030)
  
  2mm XBee socket [(SparkFun, PRT-8272)] (https://www.sparkfun.com/products/8272)
  
