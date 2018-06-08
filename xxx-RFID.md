@@ -41,7 +41,7 @@ Also, you will integrate the RFID sensor module with the working Electronics Box
 
   For the sake of integrating the RFID sensor module with the Electronics Box, you need to differentiate between the serial input from your computer/tablet and that from the RFID sensor. The following circuit diagram was designed for this purpose. 
 
-RFID CIRCUIT DIAGRAM
+**RFID CIRCUIT DIAGRAM**
 ![](https://raw.githubusercontent.com/dicarlolab/mkturk/master/images/RFID%20circuit.jpg)
 
   D0 of the RFID module sends signals and D1 receives signals. Thus, to read a tag from the sensor, you should connect D0 in the breakout board to one of the digital pins in the Arduino (pin 0 to pin 13). 
@@ -52,9 +52,9 @@ RFID CIRCUIT DIAGRAM
 
   FORM should be connected to GND to enable the ASCII format output. 
 
-  You could use jumper wires to connect the RFID sensor to the Arduino, but you can take advantage of the Software Serial Port on the PCB board. You can find detailed information about the PCB board in [Hardware_Electronics Box(v3) page] (https://github.com/dicarlolab/mkturk/wiki/Hardware_Electronics-Box-(v3)). Pin 10 and 11 are selected deliberately in the above diagram for this reason. You can see that the Software Serial port is connected to power, D10, D11, and GND.
+  You could use jumper wires to connect the RFID sensor to the Arduino, but you can take advantage of the Software Serial Port on the PCB board. You can find detailed information about the PCB board in [Hardware_Electronics Box(v3) page](https://github.com/dicarlolab/mkturk/wiki/Hardware_Electronics-Box-(v3)). Pin 10 and 11 are selected deliberately in the above diagram for this reason. You can see that the Software Serial port is connected to power, D10, D11, and GND.
   
-USING SOFTWARE SERIAL PORT 
+**USING SOFTWARE SERIAL PORT**
 ![](https://raw.githubusercontent.com/dicarlolab/mkturk/master/images/RFID%20Circuit2.jpg)   
 
 
@@ -72,7 +72,7 @@ USING SOFTWARE SERIAL PORT
 
   Fourth, solder the other ends of the wires to the appropriate pins of a USB male connector. Both the FORM and GND wires need to be soldered onto the GND pin of the USB connector. 
 
-  Fifth, enclose the USB and wires with a cover to create a stable handle.
+  Finally, enclose the USB and wires with a cover to create a stable handle.
 
 ![](https://raw.githubusercontent.com/dicarlolab/mkturk/master/images/RFIDwithPCB.jpg)
 
