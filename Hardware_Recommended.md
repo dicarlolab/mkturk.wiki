@@ -15,5 +15,7 @@ The Leonardo contains more digital and analog IO than typically needed for a beh
 ### USB Battery Pack - [Yoobao 20000mAH Battery](https://www.amazon.com/Yoobao-P20000L-20000mAh-Portable-External/dp/B074J13HL4/ref=sr_1_3?ie=UTF8&qid=1518208481&sr=8-3&keywords=yoobao+20000mAh+charger+bank)
 There are many USB battery packs out there. We simply liked this one because it has a digital display of remaining battery life and has both micro-usb and usb-c ports. We estimate that 20000mAH is about the size needed for a full charge of a 10" sized tablet.
 
+### Bluetooth Scale - [Motif Mentor](http://www.motifcoffee.com/products/scale/mentor-coffee-brewing-scale/)
+Ideally, a bluetooth scale would have an API available, but most don't, and we ended up reverse engineering them by finding the service/characteristic transmitting the weight and decoding that using known weights. So far, our favorite scale is the Motif Mentor. It is small and thin, has a good range 3kg while being precise ~0.1g. It's auto-shutoff time is 5 minutes which is better than most. But what is really unique about the Mentor is that it has no visible buttons, so it is just a black box that can be read remotely. The Acaia line of coffee scales has similar accuracy as the Mentor but costs significantly more, and does not provide access to the weights. However, Acaia is planning on releasing an API to make their high quality scales open, so you may want to keep an eye for that.
 
 
