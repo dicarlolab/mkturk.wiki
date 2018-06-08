@@ -21,9 +21,9 @@ Also, you will integrate the RFID sensor module with the working Electronics Box
  
  RFID Reader Breakout [(SparkFun, PRT-13030)](https://www.sparkfun.com/products/13030)
  
- 2mm XBee socket [(SparkFun, PRT-8272)] (https://www.sparkfun.com/products/8272)
+ 2mm XBee socket [(SparkFun, PRT-8272)](https://www.sparkfun.com/products/8272)
  
- USB Type A Male connector + Covers [(Conwork, USB-Header-10416)] (https://www.amazon.com/Conwork-10-Pack-Socket-Connector-Plastic/dp/B072DWP59M/ref=sr_1_29?ie=UTF8&qid=1527291409&sr=8-29&keywords=usb+cover)
+ USB Type A Male connector + Covers [(Conwork, USB-Header-10416)](https://www.amazon.com/Conwork-10-Pack-Socket-Connector-Plastic/dp/B072DWP59M/ref=sr_1_29?ie=UTF8&qid=1527291409&sr=8-29&keywords=usb+cover)
  
  Wires 
  
@@ -48,7 +48,7 @@ RFID CIRCUIT DIAGRAM
   You could use jumper wires to connect the RFID sensor to the Arduino, but you can take advantage of the Software Serial Port on the PCB board. You can find detailed information about the PCB board in [Hardware_Electronics Box(v3) page] (https://github.com/dicarlolab/mkturk/wiki/Hardware_Electronics-Box-(v3)). Pin 10 and 11 are selected deliberately in the above diagram for this reason. You can see that the Software Serial port is connected to power, D10, D11, and GND.
   
 USING SOFTWARE SERIAL PORT 
-![]()   
+![](https://raw.githubusercontent.com/dicarlolab/mkturk/master/images/RFID%20Circuit2.jpg)   
 
 ## RFID Assembly
 
@@ -56,10 +56,11 @@ USING SOFTWARE SERIAL PORT
   Second, solder the 2mm headers to the RFID breakout board. You could solder the breakout directly to the sensor, but to minimize damage to the sensor itself, you might want to use the sockets. 
   Third, attach the RFID sensor to the RFID breakout board.
   
-![]()
+![](https://raw.githubusercontent.com/dicarlolab/mkturk/master/images/breakout_wires.jpg)
+
   Fourth, solder the other ends of the wires to the appropriate pins of a USB male connector. Both the FORM and GND wires need to be soldered onto the GND pin of the USB connector. 
   Fifth, enclose the USB and wires with a cover to create a stable handle.
-![]()
+![](https://raw.githubusercontent.com/dicarlolab/mkturk/master/images/RFIDwithPCB.jpg)
 
 ## Arduino Code
   First, you need to test if the RFID sensor module works. You need to add the SoftwareSerial library before writing the code and designate the two digital pins as serial communication ports. Upload the sketch below to the Arduino. Make sure you disconnect the RFID sensor from the Arduino during uploading. 
