@@ -13,7 +13,7 @@ The Takasago piezoelectric pumps run smoothly and quietly and provide a continuo
 The Leonardo contains more digital and analog IO than typically needed for a behavioral system, but at the same time, the larger form factor (as compared to the nano) allows more freedom to expand inputs in the future. Furthermore, a bonus is that the Leonardo draws enough power to keep most USB batteries from shutting off even if they have an auto shut-off circuit, which most do. The smaller arduino nano and redbearlabs nano would often lead to the battery shutting off when the tablet was charged when in reality the battery is needed to power the low power microcontroller. Arduino is also recommended because arduino is now integrated with the webusb api. 
 
 ### USB Battery Pack - [Yoobao 20000mAH Battery](https://www.amazon.com/Yoobao-P20000L-20000mAh-Portable-External/dp/B074J13HL4/ref=sr_1_3?ie=UTF8&qid=1518208481&sr=8-3&keywords=yoobao+20000mAh+charger+bank)
-There are many USB battery packs out there. We simply liked this one because it has a digital display of remaining battery life and has both micro-usb and usb-c ports. We estimate that 20000mAH is about the size needed for a full charge of a 9-10" sized tablet.
+There are many USB battery packs out there. We simply liked this one because it has a digital display of remaining battery life and has both micro-usb and usb-c ports. We estimate that 20000mAH is about the size needed for a full charge of a 10" sized tablet.
 
 
 
