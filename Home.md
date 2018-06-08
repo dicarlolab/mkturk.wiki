@@ -6,7 +6,7 @@ Welcome to the mkturk wiki!
 The implemented code is by no means perfect. Now that this proof-of-concept system works, the intent is for anyone to be able to use it as a starting point for quickly implementing their own web-based, touchscreen systems. For additional examples, inquire about MMturk by @shayo, ptap by @mlee3142 both in DiCarlo lab or the implementation by @thouartodd or @yeonankim in Conway lab. The goal of this repository is to give you resources and provide you a working example to get up and running. Of course, we would love feedback on things you do differently or improve upon to relay those contributions back to the community. For our part, our future plans are below.
 
 # mkturk v2
-### Desirables in order
+### Desirables
 - ~~`Bluetooth capability:`~~ _(done)_ integrate bluetooth capability using chrome API. Requires android marshmallow 6.0 or higher.
 - ~~`Update dropbox functionality:`~~ _(done)_ dropbox has released a cleaned up version of its API. mkturk will need to transition to this version. The advantage of using dropbox is in having a stable place to store data that requires little administrative overhead. [More on dropbox API v2](http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android): http://www.hnwatcher.com/r/2788001/Dropbox-API-v2-Tutorial-Benefits-of-version-2-and-how-to-integrate-it-Android
 - ~~`Async/Await:`~~ _(done)_ syntax sugar on top of generators to make promise code more readable [google] (https://developers.google.com/web/fundamentals/getting-started/primers/async-functions), [microsoft](https://www.eternalcoding.com/?p=1942)  
@@ -22,7 +22,7 @@ The implemented code is by no means perfect. Now that this proof-of-concept syst
 - ~~`Database functionality:`~~ _(postponed)_ write a script to transfer data from storage location into a database. This step happens offline and may depend on server side hardware that requires within lab administrative effort.
 
 
-# Bucket List Items
+# Bucket List
 
 * `Liveplot Leaderboard:` Extend liveplot to show data for multiple subjects or extended performance history of one subject
 * `Inclusive Task Structuring:` Task is a set of screens with rules between screens. Each screen is a container of precisely specified images (x,y,t). This structure ideally will accommodate DMS, Go-No Go, SR, and N-back tasks.  
