@@ -181,6 +181,7 @@ void turnOnPump() {
 
 ### 3D Printed Enclosure
 
+We 3D printed a simple, custom-fitting enclosure with front panel cut-outs for cable connections. The stl surfaces for the (box)[https://github.com/dicarlolab/mkturk/blob/master/images/Electronics%20Box_millimeter.stl] and (lid)[https://github.com/dicarlolab/mkturk/blob/master/images/Electronics%20Box%20Lid_millimeter.stl] can be used for 3d printing or you can use them as references for dimensioning your own enclosure.
 
 
 https://playground.arduino.cc/Code/ID12
