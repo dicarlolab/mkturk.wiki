@@ -251,7 +251,7 @@ void resetReader(){
 ```
 
 ## Updated Arduino Code for mkturk
-Integrated with pump code, and parses tag word from software serial stream to transmit over WebUSB
+Integrated with pump code, and parses tag from software serial stream to transmit as a word over WebUSB
 
 ```C
 #include <WebUSB.h>
@@ -305,37 +305,7 @@ void loop() {
   resetReader();  
 }
 
-
-void readRFIDTag() {
-  static boolean recvInProgress = false;
-  static byte ndx = 0;
-  char startMarker = '0';
-  char rc;
-  
-  while(mySerial.available()>0 && newRFIDTag == false) {
-    rc = mySerial.read();
-
-    if (recvInProgress == true){
-      if (ndx < numCharsTag){
-        receivedRFIDChars[ndx] = rc;
-        ndx++;
-      }
-      else {
-        receivedRFIDChars[ndx] = '\0'; // terminate the string
-        ndx = 0;
-        recvInProgress = false;
-        newRFIDTag = true;
-      }
-    }
-
-    else if (rc == startMarker){
-      recvInProgress = true;
-      ndx=0;
-      receivedRFIDChars[ndx] = rc;
-      ndx++;
-    }
-  }}
-
+// PUMP
 void recvWithStartEndMarkers() {
     static boolean recvInProgress = false;
     static byte ndx = 0;
@@ -366,17 +336,6 @@ void recvWithStartEndMarkers() {
     }
 }
 
-void transmitTag(){
-  if (newRFIDTag == true){
-    Serial.print("Received RFID Tag on SoftwareSerial ... ");
-    Serial.print(startMarker);
-    Serial.print("tag");
-    Serial.print(receivedRFIDChars);
-    Serial.println(endMarker);
-    Serial.flush();
-  }  
-}
-
 void turnOnPump() {
   if (newPumpCommand == true) {
     Serial.print("Received from WebUSB ... ");
@@ -395,6 +354,49 @@ void turnOnPump() {
     Serial.print(pumpdur);
     Serial.flush();
   }
+}
+
+// RFID
+void readRFIDTag() {
+  static boolean recvInProgress = false;
+  static byte ndx = 0;
+  char startMarker = '0';
+  char rc;
+  
+  while(mySerial.available()>0 && newRFIDTag == false) {
+    rc = mySerial.read();
+
+    if (recvInProgress == true){
+      if (ndx < numCharsTag){
+        receivedRFIDChars[ndx] = rc;
+        ndx++;
+      }
+      else {
+        receivedRFIDChars[ndx] = '\0'; // terminate the string
+        ndx = 0;
+        recvInProgress = false;
+        newRFIDTag = true;
+      }
+    }
+
+    else if (rc == startMarker){
+      recvInProgress = true;
+      ndx=0;
+      receivedRFIDChars[ndx] = rc;
+      ndx++;
+    }
+  }
+}
+
+void transmitTag(){
+  if (newRFIDTag == true){
+    Serial.print("Received RFID Tag on SoftwareSerial ... ");
+    Serial.print(startMarker);
+    Serial.print("tag");
+    Serial.print(receivedRFIDChars);
+    Serial.println(endMarker);
+    Serial.flush();
+  }  
 }
 
 //Reset the RFID reader to read again.
