@@ -252,7 +252,7 @@ void resetReader(){
 ```
 
 ## Updated Arduino Code (Parse tag from serial stream)
-```
+```C
 #include <SoftwareSerial.h>
 
 SoftwareSerial mySerial(10, 11);
@@ -327,7 +327,7 @@ void resetReader(){
 ```
 
 Integrated with pump code:
-```
+```C
 #include <WebUSB.h>
 #include <SoftwareSerial.h>
 
