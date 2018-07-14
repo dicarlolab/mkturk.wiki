@@ -93,9 +93,9 @@ char val = 0; // variable to store the data from the serial port
 void setup() {
 Serial.begin(9600); // connect to the serial port
 pinMode(RFIDResetPin, OUTPUT); 
+digitalWrite(RFIDResetPin, LOW); 
 digitalWrite(RFIDResetPin, HIGH); 
 mySerial.begin(9600);
-
 }
 
 void loop () {
@@ -105,7 +105,6 @@ val = mySerial.read();
 Serial.write(val);
 }
 resetReader();
-
 }
  
 void resetReader(){
@@ -251,82 +250,9 @@ void resetReader(){
 }
 ```
 
-## Updated Arduino Code (Parse tag from serial stream)
-```C
-#include <SoftwareSerial.h>
+## Updated Arduino Code for mkturk
+Integrated with pump code, and parses tag word from software serial stream to transmit over WebUSB
 
-SoftwareSerial mySerial(10, 11);
-int RFIDResetPin = 11; 
-
-const byte numCharsTag = 12;
-char receivedRFIDChars[numCharsTag+1]; // variable to store the data from the serial port
-boolean newRFIDTag = false;
-
-void setup() {
-  Serial.begin(9600); // connect to the serial port
-  pinMode(RFIDResetPin, OUTPUT);
-  digitalWrite(RFIDResetPin, LOW); 
-  digitalWrite(RFIDResetPin, HIGH); 
-  mySerial.begin(9600);
-}
-
-void loop () {
-  readRFID();
-  showNewData();
-  resetReader();
-}
-
-void readRFID(){
-  static boolean recvInProgress = false;
-  static byte ndx = 0;
-  char startMarker = '0';
-  char rc;
-  
-  while(mySerial.available()>0 && newRFIDTag == false) {
-    rc = mySerial.read();
-
-    if (recvInProgress == true){
-      if (ndx < numCharsTag){
-        receivedRFIDChars[ndx] = rc;
-        ndx++;
-      }
-      else {
-        receivedRFIDChars[ndx] = '\0'; // terminate the string
-        ndx = 0;
-        recvInProgress = false;
-        newRFIDTag = true;
-      }
-    }
-
-    else if (rc == startMarker){
-      recvInProgress = true;
-      ndx=0;
-      receivedRFIDChars[ndx] = rc;
-      ndx++;
-    }
-  }
-}
-
-void showNewData() {
-  if (newRFIDTag == true){
-    Serial.print("Received from SoftwareSerial ... ");
-    Serial.println(receivedRFIDChars);
-    Serial.println(sizeof(receivedRFIDChars));
-    Serial.flush();
-  }
-}
-
-//Reset the RFID reader to read again.
-void resetReader(){
-  if (newRFIDTag == true){
-    digitalWrite(RFIDResetPin, LOW);
-    digitalWrite(RFIDResetPin, HIGH);
-    newRFIDTag = false;
-  }
-}
-```
-
-Integrated with pump code:
 ```C
 #include <WebUSB.h>
 #include <SoftwareSerial.h>
