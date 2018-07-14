@@ -125,7 +125,7 @@ After you successfully upload the sketch, in the Arduino IDE, go to **Tools>Seri
 Once you confirm that the RFID sensor module works, you can integrate the first code into the working code for the Electronic Box_v3, so that the Arduino can communicate with your tablet and the RFID sensor simultaneously.
 Now, using the Software Serial port comes in handy because your Arduino needs to differentiate between serial inputs from the tablet and those from the sensor. 
 
-Once again, upload the sketch to the Arduino once you disconnect the RFID module. 
+Once again, upload the sketch to the Arduino once you disconnect the RFID module. When put in closed loop with the mkturk web app, speeds of 8 Hz (reads every 125ms) are achieved when the tag is in range.
 
 ```C
 // Arduino code for mkturk:
