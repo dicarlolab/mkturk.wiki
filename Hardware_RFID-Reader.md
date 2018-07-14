@@ -128,8 +128,10 @@ Now, using the Software Serial port comes in handy because your Arduino needs to
 Once again, upload the sketch to the Arduino once you disconnect the RFID module. 
 
 ```C
-// Updated code for mkturk:
-// Integrated with pump code, and parses tag from software serial stream to transmit as a word over WebUSB
+// Arduino code for mkturk:
+// Integrated with pump code
+// Parses tag from software serial stream to transmit as a word over WebUSB
+
 #include <WebUSB.h>
 #include <SoftwareSerial.h>
 
