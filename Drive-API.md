@@ -61,3 +61,8 @@ wrap with new_jsonp_callback and use .json extension
     "extendedHelp": "https://console.developers.google.com/apis/api/drive.googleapis.com/quotas?project=1003719887944"
 
 
+"reason": "userRateLimitExceeded",
+    "message": "User Rate Limit Exceeded. Rate of requests for user exceed configured project quota. You may consider re-evaluating expected per-user traffic to the API and adjust project quota limits accordingly. You may monitor aggregate quota usage and adjust limits in the API Console: https://console.developers.google.com/apis/api/drive.googleapis.com/quotas?project=1003719887944",
+    "extendedHelp": "https://console.developers.google.com/apis/api/drive.googleapis.com/quotas?project=1003719887944"
+   
+
