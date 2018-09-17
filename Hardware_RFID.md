@@ -30,6 +30,17 @@ http://www.locustechnology.com/catalog.html
 Priority1 
 http://www.priority1design.com.au/shopfront/index.php?main_page=product_info&cPath=1&products_id=4
 
-## Tag technology
-https://www.microchipid.us/_files/8/white-paper-6272018.pdf 
+Open Source (Aperture Labs) 
+https://github.com/ApertureLabsLtd/RFIDler
 
+## Tag technology
+https://www.microchipid.us/_files/8/white-paper-6272018.pdf
+
+fdx-a = 10 character 125kHz  
+fdx-b = 15 character 134.2kHz   
+ISO 11784 - structure of code  
+ISO 11785 - how transponder is activated and information transferred  
+
+ISO RFID standards explained  
+http://skyrfid.com/RFID_Animal_Tag.php   
+https://en.wikipedia.org/wiki/ISO_11784_%26_11785  
