@@ -24,7 +24,7 @@ Microchip ID
 https://www.microchipid.us/products/rfid-transponders/
 
 ## RFID readers
-Datamars 
+Priority1 
 http://www.priority1design.com.au/shopfront/index.php?main_page=product_info&cPath=1&products_id=4
 
 ## Tag technology
