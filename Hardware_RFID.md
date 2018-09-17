@@ -23,6 +23,9 @@ https://www.trovan.com/en/product-lines/trovanunique-animals/microchips-for-anim
 Microchip ID 
 https://www.microchipid.us/products/rfid-transponders/
 
+Locus Technology, Inc (trovan 100-a, $4.25 ea, no min) 
+http://www.locustechnology.com/catalog.html
+
 ## RFID readers
 Priority1 
 http://www.priority1design.com.au/shopfront/index.php?main_page=product_info&cPath=1&products_id=4
