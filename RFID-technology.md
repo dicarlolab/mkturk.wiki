@@ -1,0 +1,32 @@
+## Tag vendors
+AbleID
+http://www.ableid.com/12mmx2.12mm-HIDRFIDGlassTag125KHzUnique.html
+
+Dangerous Things 
+https://dangerousthings.com/shop/xemi/
+
+GAO RFID
+https://gaorfid.com/product/tag-transponder-glass-tube-low-freq-125khz-rfid/
+
+UIDevices 
+https://www.uidevices.com/product/pre-loaded-sterile-fdx-pit-tag-2-1mm-x-12mm/
+
+Sparkfun 
+https://www.sparkfun.com/products/9416
+
+Datamars 
+https://pet.datamars.com/portfolio-items/t-vas-basic-package-bio-glass-microchip-usa/
+
+Trovan 
+https://www.trovan.com/en/product-lines/trovanunique-animals/microchips-for-animal-ID#tab-8
+
+Microchip ID 
+https://www.microchipid.us/products/rfid-transponders/
+
+## RFID readers
+Datamars 
+http://www.priority1design.com.au/shopfront/index.php?main_page=product_info&cPath=1&products_id=4
+
+## Tag technology
+https://www.microchipid.us/_files/8/white-paper-6272018.pdf 
+
