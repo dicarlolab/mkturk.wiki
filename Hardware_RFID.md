@@ -11,8 +11,11 @@ https://gaorfid.com/product/tag-transponder-glass-tube-low-freq-125khz-rfid/
 UIDevices 
 https://www.uidevices.com/product/pre-loaded-sterile-fdx-pit-tag-2-1mm-x-12mm/
 
-Sparkfun 
+Sparkfun (source from ID-Innovations) 
 https://www.sparkfun.com/products/9416
+
+ID-Innovations 
+http://id-innovations.com/httpdocs/cards%20and%20tags.html
 
 Datamars 
 https://pet.datamars.com/portfolio-items/t-vas-basic-package-bio-glass-microchip-usa/
