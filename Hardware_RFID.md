@@ -10,13 +10,13 @@ https://dangerousthings.com/shop/xemi/
 GAO RFID
 https://gaorfid.com/product/tag-transponder-glass-tube-low-freq-125khz-rfid/
 
-UIDevices 
-https://www.uidevices.com/product/pre-loaded-sterile-fdx-pit-tag-2-1mm-x-12mm/
-
 Sparkfun (source from ID-Innovations) 
 https://www.sparkfun.com/products/9416
 
 **134kHz FDX-B**  
+UIDevices 
+https://www.uidevices.com/product/pre-loaded-sterile-fdx-pit-tag-2-1mm-x-12mm/
+
 Datamars 
 https://pet.datamars.com/portfolio-items/t-vas-basic-package-bio-glass-microchip-usa/
   
