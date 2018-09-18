@@ -1,4 +1,6 @@
 ## Tag vendors
+
+**125 kHz FDX-A**   
 AbleID
 http://www.ableid.com/12mmx2.12mm-HIDRFIDGlassTag125KHzUnique.html
 
@@ -14,15 +16,18 @@ https://www.uidevices.com/product/pre-loaded-sterile-fdx-pit-tag-2-1mm-x-12mm/
 Sparkfun (source from ID-Innovations) 
 https://www.sparkfun.com/products/9416
 
+**134kHz FDX-B**  
+Datamars 
+https://pet.datamars.com/portfolio-items/t-vas-basic-package-bio-glass-microchip-usa/
+  
+**125kHz or 134kHz**  
 ID-Innovations 
 http://id-innovations.com/httpdocs/cards%20and%20tags.html
 
-Datamars 
-https://pet.datamars.com/portfolio-items/t-vas-basic-package-bio-glass-microchip-usa/
-
+**128kHz Trovan**   
 Trovan 
 https://www.trovan.com/en/product-lines/trovanunique-animals/microchips-for-animal-ID#tab-8
-
+  
 Microchip ID 
 https://www.microchipid.us/products/rfid-transponders/
 
