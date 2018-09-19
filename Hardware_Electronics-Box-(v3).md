@@ -124,8 +124,8 @@ void loop() {
 void recvWithStartEndMarkers() {
     static boolean recvInProgress = false;
     static byte ndx = 0;
-    char startMarker = '<';
-    char endMarker = '>';
+    char startMarker = '{';
+    char endMarker = '}';
     char rc;
  
     while (Serial && Serial.available() > 0 && newData == false) {
