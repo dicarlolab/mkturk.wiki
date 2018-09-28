@@ -7,9 +7,6 @@ http://www.ableid.com/12mmx2.12mm-HIDRFIDGlassTag125KHzUnique.html
 Dangerous Things 
 https://dangerousthings.com/shop/xemi/
 
-GAO RFID
-https://gaorfid.com/product/tag-transponder-glass-tube-low-freq-125khz-rfid/
-
 Sparkfun (source from ID-Innovations) 
 https://www.sparkfun.com/products/9416
 
@@ -23,6 +20,13 @@ https://pet.datamars.com/portfolio-items/t-vas-basic-package-bio-glass-microchip
 **125kHz or 134kHz**  
 ID-Innovations 
 http://id-innovations.com/httpdocs/cards%20and%20tags.html
+
+GAO RFID 125kHz
+https://gaorfid.com/product/tag-transponder-glass-tube-low-freq-125khz-rfid/
+
+GAO RFID 134kHz + injector   
+https://gaorfid.com/product/tag-animal-livestock-bio-glass-tube-injector-lf-134-2-khz-rfid/ 
+
 
 **128kHz Trovan**   
 Trovan 
