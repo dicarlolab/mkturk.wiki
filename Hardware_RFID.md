@@ -44,6 +44,9 @@ http://www.priority1design.com.au/shopfront/index.php?main_page=product_info&cPa
 Open Source (Aperture Labs) 
 https://github.com/ApertureLabsLtd/RFIDler
 
+ID-Innovation Modules 
+http://id-innovations.com/httpdocs/Modules.html
+
 ## Tag technology
 https://www.microchipid.us/_files/8/white-paper-6272018.pdf
 
