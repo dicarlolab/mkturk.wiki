@@ -4,7 +4,7 @@ The goal in mkturk is to deliver images or frames of a movie at the fastest spee
 
 * resolution: retina displays and in particular those on tablets and smartphones are pushing dpi to new levels from >200 on tablets up to 538 dpi on the newest google pixel phone. This allows greater detail in image content. Alternatively, this allows viewers to be positioned much closer to screen, reducing space requirements, while still delivering rich content.
 
-* speed & memory: improvements in the canvas feature in javascript to utilize offScreenCanvas can reduce memory load of images (offScreenCanvas renders images followed by no copy bitmap transfers for distribution to visible canvases) and/or increase speed by rendering on a separate thread from main (webgl running on a web worker), 
+* speed & memory: improvements in the canvas feature in javascript to utilize [offScreenCanvas](https://developers.google.com/web/updates/2018/08/offscreen-canvas) can reduce memory load of images (offScreenCanvas renders images followed by no copy bitmap transfers for distribution to visible canvases) and/or increase speed by rendering on a separate thread from main (webgl running on a web worker), 
 
 Currently, two rendering modes are generally useful. The first is for drawing the pixel based content of images, the second is the rendering of 3D scenes using webgl graphics api.
 
@@ -320,6 +320,8 @@ return p
 
 # Further Reading
 [MDN spec for offscreen canvases](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas)
+
+[Chrome article for offscreen canvas](https://developers.google.com/web/updates/2018/08/offscreen-canvas)
 
 [motivating code pattern](https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/)
 
